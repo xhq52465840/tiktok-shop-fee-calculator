@@ -2,6 +2,8 @@
 Every figure is from markets.compute() or the official rate files; nothing invented."""
 from markets import MARKETS, compute
 from site_helpers import money, pct, ex_table
+import content_depth as DEPTH
+import l10n
 
 RUB = lambda v, lang='en': money(v, 'RUB', lang=lang)
 OZ = MARKETS['ozon']['selector']['options']
@@ -115,7 +117,7 @@ def ozon_en():
 <li><b>Forced storage</b> — 2.50 ₽/L/day (not modelled; see the guide).</li>
 </ul>
 <div class="callout warn"><b>Not modelled here:</b> non-local FBO markup (0–8%), FBO Fresh, FBO PVZ (−3 pp until 1 Dec 2026), Fashion new-seller 27%, realFBS motorbike &gt;500k ₽, returns and storage beyond the forced-storage note. Check Seller Edu for those.</div>
-
+{DEPTH.ozon_depth_html()}
 <h2 id="faq"></h2>
 '''
     faq = [
@@ -130,7 +132,7 @@ def ozon_en():
      ('When do the logistics tariffs in this calculator apply?',
       'The loaded table is the one Ozon marks as in force from 30 October 2026. Commission categories are from the 28 August 2026 XLSX.'),
     ]
-    toc = [('models', 'FBO, FBS, realFBS'), ('commission', 'Commission bands'), ('example', 'Worked example'), ('logistics', 'Logistics & extras'), ('faq', 'FAQ'), ('sources', 'Sources')]
+    toc = [('models', 'FBO, FBS, realFBS'), ('commission', 'Commission bands'), ('example', 'Worked example'), ('logistics', 'Logistics & extras'), ('limits', 'Assumptions, limitations and payout checks'), ('faq', 'FAQ'), ('sources', 'Sources')]
     return dict(title='Ozon Fee Calculator Russia 2026 (FBO / FBS / realFBS) | SellerFee',
                 desc='Free Ozon Russia fee and profit calculator: FBO, FBS and realFBS commission by category and price band, logistics from 30 Oct 2026, last-mile and processing. Official rates, RUB.',
                 h1='Ozon fee calculator (Russia)', lede='Commission by category and price band, FBO/FBS logistics from the 30 Oct 2026 table, last-mile and processing — then your payout and margin in rubles.',
@@ -178,6 +180,7 @@ def ozon_ru():
 <li><b>Вынужденное хранение</b> — 2,50 ₽/л/сутки (в калькуляторе не считается — см. гайд).</li>
 </ul>
 <div class="callout warn"><b>Не учтено:</b> надбавка за нелокальный FBO (0–8%), FBO Fresh, FBO ПВЗ (−3 п.п. до 1 декабря 2026), Fashion для новых 27%, realFBS мототехника &gt;500 тыс. ₽, возвраты и хранение сверх вынужденного. Смотрите Seller Edu.</div>
+{l10n.localize('ru', DEPTH.ozon_depth_html())}
 '''
     faq = [
      ('Чем отличаются FBO, FBS и realFBS по комиссиям?',
@@ -191,7 +194,7 @@ def ozon_ru():
      ('С какой даты действуют тарифы логистики?',
       'Загружена таблица, которую Ozon обозначает как действующую с 30 октября 2026. Категории комиссий — из XLSX от 28 августа 2026.'),
     ]
-    toc = [('models', 'FBO, FBS, realFBS'), ('commission', 'Вознаграждение'), ('example', 'Пример'), ('logistics', 'Логистика'), ('faq', 'FAQ'), ('sources', 'Источники')]
+    toc = [('models', 'FBO, FBS, realFBS'), ('commission', 'Вознаграждение'), ('example', 'Пример'), ('logistics', 'Логистика'), ('limits', 'Допущения, ограничения и сверка выплат'), ('faq', 'FAQ'), ('sources', 'Источники')]
     return dict(title='Калькулятор комиссий Ozon 2026 (FBO / FBS / realFBS) | SellerFee',
                 desc='Бесплатный калькулятор комиссий и прибыли Ozon: FBO, FBS и realFBS, вознаграждение по категориям и ценовым полосам, логистика с 30 окт. 2026, последняя миля. Официальные тарифы, ₽.',
                 h1='Калькулятор комиссий Ozon', lede='Вознаграждение по категории и цене, логистика FBO/FBS из таблицы от 30 октября 2026, последняя миля и обработка — затем выплата и маржа в рублях.',
@@ -234,6 +237,7 @@ def wb_en():
 {t_fast}
 <p>КВВ becomes 48 − 5 = 43% (minimum 1%). Logistics unchanged in this example.</p>
 <div class="callout warn"><b>Not modelled:</b> oversize clamp (1 000–3 000 ₽, 100% coefficient), reverse logistics beyond the note, return-to-PP fees (25 ₽ + 4 ₽/L above 1 L), storage. FBS discounts cite a secondary source — confirm in your WB account.</div>
+{DEPTH.wb_depth_html()}
 '''
     faq = [
      ('What is КВВ?',
@@ -245,7 +249,7 @@ def wb_en():
      ('Is acquiring included?',
       'No public fixed acquiring % is published. Leave the field blank or enter your contract rate.'),
     ]
-    toc = [('models', 'FBW, FBS, DBS'), ('commission', 'КВВ samples'), ('logistics', 'Logistics'), ('example', 'Worked example'), ('faq', 'FAQ'), ('sources', 'Sources')]
+    toc = [('models', 'FBW, FBS, DBS'), ('commission', 'КВВ samples'), ('logistics', 'Logistics'), ('example', 'Worked example'), ('limits', 'Assumptions, limitations and payout checks'), ('faq', 'FAQ'), ('sources', 'Sources')]
     return dict(title='Wildberries Fee Calculator Russia 2026 (FBW / FBS / DBS) | SellerFee',
                 desc='Free Wildberries Russia fee calculator: КВВ by subject (FBW/FBS/DBS), logistics 46+14 ₽/L × coefficient, FBS speed discounts. Official PDF and instructions, RUB.',
                 h1='Wildberries fee calculator (Russia)', lede='Subject-level КВВ for FBW, FBS and DBS, volume logistics with the warehouse coefficient, then your payout and margin in rubles.',
@@ -285,6 +289,7 @@ def wb_ru():
 {t_fast}
 <p>КВВ: 48 − 5 = 43% (минимум 1%).</p>
 <div class="callout warn"><b>Не учтено:</b> крупногабарит (1 000–3 000 ₽, коэффициент 100%), обратная логистика сверх примечания, возврат в ПВЗ (25 ₽ + 4 ₽/л свыше 1 л), хранение. Скидки FBS — из вторичного источника, сверьте в личном кабинете.</div>
+{l10n.localize('ru', DEPTH.wb_depth_html())}
 '''
     faq = [
      ('Что такое КВВ?',
@@ -296,7 +301,7 @@ def wb_ru():
      ('Учтён ли эквайринг?',
       'Публичного фиксированного процента нет. Оставьте поле пустым или впишите тариф из договора.'),
     ]
-    toc = [('models', 'FBW, FBS, DBS'), ('commission', 'КВВ'), ('logistics', 'Логистика'), ('example', 'Пример'), ('faq', 'FAQ'), ('sources', 'Источники')]
+    toc = [('models', 'FBW, FBS, DBS'), ('commission', 'КВВ'), ('logistics', 'Логистика'), ('example', 'Пример'), ('limits', 'Допущения, ограничения и сверка выплат'), ('faq', 'FAQ'), ('sources', 'Источники')]
     return dict(title='Калькулятор комиссий Wildberries 2026 (FBW / FBS / DBS) | SellerFee',
                 desc='Бесплатный калькулятор Wildberries: КВВ по предметам (FBW/FBS/DBS), логистика 46+14 ₽/л × коэффициент, скидки FBS. Официальный PDF и инструкции, ₽.',
                 h1='Калькулятор комиссий Wildberries', lede='КВВ по предмету для FBW, FBS и DBS, логистика по объёму с коэффициентом склада — затем выплата и маржа в рублях.',

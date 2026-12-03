@@ -68,7 +68,7 @@ def main():
     assert VERIFIED == '2026-10-26', 'This change must not reverify rates'
     assert D.modified('zh/tiktok-shop/malaysia/') == '2026-11-14'
     assert D.modified('zh/shopee/malaysia/') == '2026-11-14'
-    assert D.modified('zh/') == '2026-11-14'
+    assert D.modified('zh/') == '2026-12-03'  # homepage depth sections, 3 Dec 2026
     assert D.modified('en/tiktok-shop/malaysia/') != '2026-11-14'
     assert D.modified('zh/guides/tiktok-shop-malaysia-commission-changes-october-2026/') != '2026-11-14'
     assert D.modified('unknown/') is None

@@ -1,6 +1,8 @@
 """Simplified Chinese calculator pages and guides. Numbers from markets.compute() / rate files only."""
 from markets import MARKETS, compute
 from site_helpers import money, pct, ex_table
+import content_depth as DEPTH
+import l10n
 
 MYO = MARKETS['tiktok-shop-my']['selector']['options']
 PHO = MARKETS['tiktok-shop-ph']['selector']['options']
@@ -139,7 +141,7 @@ def ph_zh():
     ph = compute('tiktok-shop-ph', sel='Phones & Electronics › Phones & Tablets', store='mall', price=8000, cost=6900)
     cheap = compute('tiktok-shop-ph', sel='Kitchenware', price=149, cost=60)
     shoes = compute('tiktok-shop-ph', sel='Shoes', store='mall', price=1900, sellerDisc=120)
-    toc = [('how', '菲律宾费用怎么算'), ('examples', '计算示例'), ('changes', '2026 年变化'), ('faq', '常见问题'), ('sources', '官方来源')]
+    toc = [('how', '菲律宾费用怎么算'), ('examples', '计算示例'), ('changes', '2026 年变化'), ('limits', '假设、限制与对账'), ('faq', '常见问题'), ('sources', '官方来源')]
     body = f'''
 <h2 id="how">TikTok Shop 菲律宾费用怎么算</h2>
 <p>菲律宾站对每笔成功签收订单扣除五项费用。以下费率均为 TikTok 公布的<strong>含税（含 VAT）</strong>数字。</p>
@@ -170,6 +172,7 @@ def ph_zh():
 <tr><td>2026年11月1日（据报道）</td><td>卖家成长费公告：菲律宾时间 0 点起对所有卖家的每笔成功订单收取；生活方式类（大家电除外）1.5%，据报道由 1% 上调；电子、杂货、大家电维持 1%。计算器已按此费率计算，与 TikTok 官方费用总览（页面日期 2026年10月13日）一致。我们于 2026年11月21日再次抓取该官方页面：费率未变，且仍未提及 11月1日，因此变更日期仍属“据报道”，尚未在该官方页面上得到确认。</td></tr>
 <tr><td>未变</td><td>佣金（2025年1月15日表）、交易手续费 2.24%、物流服务费 5.5%/5% 封顶 ₱100。</td></tr>
 </tbody></table></div>
+{l10n.localize('zh', DEPTH.ph_depth_html())}
 '''
     faq = [
      ('2026 年菲律宾卖家费用有哪些？', '类目佣金（Marketplace 5%–7.3%，Mall 5%–9.1%）、交易手续费 2.24%、物流服务费 5.5%/5%（每件封顶 ₱100）、订单处理费 ₱5、卖家成长费 1% 或 1.5%。均为含税。'),
@@ -303,7 +306,7 @@ def ozon_zh():
              oz_heavy='非标件', acq='收单', fees='费用合计', payout='结算', cost='商品成本', profit='利润')
     fbo, t_fbo = _ru_ex('ozon', L, price=1500, cost=450, vol=1.5)
     fbs, t_fbs = _ru_ex('ozon', L, store='fbs', price=1500, cost=450, vol=1.5)
-    toc = [('models', 'FBO / FBS / realFBS'), ('commission', '按价位的佣金'), ('example', '计算示例'), ('faq', '常见问题'), ('sources', '官方来源')]
+    toc = [('models', 'FBO / FBS / realFBS'), ('commission', '按价位的佣金'), ('example', '计算示例'), ('limits', '假设、限制与对账'), ('faq', '常见问题'), ('sources', '官方来源')]
     body = f'''
 <p class="callout"><b>核实日期 2026年10月26日。</b>类目佣金取自 Ozon 自 <b>2026年8月28日</b> 起生效的 XLSX；FBO/FBS 物流取自 <b>2026年10月30日</b> 起的 XLSX。规则见「Полный список комиссий и тарифов」（2026年10月7日版）。</p>
 <h2 id="models">FBO、FBS 与 realFBS</h2>
@@ -323,6 +326,7 @@ def ozon_zh():
 {t_fbs}
 <p>FBS 另加 10 ₽ 处理费；两集群均为莫斯科时物流与末端与 FBO 相同。</p>
 <div class="callout warn"><b>本计算器未建模：</b>非本地 FBO 加价、FBO Fresh、部分仓优惠、退货与超期仓储等。请以 Seller Edu 为准。</div>
+{l10n.localize('zh', DEPTH.ozon_depth_html())}
 '''
     faq = [
      ('Ozon FBO 和 FBS 佣金一样吗？', '价位档一致；FBS 另加处理费，物流与末端仍按线路与体积计。'),
@@ -339,7 +343,7 @@ def wb_zh():
     L = dict(net='商品小计', wb_comm='佣金（КВВ）', wb_log='配送至买家', fees='费用合计', payout='结算', cost='商品成本', profit='利润', acq='收单')
     fbw, t_fbw = _ru_ex('wildberries', L, price=1500, cost=450, vol=1.5, coef=170)
     fbs, t_fbs = _ru_ex('wildberries', L, store='fbs', price=1500, cost=450, vol=1.5, coef=170)
-    toc = [('how', 'КВВ 与物流'), ('example', '计算示例'), ('faq', '常见问题'), ('sources', '官方来源')]
+    toc = [('how', 'КВВ 与物流'), ('example', '计算示例'), ('limits', '假设、限制与对账'), ('faq', '常见问题'), ('sources', '官方来源')]
     body = f'''
 <p class="callout"><b>核实日期 2026年10月26日。</b>КВВ 取自 Wildberries 自 <b>2026年7月7日</b> 起的 PDF；物流说明页更新于 <b>2026年10月19日</b>。基础物流 46+14 ₽/升 × 仓库系数，自 2026年8月15日起俄罗斯仓系数多为 170%。</p>
 <h2 id="how">佣金（КВВ）与物流</h2>
@@ -354,6 +358,7 @@ def wb_zh():
 <p>费用 {RUB(fbw['total'])} · 利润 {RUB(fbw['profit'])}（{fbw['margin']:.1f}%）。</p>
 <h3>FBS</h3>
 {t_fbs}
+{l10n.localize('zh', DEPTH.wb_depth_html())}
 '''
     faq = [
      ('仓库系数 170% 是什么？', '自 2026年8月15日起，俄罗斯境内多数 WB 仓配送系数为 170%；超大件常为 100%。请在卖家中心「费率」核对你的仓。'),
