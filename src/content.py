@@ -1,6 +1,7 @@
 """Written content. Every number is either taken from the rate files (src/data) or computed with markets.compute()."""
 from markets import MARKETS, compute, idx
 from site_helpers import money, pct, ex_table
+import content_depth as DEPTH
 
 MYO = MARKETS['tiktok-shop-my']['selector']['options']; PHO = MARKETS['tiktok-shop-ph']['selector']['options']
 myr = lambda n: next(o for o in MYO if o['n'] == n)['r']
@@ -146,7 +147,7 @@ def ph_page():
     ph = compute('tiktok-shop-ph', sel='Phones & Electronics › Phones & Tablets', store='mall', price=8000, cost=6900)
     cheap = compute('tiktok-shop-ph', sel='Kitchenware', price=149, cost=60)
     shoes = compute('tiktok-shop-ph', sel='Shoes', store='mall', price=1900, sellerDisc=120)
-    toc = [('how', 'How TikTok Shop Philippines fees work'), ('examples', 'Worked examples'), ('changes', 'What changed in 2026'), ('rates', 'Commission and growth fee by category'), ('tips', 'Protecting your margin'), ('faq', 'FAQ'), ('sources', 'Sources')]
+    toc = [('how', 'How TikTok Shop Philippines fees work'), ('examples', 'Worked examples'), ('changes', 'What changed in 2026'), ('rates', 'Commission and growth fee by category'), ('tips', 'Protecting your margin'), ('limits', 'Assumptions, limitations and settlement checks'), ('faq', 'FAQ'), ('sources', 'Sources')]
     rows = ''.join(f"<tr><td>{o['g']}</td><td>{o['n']}</td><td class='n'>{pct(o['r']['mp'])}</td><td class='n'>{pct(o['r']['mall'])}</td><td class='n'>{pct(o['r']['growth'])}{'*' if o['note'] else ''}</td></tr>" for o in PHO)
     body = f'''
 <h2 id="how">How TikTok Shop Philippines fees work</h2>
@@ -200,6 +201,7 @@ def ph_page():
 <li><b>Price for the growth fee.</b> Fashion, beauty, health and lifestyle pay 1.5%. That is ₱7.49 on a ₱499 item, every order.</li>
 </ul>
 <p>See also: <a href="../../guides/tiktok-shop-pricing-target-margin/">pricing for a target margin</a> and <a href="../../guides/read-tiktok-shop-settlement-check-fees/">checking your settlement</a>.</p>
+{DEPTH.ph_depth_html()}
 '''
     faq = [
      ("What are TikTok Shop Philippines seller fees in 2026?", "Commission by category (Marketplace 5%–7.3%, Mall 5%–9.1%), a 2.24% transaction fee, a Shipping Service Fee of 5.5% (Marketplace) or 5% (Mall) capped at ₱100 per item, a ₱5 Order Processing Fee per delivered order and a Seller Growth Fee of 1% or 1.5%. All VAT inclusive."),
@@ -209,6 +211,7 @@ def ph_page():
      ("Is there a TikTok Shop fee increase on 1 November 2026?", "AMZ123 reported on 27 October 2026 that from 1 November the Seller Growth Fee is charged on every successful order for all sellers, and Lifestyle products (except Large Appliances) go from 1% to 1.5%. We fetched TikTok's official Introduction to Seller Fees page again on 21 November 2026; it was still dated 13 October 2026, listed the same 1% and 1.5% rates, and still did not mention 1 November. Treat the date as reported. The calculator already uses the rates on that official page."),
      ("Do new sellers pay commission?", "No. New sellers get 0% commission for 90 days. The other fees still apply."),
      ("Are these fees VAT inclusive?", "Yes. TikTok publishes all Philippine seller fee rates inclusive of VAT."),
+     ("What does this calculator leave out?", "Advertising, campaign co-funding, affiliate or creator commission unless you enter it, penalties, and third-party logistics bills outside TikTok's seller-fee overview. The ₱5 Order Processing Fee is not refunded if a delivered order is later returned. New-seller and first-50-order exemptions apply only when you turn those switches on. Kids' Fashion and Pet Supplies are assumed at a 1.5% growth fee because they are not named on TikTok's list."),
     ]
     return dict(
      title='TikTok Shop Philippines Seller Fee Calculator 2026 (₱5 Fee + Growth Fee)',

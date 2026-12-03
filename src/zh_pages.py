@@ -4,6 +4,8 @@ from markets import MARKETS, COMING, compute
 from sf_site import page, crumbs, badge, esc, ic, ptile, issue_url, VDATE, market_name
 from site_helpers import money
 import content as C
+import content_depth as DEPTH
+import l10n
 
 # Summaries (kept here so build.py C_SUM_ZH can stay optional)
 C_SUM_ZH = {
@@ -171,6 +173,7 @@ def home_zh():
 <div class="card reg"><div class="hd"><b>来源登记</b><span class="small muted">核实于 {VDATE["zh"]}</span></div>
 <p class="muted" style="padding:16px">每个计算器页面底部的「官方来源」都列出了所用文件、链接与核实日期。</p></div>
 </div></div></section>
+{l10n.localize('zh', DEPTH.home_depth_html())}
 <section class="s"><div class="wrap"><div class="sh"><div><p class="eyebrow">指南</p><h2 class="h2">最新指南</h2></div>
 <a class="btn btn-link" href="guides/">全部指南 {ic("arrow",14)}</a></div>
 <div class="cards">{''.join(gcard(path, g, 'zh') for g in guides)}</div>

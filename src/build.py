@@ -14,6 +14,7 @@ from sf_site import market_name
 from zh_pages import home_zh
 import embed as EMB
 import content_dates as D
+import content_depth as DEPTH
 ALL = ['en', 'zh', 'ru', 'ms']
 def ALT(suffix): return {l: f'{l}/{suffix}' for l in LANGS}          # every page exists in every language
 def LZ(lang, s): return l10n.text(lang, s)
@@ -351,6 +352,7 @@ def home(lang='en'):
 <div class="card reg"><div class="hd"><b>Source register</b><span class="small muted">Checked {VDATE["en"]}</span></div>
 <div class="tscroll"><table class="t"><thead><tr><th>Market</th><th>Source</th><th>Status</th></tr></thead><tbody>{srows}</tbody></table></div></div>
 </div></div></section>
+{DEPTH.home_depth_html()}
 <section class="s"><div class="wrap"><div class="sh"><div><p class="eyebrow">Guides</p><h2 class="h2">Latest guides</h2></div>
 <a class="btn btn-link" href="guides/">All guides {ic("arrow",14)}</a></div>
 <div class="cards"><!--GUIDES--></div>
@@ -415,6 +417,7 @@ def home_ru():
 <section class="s"><div class="wrap"><div class="sh"><div><p class="eyebrow">Гайды</p><h2 class="h2">Разборы тарифов</h2></div>
 <a class="btn btn-link" href="guides/">Все гайды {ic("arrow",14)}</a></div>
 <div class="cards">{''.join(gcard(path, g, 'ru') for g in guides)}</div></div></section>
+{LB('ru', DEPTH.home_depth_html())}
 <section class="s"><div class="wrap"><div class="sh"><div><p class="eyebrow">Другие площадки</p><h2 class="h2">TikTok Shop, Shopee, Lazada и Etsy</h2></div>
 <a class="btn btn-link" href="tiktok-shop/">Все рынки TikTok Shop {ic("arrow",14)}</a></div>
 <div class="cards">{other}</div></div></section>'''
@@ -459,6 +462,9 @@ def russia_hub(lang='en'):
 <p class="lead" style="margin-top:12px">Ozon, Wildberries and Yandex Market — FBO/FBS-style models, category commission, logistics and payment fees in rubles, from official seller documents.</p>
 <p class="muted" style="margin-top:8px">Also available in <a href="/ru/russia/" lang="ru">Русский</a>.</p></div></div>
 <section class="s"><div class="wrap"><div class="cards">{cards}</div>
+</div></section>
+{DEPTH.russia_hub_depth_html()}
+<section class="s"><div class="wrap">
 <div class="sh" style="margin-top:48px"><h2 class="h2">Guides</h2><a class="btn btn-link" href="../guides/">All guides {ic("arrow",14)}</a></div>
 <div class="cards"><!--GUIDES--></div></div></section>'''
     body = LB(lang, body).replace('<!--GUIDES-->', gcards(path, lang, guides)).replace('<!--CRUMBS-->', ch)
@@ -522,6 +528,7 @@ def static_pages(lang='en'):
 <h2>Independence</h2>
 <p>SellerFee is not affiliated with TikTok, Shopee, Lazada, Walmart, Etsy, Ozon, Wildberries, Yandex or any other marketplace. Marketplace fee estimates are never paid placements: we don’t take listing fees or kickbacks that change calculator results. Separately, we may earn a commission from disclosed affiliate links to third-party seller tools; those links never alter the maths.</p>
 <p>Found a wrong rate? <a href="{issue_url("Wrong rate: ", "Page:\nWhich fee:\nOfficial source:")}">Open a GitHub issue</a> with the page and the official source.</p>
+{DEPTH.about_depth_html()}
 '''
     P = {
      'about': ('About SellerFee', 'About SellerFee: who we are, how we verify marketplace fee rates and how the calculators work.', about),
@@ -641,7 +648,6 @@ def plumbing():
 <link rel="canonical" href="{BASE}en/">
 <link rel="alternate" hreflang="en" href="{BASE}en/"><link rel="alternate" hreflang="ms" href="{BASE}ms/"><link rel="alternate" hreflang="ru" href="{BASE}ru/"><link rel="alternate" hreflang="zh-CN" href="{BASE}zh/"><link rel="alternate" hreflang="x-default" href="{BASE}en/">
 <meta http-equiv="refresh" content="0; url=/en/"><meta name="robots" content="noindex,follow">
-{sf_site.ads_head()}
 <script>(function(){{var l=(navigator.language||'').toLowerCase();location.replace(l.indexOf('zh')===0?'/zh/':l.indexOf('ru')===0?'/ru/':l.indexOf('ms')===0?'/ms/':'/en/')}})()</script></head>
 <body><p>Redirecting to <a href="/en/">SellerFee (English)</a>…</p><p><a href="/en/">English</a> · <a href="/zh/">中文</a> · <a href="/ru/">Русский</a> · <a href="/ms/">Bahasa Melayu</a></p></body></html>''')
     write_llms_txt()
@@ -670,7 +676,7 @@ def plumbing():
             ))
     # GitHub Pages serves this one file for every missing URL: show the message in the language of the URL prefix
     blocks = ''.join(f'<div class="nf" data-l="{l}" lang="{LANGS[l]["html"]}"{"" if l == "en" else " hidden"}><h1>{esc(NF[l][0])}</h1><p>{esc(NF[l][1])}</p><p><a class="btn btn-primary" href="/{l}/">{esc(NF[l][2])}</a></p></div>' for l in ALL)
-    open(os.path.join(ROOT, '404.html'), 'w').write(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | SellerFee</title><meta name="robots" content="noindex">{sf_site.ads_head()}
+    open(os.path.join(ROOT, '404.html'), 'w').write(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | SellerFee</title><meta name="robots" content="noindex">
 <link rel="stylesheet" href="/assets/style.css"></head>
 <body><main class="wrap narrow spage">{blocks}</main>
 <script>(function(){{var m=location.pathname.match(/^\\/(zh|ru|ms)\\//);if(!m)return;var t={json.dumps({l: NF[l][0] + ' | SellerFee' for l in ALL}, ensure_ascii=False)};document.querySelectorAll('.nf').forEach(function(e){{e.hidden=e.getAttribute('data-l')!==m[1]}});document.documentElement.lang=document.querySelector('.nf[data-l='+m[1]+']').getAttribute('lang');document.title=t[m[1]]}})()</script></body></html>''')

@@ -1,35 +1,35 @@
 {
   "en/": {
-    "modified": "2026-10-28",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ms/": {
-    "modified": "2026-10-28",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ru/": {
-    "modified": "2026-10-28",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "zh/": {
-    "modified": "2026-11-14",
-    "source_commit": "2772c122f092dba73de0896cbd0ff90bb56583a5"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "en/tiktok-shop/": {
     "modified": "2026-10-28",
     "source_commit": "cf913fcd06c5dc4f4a038edcbe48426e869cebd3"
   },
   "en/russia/": {
-    "modified": "2026-10-26",
-    "source_commit": "85786701aae48b7ab8c79471d32e06deafd299f0"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "en/rate-changes/": {
     "modified": "2026-10-28",
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "en/about/": {
-    "modified": "2026-11-04",
-    "source_commit": "2c27ced028e33359573a15cc64d57030be1f4763"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "en/privacy/": {
     "modified": "2026-11-04",
@@ -52,16 +52,16 @@
     "source_commit": "cf913fcd06c5dc4f4a038edcbe48426e869cebd3"
   },
   "zh/russia/": {
-    "modified": "2026-10-27",
-    "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "zh/rate-changes/": {
     "modified": "2026-10-28",
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "zh/about/": {
-    "modified": "2026-11-21",
-    "source_commit": "243058f7a14b0ccfea6ca82d1648a8aa02823bff"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "zh/privacy/": {
     "modified": "2026-11-21",
@@ -84,16 +84,16 @@
     "source_commit": "cf913fcd06c5dc4f4a038edcbe48426e869cebd3"
   },
   "ru/russia/": {
-    "modified": "2026-10-27",
-    "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ru/rate-changes/": {
     "modified": "2026-10-28",
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "ru/about/": {
-    "modified": "2026-11-21",
-    "source_commit": "243058f7a14b0ccfea6ca82d1648a8aa02823bff"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ru/privacy/": {
     "modified": "2026-11-21",
@@ -116,16 +116,16 @@
     "source_commit": "cf913fcd06c5dc4f4a038edcbe48426e869cebd3"
   },
   "ms/russia/": {
-    "modified": "2026-10-27",
-    "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ms/rate-changes/": {
     "modified": "2026-10-28",
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "ms/about/": {
-    "modified": "2026-11-21",
-    "source_commit": "243058f7a14b0ccfea6ca82d1648a8aa02823bff"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ms/privacy/": {
     "modified": "2026-11-21",
@@ -160,20 +160,20 @@
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "en/tiktok-shop/philippines/": {
-    "modified": "2026-11-21",
-    "source_commit": "243058f7a14b0ccfea6ca82d1648a8aa02823bff"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "zh/tiktok-shop/philippines/": {
-    "modified": "2026-11-21",
-    "source_commit": "243058f7a14b0ccfea6ca82d1648a8aa02823bff"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ru/tiktok-shop/philippines/": {
-    "modified": "2026-11-21",
-    "source_commit": "243058f7a14b0ccfea6ca82d1648a8aa02823bff"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ms/tiktok-shop/philippines/": {
-    "modified": "2026-11-21",
-    "source_commit": "243058f7a14b0ccfea6ca82d1648a8aa02823bff"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "en/tiktok-shop/united-states/": {
     "modified": "2026-10-26",
@@ -336,36 +336,36 @@
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "en/ozon/": {
-    "modified": "2026-10-26",
-    "source_commit": "85786701aae48b7ab8c79471d32e06deafd299f0"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "zh/ozon/": {
-    "modified": "2026-10-26",
-    "source_commit": "e1b2126b4f9bdc5c08959354d944c674f35d9c38"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ru/ozon/": {
-    "modified": "2026-10-27",
-    "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ms/ozon/": {
-    "modified": "2026-10-27",
-    "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "en/wildberries/": {
-    "modified": "2026-10-26",
-    "source_commit": "85786701aae48b7ab8c79471d32e06deafd299f0"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "zh/wildberries/": {
-    "modified": "2026-10-26",
-    "source_commit": "e1b2126b4f9bdc5c08959354d944c674f35d9c38"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ru/wildberries/": {
-    "modified": "2026-10-27",
-    "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ms/wildberries/": {
-    "modified": "2026-10-27",
-    "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
+    "modified": "2026-12-03",
+    "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "en/yandex-market/": {
     "modified": "2026-10-26",

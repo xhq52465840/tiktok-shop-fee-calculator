@@ -1,0 +1,774 @@
+# Unique usefulness sections added 3 December 2026 (homepage, PH / Ozon / WB calculators, Russia hub, about).
+
+@@ 88306943fe
+en: Method
+zh: 方法
+ru: Метод
+ms: Kaedah
+
+@@ 5103bd38b0
+en: How these calculators work, and where they stop
+zh: 这些计算器怎么算，以及算到哪里为止
+ru: Как работают эти калькуляторы и где они останавливаются
+ms: Bagaimana kalkulator ini berfungsi, dan di mana ia berhenti
+
+@@ 291ccd4046
+en: SellerFee is a set of fee and profit calculators for people who sell on marketplaces. Each page loads the official category tables we have on file, applies the published formula for that market, and shows every modelled fee, the payout and the margin. There are {0} live calculators and {1} category (or subject) rows in the rate files. The figures in the tools are estimates. Your seller centre remains the source of truth for your account.
+zh: SellerFee 是一组面向在线市场卖家的费用与利润计算器。每个页面载入我们已存档的官方类目费率表，按该市场已公布的公式计算，并列出每一项已建模费用、结算额与利润率。目前有 {0} 个已上线计算器，费率文件中共有 {1} 条类目（或品类）记录。工具中的数字是估算值。你的卖家中心才是账户的最终依据。
+ru: SellerFee — набор калькуляторов комиссий и прибыли для продавцов на маркетплейсах. Каждая страница загружает официальные таблицы категорий, которые у нас есть, применяет опубликованную формулу для этого рынка и показывает каждую смоделированную комиссию, выплату и маржу. Сейчас {0} рабочих калькуляторов и {1} строк категорий (или предметов) в файлах тарифов. Цифры в инструментах — оценки. Источник истины по вашему аккаунту — личный кабинет продавца.
+ms: SellerFee ialah satu set kalkulator yuran dan untung untuk orang yang menjual di marketplace. Setiap halaman memuatkan jadual kategori rasmi yang kami ada, menggunakan formula yang diterbitkan untuk pasaran itu, dan memaparkan setiap yuran yang dimodelkan, bayaran keluar dan margin. Terdapat {0} kalkulator langsung dan {1} baris kategori (atau subjek) dalam fail kadar. Angka dalam alat ialah anggaran. Pusat penjual anda kekal sebagai sumber kebenaran untuk akaun anda.
+
+@@ c0a33bf55b
+en: How to use a calculator
+zh: 如何使用计算器
+ru: Как пользоваться калькулятором
+ms: Cara menggunakan kalkulator
+
+@@ cdf85a31d9
+en: Open the market you actually sell on — fees are not interchangeable across countries or platforms.
+zh: 打开你实际在卖的那个市场——不同国家或平台的费用不能互相套用。
+ru: Откройте рынок, на котором вы реально продаёте: комиссии нельзя переносить с страны на страну или с площадки на площадку.
+ms: Buka pasaran yang anda benar-benar jual — yuran tidak boleh ditukar merentas negara atau platform.
+
+@@ e5c11eb488
+en: Pick the category and store or fulfilment type that match the listing (Marketplace or Mall, FBO or FBS, and so on).
+zh: 选择与该商品一致的类目，以及店铺或履约类型（Marketplace 或 Mall、FBO 或 FBS 等）。
+ru: Выберите категорию и тип магазина или фулфилмента, которые совпадают с карточкой (Marketplace или Mall, FBO или FBS и так далее).
+ms: Pilih kategori serta jenis kedai atau penunaian yang sepadan dengan senarai (Marketplace atau Mall, FBO atau FBS, dan sebagainya).
+
+@@ 5204eb574e
+en: Enter the selling price, any seller-funded discount, product cost, and buyer-paid shipping if the fee base includes it.
+zh: 填入售价、卖家出资的折扣、商品成本，以及（若费用基数包含运费）买家支付的运费。
+ru: Введите цену продажи, скидку за ваш счёт, себестоимость и доставку, оплаченную покупателем, если она входит в базу комиссии.
+ms: Masukkan harga jualan, sebarang diskaun ditanggung penjual, kos produk, dan penghantaran dibayar pembeli jika asas yuran merangkuminya.
+
+@@ 9423419516
+en: Turn on programmes that apply to you (new-seller commission waiver, BXP, Order Processing Fee exemption, warehouse coefficient, and similar). Leave them off if you are not in the programme.
+zh: 打开适用于你的项目（新卖家佣金减免、BXP、订单处理费豁免、仓库系数等）。如果你不在该项目中，请保持关闭。
+ru: Включите программы, которые на вас распространяются (нулевая комиссия для новых продавцов, BXP, освобождение от Order Processing Fee, коэффициент склада и подобные). Если вы не в программе, оставьте переключатели выключенными.
+ms: Hidupkan program yang terpakai kepada anda (penepian komisen penjual baharu, BXP, pengecualian Order Processing Fee, pekali gudang, dan seumpamanya). Biarkan ia dimatikan jika anda tidak dalam program itu.
+
+@@ 84748b8d31
+en: If your settlement shows a different rate, edit the figure under “Fee rates used”. The official table is the default, not a lock.
+zh: 如果结算单上的费率不同，请在「Fee rates used」下修改数字。官方费率表只是默认值，不是锁定值。
+ru: Если в отчёте о выплатах другая ставка, поправьте цифру в блоке «Fee rates used». Официальная таблица — значение по умолчанию, а не жёсткая фиксация.
+ms: Jika settlement anda menunjukkan kadar berbeza, sunting angka di bawah “Fee rates used”. Jadual rasmi ialah lalai, bukan kunci.
+
+@@ 60a9640aaa
+en: The result is a line-by-line fee list, the payout after those fees, and profit after the product cost and any extra costs you typed in (your own shipping, affiliate commission, packaging, ads). Platform-funded vouchers do not reduce your fees or payout in the models that follow the official rules.
+zh: 结果是逐项费用清单、扣除这些费用后的结算额，以及减去商品成本和你另外填写的费用（自付运费、联盟佣金、包装、广告）后的利润。在遵循官方规则的模型里，平台出资的优惠券不会降低你的费用或结算额。
+ru: Результат — построчный список комиссий, выплата после этих комиссий и прибыль после себестоимости и любых дополнительных расходов, которые вы ввели (своя доставка, комиссия аффилиата, упаковка, реклама). Ваучеры за счёт платформы не уменьшают ваши комиссии и выплату в моделях, которые следуют официальным правилам.
+ms: Hasilnya ialah senarai yuran baris demi baris, bayaran keluar selepas yuran itu, dan untung selepas kos produk serta sebarang kos tambahan yang anda taip (penghantaran sendiri, komisen afiliasi, pembungkusan, iklan). Baucar ditanggung platform tidak mengurangkan yuran atau bayaran keluar anda dalam model yang mengikuti peraturan rasmi.
+
+@@ ec4db964db
+en: How we handle rates
+zh: 我们如何处理费率
+ru: Как мы работаем со ставками
+ms: Cara kami mengendalikan kadar
+
+@@ 136959a893
+en: <b1>Official sources only.</b1> Every live rate comes from the platform’s own seller help or official file. If we cannot verify a market from those sources, we do not publish a calculator for it (Amazon and eBay are in that queue).
+zh: <b1>只用官方来源。</b1>每条已上线费率都来自平台自己的卖家帮助中心或官方文件。如果无法从这些来源核实某个市场，我们就不会为它发布计算器（Amazon 和 eBay 目前在这个队列里）。
+ru: <b1>Только официальные источники.</b1> Каждая рабочая ставка взята из справки продавца или официального файла площадки. Если рынок нельзя проверить по этим источникам, калькулятор для него не публикуем (Amazon и eBay сейчас в этой очереди).
+ms: <b1>Sumber rasmi sahaja.</b1> Setiap kadar langsung datang daripada bantuan penjual platform itu sendiri atau fail rasmi. Jika kami tidak dapat mengesahkan sesuatu pasaran daripada sumber itu, kami tidak menerbitkan kalkulator untuknya (Amazon dan eBay ada dalam giliran itu).
+
+@@ e803d736f7
+en: <b1>Two dates on every calculator.</b1> “Rates verified {0} October {1}” is the last time we checked the official rate cards used in the maths. “Content updated” is when the explanation on the page last changed. A clearer article does not mean the fees were re-verified that day.
+zh: <b1>每个计算器上有两个日期。</b1>「费率核实于 {1} 年 10 月 {0} 日」是我们最后一次核对用于计算的官方费率表的时间。「内容更新」是该页说明最近一次修改的时间。把文章写得更清楚，并不等于那天重新核实了费率。
+ru: <b1>На каждом калькуляторе две даты.</b1> «Ставки проверены {0} октября {1}» — это последний раз, когда мы сверили официальные тарифные карты, которые используются в расчёте. «Содержание обновлено» — когда в последний раз менялось пояснение на странице. Более ясный текст не означает, что ставки в тот день перепроверяли заново.
+ms: <b1>Dua tarikh pada setiap kalkulator.</b1> “Kadar disahkan {0} Oktober {1}” ialah kali terakhir kami menyemak kad kadar rasmi yang digunakan dalam kiraan. “Kandungan dikemas kini” ialah apabila penjelasan pada halaman itu terakhir berubah. Artikel yang lebih jelas tidak bermakna yuran disahkan semula pada hari itu.
+
+@@ 7aa7071ba8
+en: <b1>Editable rates.</b1> When a platform publishes a rate but not a complete formula, or when your contract differs, the rate field is editable. We say so on the page.
+zh: <b1>费率可改。</b1>如果平台公布了费率但没有完整公式，或你的合同与公开表不同，费率栏可以编辑。页面上会说明这一点。
+ru: <b1>Ставки можно править.</b1> Если площадка опубликовала ставку, но не полную формулу, или ваш договор отличается, поле ставки можно редактировать. Мы пишем об этом на странице.
+ms: <b1>Kadar boleh disunting.</b1> Apabila platform menerbitkan kadar tetapi bukan formula lengkap, atau kontrak anda berbeza, medan kadar boleh disunting. Kami nyatakan demikian pada halaman itu.
+
+@@ 5a06ff023b
+en: <b1>No invented figures.</b1> Unpublished percentages (for example a public Ozon or Wildberries acquiring rate) are left blank for you to fill in from your contract or payout report.
+zh: <b1>不编造数字。</b1>未公布的百分比（例如公开的 Ozon 或 Wildberries 收单费率）会留空，由你根据合同或结算报告自行填写。
+ru: <b1>Никаких выдуманных цифр.</b1> Неопубликованные проценты (например, публичная ставка эквайринга Ozon или Wildberries) оставляем пустыми, чтобы вы вписали их из договора или отчёта о выплатах.
+ms: <b1>Tiada angka dicipta.</b1> Peratusan yang tidak diterbitkan (contohnya kadar acquiring awam Ozon atau Wildberries) dibiarkan kosong supaya anda isi daripada kontrak atau laporan bayaran anda.
+
+@@ e71f83ef31
+en: The source list and verification date for each market are listed on that calculator. The method is also summarised on the <a1>about page</a1>.
+zh: 每个市场的来源清单和核实日期都写在对应的计算器上。方法也在<a1>关于页面</a1>中有摘要。
+ru: Список источников и дата проверки по каждому рынку указаны на соответствующем калькуляторе. Метод также кратко описан на <a1>странице «О проекте»</a1>.
+ms: Senarai sumber dan tarikh pengesahan bagi setiap pasaran disenaraikan pada kalkulator itu. Kaedah itu juga diringkaskan di <a1>halaman tentang</a1>.
+
+@@ 6788132e16
+en: What the default total leaves out
+zh: 默认合计里没有算进去的部分
+ru: Чего нет в сумме по умолчанию
+ms: Apa yang jumlah lalai tinggalkan
+
+@@ f229b7382d
+en: Unless a page explicitly models them, the default total does not include advertising or campaign co-funding, penalties, warehouse storage beyond a noted exception, return logistics beyond a noted exception, or account-specific waivers that never appear on the public rate card. Logistics examples use the route, volume and coefficient stated on that page; a different warehouse or destination will change the result. Always check one real settlement or payout report against the calculator before you reprice a catalogue.
+zh: 除非某页明确建模，默认合计不包括广告或活动共担、罚金、已注明例外之外的仓储、已注明例外之外的退货物流，以及从未出现在公开费率表上的账户级减免。物流示例使用该页写明的线路、体积和系数；换仓库或目的地，结果就会变。在重新定价整个目录之前，请务必拿一笔真实结算或打款报告与计算器核对。
+ru: Если страница явно это не моделирует, в сумме по умолчанию нет рекламы и софинансирования акций, штрафов, хранения сверх оговорённого исключения, возвратной логистики сверх оговорённого исключения и индивидуальных льгот, которых нет в публичной тарифной карте. Примеры логистики используют маршрут, объём и коэффициент, указанные на странице; другой склад или направление изменят результат. Всегда сверьте один реальный отчёт о начислениях или выплатах с калькулятором, прежде чем переоценивать каталог.
+ms: Melainkan sesuatu halaman memodelkannya secara nyata, jumlah lalai tidak merangkumi pengiklanan atau pembiayaan bersama kempen, penalti, storan gudang di luar pengecualian yang dinyatakan, logistik pulangan di luar pengecualian yang dinyatakan, atau penepian khusus akaun yang tidak pernah muncul pada kad kadar awam. Contoh logistik menggunakan laluan, isipadu dan pekali yang dinyatakan pada halaman itu; gudang atau destinasi berbeza akan menukar hasilnya. Sentiasa semak satu settlement atau laporan bayaran sebenar dengan kalkulator sebelum anda menetapkan semula harga katalog.
+
+@@ ab82689647
+en: Worked fee snapshot (not a like-for-like ranking)
+zh: 费用实例快照（不是同一口径的平台排名）
+ru: Снимок расчётов комиссий (это не сопоставимый рейтинг площадок)
+ms: Petikan yuran kerja (bukan kedudukan yang setara)
+
+@@ d64343f5ce
+en: These rows reuse the default worked examples already shown on each calculator, with rates last verified {0} October {1}. They are <b1>not</b1> a ranking of platforms: the categories, currencies, fulfilment models and included fee lines are different, and some markets (especially Russian FBO/FBW beauty or apparel) have very high published commissions on mid-price goods. The point is to show how each fee stack adds up under stated assumptions, then to send you to the calculator where you can change those assumptions.
+zh: 这些行复用各计算器页上已有的默认计算示例，费率最近核实于 {1} 年 10 月 {0} 日。它们<b1>不是</b1>平台排名：类目、货币、履约模式和计入的费用项都不同，而且有些市场（尤其是俄罗斯 FBO/FBW 的美妆或服装）对中等价位商品公布的佣金非常高。目的是在写明的假设下看出费用如何累加，然后进入对应计算器去改这些假设。
+ru: Эти строки повторяют стандартные примеры, уже показанные на каждом калькуляторе, со ставками, последний раз проверенными {0} октября {1}. Это <b1>не</b1> рейтинг площадок: категории, валюты, модели фулфилмента и состав комиссий различаются, а на некоторых рынках (особенно российские FBO/FBW в красоте или одежде) официальные комиссии на товары средней цены очень высоки. Задача — показать, как складывается пакет комиссий при заявленных допущениях, и отправить вас в калькулятор, где эти допущения можно изменить.
+ms: Baris ini menggunakan semula contoh kerja lalai yang sudah dipaparkan pada setiap kalkulator, dengan kadar terakhir disahkan {0} Oktober {1}. Ia <b1>bukan</b1> kedudukan platform: kategori, mata wang, model penunaian dan baris yuran yang disertakan berbeza, dan sesetengah pasaran (terutamanya kecantikan atau pakaian FBO/FBW Rusia) mempunyai komisen diterbitkan yang sangat tinggi pada barangan harga pertengahan. Tujuannya ialah menunjukkan bagaimana setiap tindanan yuran bertambah di bawah andaian yang dinyatakan, kemudian menghantar anda ke kalkulator di mana anda boleh menukar andaian itu.
+
+@@ 677dd56d84
+en: Assumptions for this row
+zh: 本行假设
+ru: Допущения для этой строки
+ms: Andaian untuk baris ini
+
+@@ f3a27281f4
+en: Platform fees
+zh: 平台费用
+ru: Комиссии площадки
+ms: Yuran platform
+
+@@ 0e9b8286c2
+en: Take on price
+zh: 占售价比例
+ru: Доля от цены
+ms: Bahagian daripada harga
+
+@@ 3b9df880d8
+en: Fee stack in this example
+zh: 本例中的费用构成
+ru: Состав комиссий в этом примере
+ms: Tindanan yuran dalam contoh ini
+
+@@ 6eaac6da9c
+en: Marketplace, Womenswear & Underwear, ₱{0}, no buyer shipping, not in a new-seller or Order Processing Fee exemption.
+zh: Marketplace，Womenswear & Underwear，₱{0}，无买家运费，不在新卖家或订单处理费豁免期内。
+ru: Marketplace, Womenswear & Underwear, ₱{0}, без доставки за счёт покупателя, без освобождения для нового продавца и без льготы по Order Processing Fee.
+ms: Marketplace, Womenswear & Underwear, ₱{0}, tiada penghantaran pembeli, bukan dalam pengecualian penjual baharu atau Order Processing Fee.
+
+@@ b91b845446
+en: Commission + {0}% transaction fee + Shipping Service Fee ({1}%, ₱{2} cap) + ₱{3} Order Processing Fee + {4}% Seller Growth Fee, all VAT-inclusive.
+zh: 佣金 + {0}% 交易手续费 + 物流服务费（{1}%，封顶 ₱{2}）+ ₱{3} 订单处理费 + {4}% 卖家成长费，均为含 VAT。
+ru: Комиссия + {0}% transaction fee + Shipping Service Fee ({1}%, потолок ₱{2}) + Order Processing Fee ₱{3} + Seller Growth Fee {4}%, все суммы с НДС.
+ms: Komisen + yuran transaksi {0}% + Shipping Service Fee ({1}%, had ₱{2}) + Order Processing Fee ₱{3} + Seller Growth Fee {4}%, semua termasuk VAT.
+
+@@ 064e433817
+en: Marketplace, Beauty & Personal Care › Skincare, RM {0}, rates in force from {1} October {2}, no BXP, no buyer shipping.
+zh: Marketplace，Beauty & Personal Care › Skincare，RM {0}，自 {2} 年 10 月 {1} 日起生效的费率，未开通 BXP，无买家运费。
+ru: Marketplace, Beauty & Personal Care › Skincare, RM {0}, ставки с {1} октября {2}, без BXP, без доставки за счёт покупателя.
+ms: Marketplace, Beauty & Personal Care › Skincare, RM {0}, kadar berkuat kuasa dari {1} Oktober {2}, tiada BXP, tiada penghantaran pembeli.
+
+@@ e4dbcd2103
+en: Category commission + {0}% transaction fee + RM {1} Platform Support Fee.
+zh: 类目佣金 + {0}% 交易手续费 + RM {1} 平台支持费。
+ru: Комиссия категории + {0}% transaction fee + Platform Support Fee RM {1}.
+ms: Komisen kategori + yuran transaksi {0}% + Platform Support Fee RM {1}.
+
+@@ 4dd17957ac
+en: Ozon (Russia)
+zh: Ozon（俄罗斯）
+ru: Ozon (Россия)
+ms: Ozon (Rusia)
+
+@@ c6b19fe555
+en: FBO, Красота и гигиена › Косметика для ухода ({0}% above {1} ₽), {2} {3} ₽, {4} L, Moscow → Moscow logistics, acquiring left at {5}.
+zh: FBO，Красота и гигиена › Косметика для ухода（高于 {1} ₽ 为 {0}%），{2} {3} ₽，{4} L，莫斯科 → 莫斯科物流，收单费率留为 {5}。
+ru: FBO, Красота и гигиена › Косметика для ухода ({0}% выше {1} ₽), {2} {3} ₽, {4} л, логистика Москва → Москва, эквайринг оставлен равным {5}.
+ms: FBO, Красота и гигиена › Косметика для ухода ({0}% di atas {1} ₽), {2} {3} ₽, {4} L, logistik Moscow → Moscow, acquiring dibiarkan {5}.
+
+@@ a9b3e7288a
+en: Category/price-band commission + cluster logistics + {0} ₽ last-mile. Acquiring is not a published public percentage, so it is omitted unless you type it in.
+zh: 按类目/价位档的佣金 + 集群物流 + {0} ₽ 末端配送。收单没有已公布的公开百分比，因此除非你自行填写，否则不计入。
+ru: Вознаграждение по категории и ценовой полосе + логистика кластеров + последняя миля {0} ₽. Публичного процента эквайринга нет, поэтому он не учитывается, пока вы его не впишете.
+ms: Komisen kategori/jalur harga + logistik kluster + last-mile {0} ₽. Acquiring bukan peratusan awam yang diterbitkan, jadi ia ditinggalkan melainkan anda taipkannya.
+
+@@ 581c3bfaee
+en: Wildberries (Russia)
+zh: Wildberries（俄罗斯）
+ru: Wildberries (Россия)
+ms: Wildberries (Rusia)
+
+@@ 04bbcec10f
+en: FBW, Одежда › Футболки ({0}% КВВ), {1} {2} ₽, {3} L, warehouse coefficient {4}%. Acquiring left at {5}.
+zh: FBW，Одежда › Футболки（КВВ {0}%），{1} {2} ₽，{3} L，仓库系数 {4}%。收单费率留为 {5}。
+ru: FBW, Одежда › Футболки (КВВ {0}%), {1} {2} ₽, {3} л, коэффициент склада {4}%. Эквайринг оставлен равным {5}.
+ms: FBW, Одежда › Футболки (КВВ {0}%), {1} {2} ₽, {3} L, pekali gudang {4}%. Acquiring dibiarkan {5}.
+
+@@ 3ef9c39cda
+en: Subject КВВ + volume logistics × warehouse coefficient. Acquiring is omitted unless you type it in.
+zh: 按品类的 КВВ + 体积物流 × 仓库系数。除非你自行填写，否则不计入收单费。
+ru: КВВ по предмету + логистика по объёму × коэффициент склада. Эквайринг не учитывается, пока вы его не впишете.
+ms: КВВ subjek + logistik isipadu × pekali gudang. Acquiring ditinggalkan melainkan anda taipkannya.
+
+@@ e6b63edf97
+en: Yandex Market (Russia)
+zh: Yandex Market（俄罗斯）
+ru: Яндекс Маркет (Россия)
+ms: Yandex Market (Rusia)
+
+@@ 8ac15b48f6
+en: Default face-care category, {0} {1} ₽, {2} L, weekly payout, calculator defaults for fulfilment.
+zh: 默认面部护理类目，{0} {1} ₽，{2} L，每周结算，履约方式按计算器默认。
+ru: Категория ухода за лицом по умолчанию, {0} {1} ₽, {2} л, еженедельная выплата, модель фулфилмента — как в калькуляторе по умолчанию.
+ms: Kategori penjagaan wajah lalai, {0} {1} ₽, {2} L, bayaran mingguan, lalai penunaian kalkulator.
+
+@@ ac7ef8fdba
+en: Placement and the fulfilment/payment lines the official tables publish for that model. Confirm payout frequency and the {0}% low-price tariff if they apply to you.
+zh: 展示费以及官方表格为该履约模式公布的配送/支付费用项。请确认打款周期，以及 {0}% 低价费率是否适用于你。
+ru: Размещение и строки доставки/оплаты, которые официальные таблицы публикуют для этой модели. Проверьте периодичность выплат и тариф {0}% для низких цен, если они к вам относятся.
+ms: Penempatan serta baris penunaian/pembayaran yang diterbitkan jadual rasmi untuk model itu. Sahkan kekerapan bayaran dan tarif harga rendah {0}% jika ia terpakai kepada anda.
+
+@@ b5b891b979
+en: Take on price = platform fees in that example ÷ selling price. Product cost affects profit, not this take-rate column. Open a row’s calculator to edit category, fulfilment, volume or exemptions.
+zh: 占售价比例 = 该例中的平台费用 ÷ 售价。商品成本影响利润，不影响这一列。打开该行对应的计算器，可改类目、履约、体积或豁免。
+ru: Доля от цены = комиссии площадки в этом примере ÷ цена продажи. Себестоимость влияет на прибыль, но не на этот столбец. Откройте калькулятор строки, чтобы изменить категорию, фулфилмент, объём или льготы.
+ms: Bahagian daripada harga = yuran platform dalam contoh itu ÷ harga jualan. Kos produk menjejaskan untung, bukan lajur kadar ambilan ini. Buka kalkulator baris itu untuk menyunting kategori, penunaian, isipadu atau pengecualian.
+
+@@ 4888745ed9
+en: How to check a result against a settlement
+zh: 如何用结算单核对结果
+ru: Как сверить результат с отчётом о начислениях
+ms: Cara menyemak hasil dengan settlement
+
+@@ ea4c8c64ad
+en: Pick one delivered order in Seller Center (or the payout report for Ozon, Wildberries or Yandex Market).
+zh: 在 Seller Center 中选一笔已签收订单（Ozon、Wildberries 或 Yandex Market 则用打款报告）。
+ru: Возьмите один доставленный заказ в Seller Center (или отчёт о выплатах для Ozon, Wildberries или Яндекс Маркета).
+ms: Pilih satu pesanan yang telah dihantar dalam Seller Center (atau laporan bayaran untuk Ozon, Wildberries atau Yandex Market).
+
+@@ 38c315d1e8
+en: Write down the item subtotal after your discount, buyer-paid shipping, and each named fee line.
+zh: 记下折扣后的商品小计、买家支付的运费，以及每一条具名费用。
+ru: Запишите сумму товаров после вашей скидки, доставку за счёт покупателя и каждую поименованную строку комиссии.
+ms: Catatkan subjumlah item selepas diskaun anda, penghantaran dibayar pembeli, dan setiap baris yuran yang dinamakan.
+
+@@ 12a9842216
+en: Enter the same inputs in the matching calculator, with the same category and store type.
+zh: 在对应的计算器中填入相同输入，并选择相同的类目和店铺类型。
+ru: Введите те же данные в подходящий калькулятор, с той же категорией и типом магазина.
+ms: Masukkan input yang sama dalam kalkulator yang sepadan, dengan kategori dan jenis kedai yang sama.
+
+@@ fdabd31c47
+en: Compare each fee line, not only the total. If one line differs, check the base (shipping included or not, cap applied or not) and whether an exemption applied to that order.
+zh: 逐项比较每一条费用，不要只看合计。如果某一条对不上，检查计费基数（是否含运费、是否触发封顶）以及该订单是否适用豁免。
+ru: Сравнивайте каждую строку комиссии, а не только итог. Если одна строка расходится, проверьте базу (входит ли доставка, сработал ли потолок) и применялась ли к заказу льгота.
+ms: Bandingkan setiap baris yuran, bukan jumlah sahaja. Jika satu baris berbeza, semak asas (penghantaran disertakan atau tidak, had dipakai atau tidak) dan sama ada pengecualian terpakai pada pesanan itu.
+
+@@ f8d153b98b
+en: For TikTok Shop settlements there is a longer walkthrough in <a1>how to read a settlement and check the fees</a1>.
+zh: 关于 TikTok Shop 结算，更完整的步骤见<a1>如何阅读结算单并核对费用</a1>。
+ru: Для сверки отчётов TikTok Shop есть более подробная инструкция: <a1>как читать отчёт и проверять комиссии</a1>.
+ms: Untuk settlement TikTok Shop terdapat panduan yang lebih panjang dalam <a1>cara membaca settlement dan menyemak yuran</a1>.
+
+@@ 660297744a
+en: How the three fee stacks differ
+zh: 三种费用结构有何不同
+ru: Чем различаются три пакета комиссий
+ms: Bagaimana ketiga-tiga tindanan yuran berbeza
+
+@@ 8a34c245e5
+en: Ozon, Wildberries and Yandex Market all split commission (or placement) from logistics, and all offer a fulfilled-by-the-platform model plus at least one self-ship model. They do not use the same category trees, the same volume rules, or the same published extras, so you cannot convert a percentage from one cabinet into another. The calculators keep the official tables separate on purpose.
+zh: Ozon、Wildberries 和 Yandex Market 都把佣金（或展示费）与物流分开，并且都提供平台履约模式以及至少一种自行发货模式。它们的类目树、体积规则和已公布的附加费并不相同，因此不能把一个后台的百分比直接换算到另一个。计算器刻意把官方费率表分开保存。
+ru: Ozon, Wildberries и Яндекс Маркет отделяют вознаграждение (или размещение) от логистики и предлагают модель «фулфилмент площадки» плюс как минимум одну модель самостоятельной доставки. У них разные деревья категорий, правила объёма и набор опубликованных доплат, поэтому процент из одного кабинета нельзя перенести в другой. Калькуляторы специально держат официальные таблицы раздельно.
+ms: Ozon, Wildberries dan Yandex Market semuanya memisahkan komisen (atau penempatan) daripada logistik, dan semuanya menawarkan model dipenuhi platform plus sekurang-kurangnya satu model hantar sendiri. Mereka tidak menggunakan pokok kategori, peraturan isipadu atau extras yang diterbitkan yang sama, jadi anda tidak boleh menukar peratusan daripada satu kabinet ke yang lain. Kalkulator sengaja mengekalkan jadual rasmi secara berasingan.
+
+@@ b11d664986
+en: The snapshot below uses each calculator’s own default worked example, all at {0} {1} ₽ and {2} L with a {3} ₽ product cost, and rates last verified {4} October {5}. It is not a “which platform is cheaper” ranking: Ozon’s default is a {6}% cosmetics commission, Wildberries’ default is a {7}% T-shirt КВВ, and Yandex Market’s default is a face-care placement example. Change the category and fulfilment on each page before you compare a real SKU.
+zh: 下面的快照使用各计算器自己的默认示例，均为 {0} {1} ₽、{2} L、商品成本 {3} ₽，费率最近核实于 {5} 年 10 月 {4} 日。这不是「哪个平台更便宜」的排名：Ozon 默认是 {6}% 的化妆品佣金，Wildberries 默认是 {7}% 的 T 恤 КВВ，Yandex Market 默认是面部护理的展示费示例。在比较真实 SKU 之前，请先在各页改类目和履约方式。
+ru: Снимок ниже использует собственный пример каждого калькулятора: везде {0} {1} ₽ и {2} л при себестоимости {3} ₽, ставки последний раз проверены {4} октября {5}. Это не рейтинг «где дешевле»: у Ozon по умолчанию комиссия {6}% на косметику, у Wildberries — КВВ {7}% на футболки, у Яндекс Маркета — пример размещения для ухода за лицом. Прежде чем сравнивать реальный SKU, смените категорию и фулфилмент на каждой странице.
+ms: Petikan di bawah menggunakan contoh kerja lalai setiap kalkulator, semuanya pada {0} {1} ₽ dan {2} L dengan kos produk {3} ₽, dan kadar terakhir disahkan {4} Oktober {5}. Ia bukan kedudukan “platform mana lebih murah”: lalai Ozon ialah komisen kosmetik {6}%, lalai Wildberries ialah КВВ T-shirt {7}%, dan lalai Yandex Market ialah contoh penempatan penjagaan wajah. Tukar kategori dan penunaian pada setiap halaman sebelum anda membandingkan SKU sebenar.
+
+@@ 4de8a6eb62
+en: Default example used here
+zh: 此处使用的默认示例
+ru: Пример по умолчанию, использованный здесь
+ms: Contoh lalai yang digunakan di sini
+
+@@ 0aac2ddd73
+en: Platform fees on {0} {1} ₽
+zh: {0} {1} ₽ 上的平台费用
+ru: Комиссии площадки с {0} {1} ₽
+ms: Yuran platform pada {0} {1} ₽
+
+@@ 5f99b3c09b
+en: FBO, care cosmetics ({0}% above {1} ₽), {2} L, Moscow → Moscow, acquiring {3}.
+zh: FBO，护理化妆品（高于 {1} ₽ 为 {0}%），{2} L，莫斯科 → 莫斯科，收单 {3}。
+ru: FBO, косметика ухода ({0}% выше {1} ₽), {2} л, Москва → Москва, эквайринг {3}.
+ms: FBO, kosmetik penjagaan ({0}% di atas {1} ₽), {2} L, Moscow → Moscow, acquiring {3}.
+
+@@ fe6580e596
+en: FBW, T-shirts ({0}% КВВ), {1} L, warehouse coefficient {2}%, acquiring {3}.
+zh: FBW，T 恤（КВВ {0}%），{1} L，仓库系数 {2}%，收单 {3}。
+ru: FBW, футболки (КВВ {0}%), {1} л, коэффициент склада {2}%, эквайринг {3}.
+ms: FBW, T-shirt (КВВ {0}%), {1} L, pekali gudang {2}%, acquiring {3}.
+
+@@ 6b8f1f5b36
+en: Default face-care category, {0} L, weekly payout, calculator fulfilment defaults.
+zh: 默认面部护理类目，{0} L，每周结算，履约方式按计算器默认。
+ru: Категория ухода за лицом по умолчанию, {0} л, еженедельная выплата, фулфилмент — как в калькуляторе по умолчанию.
+ms: Kategori penjagaan wajah lalai, {0} L, bayaran mingguan, lalai penunaian kalkulator.
+
+@@ e37a7af0e1
+en: <b1>Ozon</b1> — commission depends on fulfilment and on a {0} / {1} ₽ price band; FBO and FBS also pay cluster logistics and a {2} ₽ last-mile. realFBS is commission only. Acquiring is not a published public percentage.
+zh: <b1>Ozon</b1>——佣金取决于履约模式以及 {0} / {1} ₽ 的价位档；FBO 和 FBS 还要支付集群物流和 {2} ₽ 末端配送。realFBS 通常只收佣金。收单没有已公布的公开百分比。
+ru: <b1>Ozon</b1> — вознаграждение зависит от схемы фулфилмента и ценовой полосы {0} / {1} ₽; FBO и FBS также платят логистику кластеров и последнюю милю {2} ₽. realFBS — только вознаграждение. Публичного процента эквайринга нет.
+ms: <b1>Ozon</b1> — komisen bergantung pada penunaian dan jalur harga {0} / {1} ₽; FBO dan FBS juga membayar logistik kluster dan last-mile {2} ₽. realFBS ialah komisen sahaja. Acquiring bukan peratusan awam yang diterbitkan.
+
+@@ b1196f67d5
+en: <b1>Wildberries</b1> — subject-level КВВ differs for FBW, FBS and DBS. FBW/FBS logistics is a volume tariff times a warehouse coefficient ({0}% for ordinary WB warehouses since {1} August {2}). DBS is commission only.
+zh: <b1>Wildberries</b1>——按品类的 КВВ 在 FBW、FBS 和 DBS 下不同。FBW/FBS 物流是体积资费乘以仓库系数（自 {2} 年 8 月 {1} 日起，普通 WB 仓为 {0}%）。DBS 通常只收佣金。
+ru: <b1>Wildberries</b1> — КВВ по предмету различается для FBW, FBS и DBS. Логистика FBW/FBS — тариф по объёму, умноженный на коэффициент склада ({0}% для обычных складов WB с {1} августа {2}). DBS — только комиссия.
+ms: <b1>Wildberries</b1> — КВВ peringkat subjek berbeza untuk FBW, FBS dan DBS. Logistik FBW/FBS ialah tarif isipadu didarab pekali gudang ({0}% untuk gudang WB biasa sejak {1} Ogos {2}). DBS ialah komisen sahaja.
+
+@@ ffbbfb65fa
+en: <b1>Yandex Market</b1> — placement plus the FBY/FBS/DBS logistics and payment lines in the official tables, including the {0}% low-price tariff where it applies. Storage is free in a published window to {1} December {2}; do not assume that lasts.
+zh: <b1>Yandex Market</b1>——展示费，加上官方表格中 FBY/FBS/DBS 的物流与支付费用项，并在适用时包含 {0}% 低价费率。仓储在已公布的窗口内免费至 {2} 年 12 月 {1} 日；不要假设这会一直持续。
+ru: <b1>Яндекс Маркет</b1> — размещение плюс строки логистики и оплаты FBY/FBS/DBS из официальных таблиц, включая тариф {0}% для низких цен, где он действует. Хранение бесплатно в опубликованном окне до {1} декабря {2}; не считайте, что это сохранится навсегда.
+ms: <b1>Yandex Market</b1> — penempatan plus baris logistik dan pembayaran FBY/FBS/DBS dalam jadual rasmi, termasuk tarif harga rendah {0}% apabila ia terpakai. Storan percuma dalam tetingkap yang diterbitkan hingga {1} Disember {2}; jangan anggap ia berterusan.
+
+@@ 58bcc67a67
+en: Open the matching calculator to edit category, volume, route or coefficient, and read the limitations on that page — storage, returns and acquiring are often left out of the default total on purpose. Found a tariff we missed? The official file and the verification date are listed under Sources on each calculator.
+zh: 打开对应的计算器可改类目、体积、线路或系数，并阅读该页的限制说明——仓储、退货和收单常常被有意排除在默认合计之外。发现我们遗漏的资费？官方文件和核实日期列在每个计算器的「官方来源」下。
+ru: Откройте нужный калькулятор, чтобы изменить категорию, объём, маршрут или коэффициент, и прочитайте ограничения на той странице: хранение, возвраты и эквайринг часто намеренно не входят в сумму по умолчанию. Нашли тариф, который мы пропустили? Официальный файл и дата проверки указаны в блоке «Источники» на каждом калькуляторе.
+ms: Buka kalkulator yang sepadan untuk menyunting kategori, isipadu, laluan atau pekali, dan baca had pada halaman itu — storan, pulangan dan acquiring sering ditinggalkan daripada jumlah lalai dengan sengaja. Jumpa tarif yang kami terlepas? Fail rasmi dan tarikh pengesahan disenaraikan di bawah Sumber pada setiap kalkulator.
+
+@@ acd34d4b12
+en: The two dates on each calculator
+zh: 每个计算器上的两个日期
+ru: Две даты на каждом калькуляторе
+ms: Dua tarikh pada setiap kalkulator
+
+@@ e690f0bb65
+en: Each calculator shows a rate-verification date and, separately, a content-updated date. The rate-verification date is {0} October {1} for the live tools: that is the last time we checked the official rate cards used in the maths. The content-updated date is when the explanation, examples or limitations on that page last changed. Updating an article does not move the verification date, and we do not back-date explanations to look like a fresh rate check.
+zh: 每个计算器会分别标明费率核实日期和内容更新日期。对已上线工具而言，费率核实日期是 {1} 年 10 月 {0} 日：那是我们最后一次核对用于计算的官方费率表。内容更新日期是该页的说明、示例或限制最近一次修改的时间。更新文章不会改动核实日期，我们也不会倒填说明日期来假装刚刚重新核实过费率。
+ru: На каждом калькуляторе есть дата проверки ставок и отдельно дата обновления текста. Для рабочих инструментов дата проверки ставок — {0} октября {1}: в последний раз мы тогда сверили официальные тарифные карты, которые используются в расчёте. Дата обновления текста — когда в последний раз менялись пояснения, примеры или ограничения на странице. Правка статьи не сдвигает дату проверки, и мы не ставим объяснениям задним числом дату, чтобы это выглядело как свежая сверка тарифов.
+ms: Setiap kalkulator menunjukkan tarikh pengesahan kadar dan, secara berasingan, tarikh kandungan dikemas kini. Tarikh pengesahan kadar ialah {0} Oktober {1} untuk alat langsung: itu kali terakhir kami menyemak kad kadar rasmi yang digunakan dalam kiraan. Tarikh kandungan dikemas kini ialah apabila penjelasan, contoh atau had pada halaman itu terakhir berubah. Mengemas kini artikel tidak mengalihkan tarikh pengesahan, dan kami tidak menarkhkan penjelasan ke belakang supaya nampak seperti semakan kadar baharu.
+
+@@ 2621c56bd6
+en: What the default totals leave out
+zh: 默认合计里没有算进去的部分
+ru: Чего нет в суммах по умолчанию
+ms: Apa yang jumlah lalai tinggalkan
+
+@@ 1f17a6be47
+en: A default result is only as complete as the official fee card we could verify. Advertising, campaign co-funding, penalties, most storage and return-logistics charges, and unpublished contract rates (including acquiring percentages that a platform does not post publicly) are left out unless the page says otherwise or you type them in. Logistics always depends on the route, volume and coefficient stated in the example. If we only have a rate and not a formula, the field is editable and the page says so.
+zh: 默认结果的完整程度，取决于我们能够核实的官方费率表。广告、活动共担、罚金、大多数仓储与退货物流费用，以及未公开的合同费率（包括平台未公开公布的收单百分比），除非该页另有说明或你自行填入，否则都不计入。物流始终取决于示例中写明的线路、体积和系数。如果我们只有费率而没有公式，该字段可编辑，并且页面会说明。
+ru: Результат по умолчанию полон ровно настолько, насколько полна официальная тарифная карта, которую удалось проверить. Реклама, софинансирование акций, штрафы, большинство хранения и возвратной логистики, а также неопубликованные договорные ставки (включая проценты эквайринга, которые площадка не публикует) не входят в расчёт, если страница не говорит иное или вы не вписали их сами. Логистика всегда зависит от маршрута, объёма и коэффициента, указанных в примере. Если есть только ставка, но нет формулы, поле можно редактировать — и на странице это сказано.
+ms: Hasil lalai hanya selengkap kad yuran rasmi yang dapat kami sahkan. Pengiklanan, pembiayaan bersama kempen, penalti, kebanyakan caj storan dan logistik pulangan, serta kadar kontrak yang tidak diterbitkan (termasuk peratusan acquiring yang platform tidak siarkan secara awam) dikecualikan melainkan halaman menyatakan sebaliknya atau anda taipkannya. Logistik sentiasa bergantung pada laluan, isipadu dan pekali yang dinyatakan dalam contoh. Jika kami hanya mempunyai kadar dan bukan formula, medan itu boleh disunting dan halaman menyatakan demikian.
+
+@@ ff6bdb5e49
+en: Use one real settlement or payout report as a check before you reprice a catalogue. If a published official rate disagrees with our table, <a1>open a GitHub issue</a1> with the page and the official source.
+zh: 在重新定价整个目录之前，请用一笔真实结算或打款报告做核对。如果已公布的官方费率与我们的表不一致，请<a1>在 GitHub 提交 issue</a1>，并附上页面和官方来源。
+ru: Перед переоценкой каталога сверьте один реальный отчёт о начислениях или выплатах. Если официальная опубликованная ставка не совпадает с нашей таблицей, <a1>откройте issue на GitHub</a1> и приложите страницу и официальный источник.
+ms: Gunakan satu settlement atau laporan bayaran sebenar sebagai semakan sebelum anda menetapkan semula harga katalog. Jika kadar rasmi yang diterbitkan tidak sepadan dengan jadual kami, <a1>buka isu GitHub</a1> dengan halaman dan sumber rasmi.
+
+@@ 90651c2ef1
+en: Assumptions, limitations and how to check a settlement
+zh: 假设、限制以及如何核对结算
+ru: Допущения, ограничения и как сверить отчёт о начислениях
+ms: Andaian, had dan cara menyemak settlement
+
+@@ ec108f9181
+en: The calculator uses the official TikTok Shop Philippines fee overview we last verified on {0} October {1}, with the official figures re-fetched on {2} November {3} (unchanged). Editorial notes on this page were last reviewed on {4} December {5}; that is not a new rate verification.
+zh: 本计算器使用我们最近于 {1} 年 10 月 {0} 日核实的 TikTok Shop 菲律宾官方费用总览，并在 {3} 年 11 月 {2} 日再次抓取官方数字（未变）。本页说明性注释最近审阅于 {5} 年 12 月 {4} 日；这不是一次新的费率核实。
+ru: Калькулятор использует официальный обзор комиссий TikTok Shop Philippines, который мы последний раз проверяли {0} октября {1}; официальные цифры повторно загружались {2} ноября {3} (без изменений). Редакторские примечания на этой странице последний раз просматривались {4} декабря {5}; это не новая проверка ставок.
+ms: Kalkulator menggunakan tinjauan yuran rasmi TikTok Shop Philippines yang terakhir kami sahkan pada {0} Oktober {1}, dengan angka rasmi diambil semula pada {2} November {3} (tidak berubah). Nota editorial pada halaman ini terakhir disemak pada {4} Disember {5}; itu bukan pengesahan kadar baharu.
+
+@@ 1d5b19931e
+en: What we assume
+zh: 我们假设了什么
+ru: Что мы предполагаем
+ms: Apa yang kami andaikan
+
+@@ b81f6dc9dc
+en: <b1>Local published tables.</b1> Marketplace and Mall commission, the {0}% transaction fee, the {1}%/{2}% Shipping Service Fee with a ₱{3}-per-item cap, the ₱{4} Order Processing Fee, and the {5}%/{6}% Seller Growth Fee, all VAT-inclusive as TikTok publishes them.
+zh: <b1>当地已公布的费率表。</b1>Marketplace 与 Mall 佣金、{0}% 交易手续费、{1}%/{2}% 物流服务费（每件封顶 ₱{3}）、₱{4} 订单处理费，以及 {5}%/{6}% 卖家成长费，均为 TikTok 公布的含 VAT 数字。
+ru: <b1>Опубликованные местные таблицы.</b1> Комиссия Marketplace и Mall, transaction fee {0}%, Shipping Service Fee {1}%/{2}% с потолком ₱{3} за единицу, Order Processing Fee ₱{4} и Seller Growth Fee {5}%/{6}%, все с НДС, как публикует TikTok.
+ms: <b1>Jadual tempatan yang diterbitkan.</b1> Komisen Marketplace dan Mall, yuran transaksi {0}%, Shipping Service Fee {1}%/{2}% dengan had ₱{3} seunit, Order Processing Fee ₱{4}, dan Seller Growth Fee {5}%/{6}%, semuanya termasuk VAT sebagaimana TikTok menerbitkannya.
+
+@@ 0ce97b9783
+en: <b1>Bases.</b1> Commission, Shipping Service Fee and Seller Growth Fee are applied to item price minus seller-funded discount. The growth-fee base is our assumption: TikTok’s overview states the rate but not the base; check one settlement line (growth fee ÷ discounted item subtotal should be {0}% or {1}%). The transaction fee is applied to the discounted item subtotal plus buyer-paid shipping, the base TikTok described from July {2}.
+zh: <b1>计费基数。</b1>佣金、物流服务费和卖家成长费按「售价 − 卖家出资折扣」计算。成长费的基数是我们的假设：TikTok 的总览给出了费率但未说明基数；请用一笔结算核对（成长费 ÷ 折扣后商品小计应为 {0}% 或 {1}%）。交易手续费按「折扣后商品小计 + 买家运费」计算，这是 TikTok 自 {2} 年 7 月起描述的基数。
+ru: <b1>Базы расчёта.</b1> Комиссия, Shipping Service Fee и Seller Growth Fee считаются от цены товара минус скидка продавца. База growth fee — наше допущение: в обзоре TikTok указана ставка, но не база; проверьте одну строку отчёта (growth fee ÷ сумма товара после скидки должна дать {0}% или {1}%). Transaction fee считается от суммы товара после скидки плюс доставка, оплаченная покупателем, — такая база описана TikTok с июля {2}.
+ms: <b1>Asas.</b1> Komisen, Shipping Service Fee dan Seller Growth Fee dikenakan pada harga item tolak diskaun ditanggung penjual. Asas yuran pertumbuhan ialah andaian kami: tinjauan TikTok menyatakan kadar tetapi bukan asas; semak satu baris settlement (yuran pertumbuhan ÷ subjumlah item selepas diskaun sepatutnya {0}% atau {1}%). Yuran transaksi dikenakan pada subjumlah item selepas diskaun plus penghantaran dibayar pembeli, iaitu asas yang diterangkan TikTok dari Julai {2}.
+
+@@ 5b166ba232
+en: <b1>Exemptions are off until you turn them on.</b1> New-seller {0}% commission, the following-month Order Processing Fee holiday for new sellers, and the first {1} orders each month for existing sellers are optional switches. The table below assumes none of those apply, so you see the full published stack.
+zh: <b1>豁免默认关闭，需你手动打开。</b1>新卖家 {0}% 佣金、新卖家次月的订单处理费假期，以及现有卖家每月前 {1} 单的豁免，都是可选开关。下表假设这些都不适用，以便你看到完整的已公布费用结构。
+ru: <b1>Льготы выключены, пока вы их не включите.</b1> Комиссия {0}% для новых продавцов, каникулы по Order Processing Fee в следующем месяце для новых продавцов и первые {1} заказов каждого месяца для действующих продавцов — необязательные переключатели. Таблица ниже предполагает, что ничего из этого не применяется, чтобы был виден полный опубликованный пакет.
+ms: <b1>Pengecualian dimatikan sehingga anda menghidupkannya.</b1> Komisen penjual baharu {0}%, cuti Order Processing Fee bulan berikutnya untuk penjual baharu, dan {1} pesanan pertama setiap bulan untuk penjual sedia ada ialah suis pilihan. Jadual di bawah mengandaikan tiada satu pun terpakai, supaya anda melihat tindanan penuh yang diterbitkan.
+
+@@ beb7767cac
+en: <b1>Kids' Fashion and Pet Supplies</b1> are not named on TikTok’s Seller Growth Fee list; the calculator assumes {0}%, matching our earlier note under the category table.
+zh: <b1>Kids' Fashion 和 Pet Supplies</b1>未出现在 TikTok 的 Seller Growth Fee 名单中；计算器按 {0}% 估算，与类目表下方先前的说明一致。
+ru: <b1>Kids' Fashion и Pet Supplies</b1> не названы в списке Seller Growth Fee TikTok; калькулятор предполагает {0}%, как уже указано в примечании под таблицей категорий.
+ms: <b1>Kids' Fashion dan Pet Supplies</b1> tidak dinamakan dalam senarai Seller Growth Fee TikTok; kalkulator mengandaikan {0}%, sepadan dengan nota kami sebelum ini di bawah jadual kategori.
+
+@@ ef0c888af1
+en: What this calculator does not include
+zh: 本计算器不包括什么
+ru: Чего этот калькулятор не учитывает
+ms: Apa yang kalkulator ini tidak sertakan
+
+@@ ee58c8780b
+en: Advertising, campaign co-funding, affiliate or creator commission (enter creator commission in the calculator if you pay it), penalties, or warehouse and third-party logistics bills outside TikTok’s seller-fee overview.
+zh: 广告、活动共担、联盟或创作者佣金（若你需要支付，请在计算器中填入创作者佣金）、罚金，以及 TikTok 卖家费用总览之外的仓储和第三方物流费用。
+ru: Реклама, софинансирование акций, комиссия аффилиата или автора (введите комиссию автора в калькуляторе, если вы её платите), штрафы, а также складские и сторонние логистические счета вне обзора комиссий продавца TikTok.
+ms: Pengiklanan, pembiayaan bersama kempen, komisen afiliasi atau pencipta (masukkan komisen pencipta dalam kalkulator jika anda membayarnya), penalti, atau bil gudang dan logistik pihak ketiga di luar tinjauan yuran penjual TikTok.
+
+@@ 20bd333f1f
+en: The Order Processing Fee on an order that is later returned: TikTok does not refund the ₱{0} after a successful delivery.
+zh: 已签收后又退货的订单处理费：成功签收后 TikTok 不会退还这 ₱{0}。
+ru: Order Processing Fee по заказу, который позже вернули: TikTok не возвращает ₱{0} после успешной доставки.
+ms: Order Processing Fee pada pesanan yang kemudian dipulangkan: TikTok tidak membayar balik ₱{0} selepas penghantaran berjaya.
+
+@@ 944cf6d8d3
+en: Account-specific contracts or unpublished promotions. If your settlement disagrees, edit the rate fields.
+zh: 针对特定账户的合同或未公布的促销。如果结算单不一致，请编辑费率栏。
+ru: Индивидуальные договоры или неопубликованные акции. Если отчёт не совпадает, правьте поля ставок.
+ms: Kontrak khusus akaun atau promosi yang tidak diterbitkan. Jika settlement anda tidak sepadan, sunting medan kadar.
+
+@@ d2d75fb826
+en: How the ₱{0} Order Processing Fee changes the take rate
+zh: ₱{0} 订单处理费如何改变费用占售价的比例
+ru: Как фиксированная Order Processing Fee ₱{0} меняет долю комиссий в цене
+ms: Bagaimana Order Processing Fee ₱{0} menukar kadar ambilan
+
+@@ cf4f51058f
+en: The four percentage fees scale with price (the Shipping Service Fee stops rising once {0}% of the discounted item price reaches ₱{1}, at about ₱{2} for Marketplace). The ₱{3} fee does not scale. On a ₱{4} Womenswear Marketplace order with no discount or exemption — the same example as above — TikTok keeps ₱{5}, or {6}% of the price, of which ₱{7} is a fixed slice. At low prices that slice is a large share of the sale; at high prices the cap on the Shipping Service Fee matters more than the ₱{8}.
+zh: 四项百分比费用随售价增加（物流服务费在折扣后商品价格的 {0}% 达到 ₱{1} 后不再上升，Marketplace 大约在 ₱{2}）。₱{3} 这笔费用不随售价变化。以一件无折扣、无豁免的 ₱{4} Marketplace 女装订单为例——与上文同一示例——TikTok 扣 ₱{5}，占售价 {6}%，其中 ₱{7} 是固定部分。低价时这一块占销售额的比重很大；高价时，物流服务费封顶比这 ₱{8} 更关键。
+ru: Четыре процентные комиссии растут вместе с ценой (Shipping Service Fee перестаёт расти, когда {0}% от цены товара после скидки достигает ₱{1}, примерно при ₱{2} для Marketplace). Сбор ₱{3} не масштабируется. На заказе Womenswear Marketplace за ₱{4} без скидки и льгот — том же примере, что выше — TikTok удерживает ₱{5}, или {6}% цены, из которых ₱{7} — фиксированная часть. На низкой цене эта часть составляет большую долю продажи; на высокой важнее потолок Shipping Service Fee, чем ₱{8}.
+ms: Empat yuran peratusan menskala dengan harga (Shipping Service Fee berhenti naik apabila {0}% daripada harga item selepas diskaun mencapai ₱{1}, kira-kira ₱{2} untuk Marketplace). Yuran ₱{3} tidak menskala. Pada pesanan Womenswear Marketplace ₱{4} tanpa diskaun atau pengecualian — contoh yang sama seperti di atas — TikTok menahan ₱{5}, atau {6}% daripada harga, yang mana ₱{7} ialah bahagian tetap. Pada harga rendah bahagian itu ialah bahagian besar jualan; pada harga tinggi had Shipping Service Fee lebih penting daripada ₱{8}.
+
+@@ 481c535b88
+en: Commission {0}%
+zh: 佣金 {0}%
+ru: Комиссия {0}%
+ms: Komisen {0}%
+
+@@ f2506509fe
+en: Transaction {0}%
+zh: 交易手续费 {0}%
+ru: Transaction fee {0}%
+ms: Transaksi {0}%
+
+@@ a40dc0cc2d
+en: Shipping Service Fee {0}%
+zh: 物流服务费 {0}%
+ru: Shipping Service Fee {0}%
+ms: Shipping Service Fee {0}%
+
+@@ afe6e3c522
+en: Growth {0}%
+zh: 成长费 {0}%
+ru: Growth fee {0}%
+ms: Pertumbuhan {0}%
+
+@@ 8c64e26ba3
+en: All five fees
+zh: 五项费用合计
+ru: Все пять комиссий
+ms: Kelima-lima yuran
+
+@@ 6e1ee5d064
+en: Category fixed as Marketplace Womenswear &amp; Underwear ({0}% commission, {1}% growth fee), quantity {2}, no seller discount, no buyer shipping, no exemptions. Rates verified {3} October {4}. Change any of those inputs in the calculator above.
+zh: 类目固定为 Marketplace Womenswear &amp; Underwear（佣金 {0}%，成长费 {1}%），数量 {2}，无卖家折扣，无买家运费，无豁免。费率核实于 {4} 年 10 月 {3} 日。可在上方计算器中修改任一输入。
+ru: Категория зафиксирована как Marketplace Womenswear &amp; Underwear (комиссия {0}%, growth fee {1}%), количество {2}, без скидки продавца, без доставки за счёт покупателя, без льгот. Ставки проверены {3} октября {4}. Любой из этих параметров можно изменить в калькуляторе выше.
+ms: Kategori ditetapkan sebagai Marketplace Womenswear &amp; Underwear (komisen {0}%, yuran pertumbuhan {1}%), kuantiti {2}, tiada diskaun penjual, tiada penghantaran pembeli, tiada pengecualian. Kadar disahkan {3} Oktober {4}. Tukar mana-mana input itu dalam kalkulator di atas.
+
+@@ 1f0c2a5951
+en: How to check this against a Philippines settlement
+zh: 如何用菲律宾结算单核对
+ru: Как сверить это с отчётом TikTok Shop Philippines
+ms: Cara menyemak ini dengan settlement Filipina
+
+@@ 0bd171ac70
+en: Open one successfully delivered order in TikTok Shop Seller Center and note the item subtotal after your discount, buyer-paid shipping, and each fee line: commission, transaction fee, Shipping Service Fee, Order Processing Fee, Seller Growth Fee.
+zh: 在 TikTok Shop Seller Center 打开一笔已成功签收的订单，记下折扣后的商品小计、买家运费，以及每一条费用：佣金、交易手续费、物流服务费、订单处理费、卖家成长费。
+ru: Откройте один успешно доставленный заказ в TikTok Shop Seller Center и запишите сумму товара после вашей скидки, доставку за счёт покупателя и каждую строку: комиссию, transaction fee, Shipping Service Fee, Order Processing Fee, Seller Growth Fee.
+ms: Buka satu pesanan yang berjaya dihantar dalam TikTok Shop Seller Center dan catat subjumlah item selepas diskaun anda, penghantaran dibayar pembeli, dan setiap baris yuran: komisen, yuran transaksi, Shipping Service Fee, Order Processing Fee, Seller Growth Fee.
+
+@@ 81968da37e
+en: Enter the same price, discount, category, store type and shipping in this calculator. Turn on the Order Processing Fee exemption if this order was one of your first {0} in the month, or if you were in the new-seller holiday.
+zh: 在本计算器中填入相同的售价、折扣、类目、店铺类型和运费。如果该单属于当月前 {0} 单，或你处于新卖家假期，请打开订单处理费豁免。
+ru: Введите ту же цену, скидку, категорию, тип магазина и доставку в этом калькуляторе. Включите освобождение от Order Processing Fee, если этот заказ был одним из первых {0} в месяце или вы были в каникулах для новых продавцов.
+ms: Masukkan harga, diskaun, kategori, jenis kedai dan penghantaran yang sama dalam kalkulator ini. Hidupkan pengecualian Order Processing Fee jika pesanan ini antara {0} yang pertama dalam bulan itu, atau jika anda dalam cuti penjual baharu.
+
+@@ 22d1a45be6
+en: For the growth fee, divide the settlement line by the discounted item subtotal. You should get {0}% or {1}% for that category. If you do not, edit the growth rate or tell us — the official overview still does not state the base.
+zh: 对于成长费，用结算单上的该行除以折扣后商品小计。对该类目你应得到 {0}% 或 {1}%。如果对不上，请修改成长费率或告诉我们——官方总览目前仍未说明基数。
+ru: Для growth fee разделите строку в отчёте на сумму товара после скидки. Должно получиться {0}% или {1}% для этой категории. Если нет, поправьте ставку growth fee или напишите нам: в официальном обзоре база по-прежнему не указана.
+ms: Untuk yuran pertumbuhan, bahagikan baris settlement dengan subjumlah item selepas diskaun. Anda sepatutnya mendapat {0}% atau {1}% untuk kategori itu. Jika tidak, sunting kadar pertumbuhan atau beritahu kami — tinjauan rasmi masih tidak menyatakan asas.
+
+@@ 495a7e1917
+en: For the Shipping Service Fee, check whether the ₱{0} cap applied. For the transaction fee, check whether buyer-paid shipping was in the base.
+zh: 对于物流服务费，检查是否触发了 ₱{0} 封顶。对于交易手续费，检查买家运费是否计入基数。
+ru: Для Shipping Service Fee проверьте, сработал ли потолок ₱{0}. Для transaction fee проверьте, входила ли в базу доставка, оплаченная покупателем.
+ms: Untuk Shipping Service Fee, semak sama ada had ₱{0} dipakai. Untuk yuran transaksi, semak sama ada penghantaran dibayar pembeli ada dalam asas.
+
+@@ 822b065e7c
+en: A longer, general walkthrough is in <a1>how to read a TikTok Shop settlement</a1>. The Philippines-only growth fee is explained in the <a2>Seller Growth Fee guide</a2>.
+zh: 更通用的步骤见<a1>如何阅读 TikTok Shop 结算单</a1>。仅适用于菲律宾的成长费见<a2>Seller Growth Fee 指南</a2>。
+ru: Более общая инструкция — в материале <a1>как читать отчёт TikTok Shop</a1>. Growth fee только для Филиппин разобрана в <a2>руководстве по Seller Growth Fee</a2>.
+ms: Panduan umum yang lebih panjang ada dalam <a1>cara membaca settlement TikTok Shop</a1>. Yuran pertumbuhan khusus Filipina dijelaskan dalam <a2>panduan Seller Growth Fee</a2>.
+
+@@ a79b25b15c
+en: Assumptions, limitations and how to check a payout
+zh: 假设、限制以及如何核对打款
+ru: Допущения, ограничения и как сверить выплату
+ms: Andaian, had dan cara menyemak bayaran
+
+@@ 2f8198d042
+en: Rates in this calculator were last verified on {0} October {1}: commission from Ozon’s category XLSX in force from {2} August {3}, logistics from the FBO/FBS XLSX in force from {4} October {5} (those logistics figures were rechecked on {6} November {7} and were unchanged). The notes below were added on {8} December {9} and do not re-verify the tariffs.
+zh: 本计算器中的费率最近核实于 {1} 年 10 月 {0} 日：佣金来自 Ozon 自 {3} 年 8 月 {2} 日起生效的类目 XLSX，物流来自自 {5} 年 10 月 {4} 日起生效的 FBO/FBS XLSX（这些物流数字已于 {7} 年 11 月 {6} 日复核，未变）。以下说明添加于 {9} 年 12 月 {8} 日，并不重新核实这些资费。
+ru: Ставки в этом калькуляторе последний раз проверены {0} октября {1}: вознаграждение из категориального XLSX Ozon, действующего с {2} августа {3}, логистика из XLSX FBO/FBS, действующего с {4} октября {5} (эти цифры логистики перепроверялись {6} ноября {7} и не изменились). Примечания ниже добавлены {8} декабря {9} и не являются повторной проверкой тарифов.
+ms: Kadar dalam kalkulator ini terakhir disahkan pada {0} Oktober {1}: komisen daripada XLSX kategori Ozon yang berkuat kuasa dari {2} Ogos {3}, logistik daripada XLSX FBO/FBS yang berkuat kuasa dari {4} Oktober {5} (angka logistik itu disemak semula pada {6} November {7} dan tidak berubah). Nota di bawah ditambah pada {8} Disember {9} dan tidak mengesahkan semula tarif.
+
+@@ d981fa7869
+en: What we assume in the default example
+zh: 默认示例中的假设
+ru: Что мы предполагаем в примере по умолчанию
+ms: Apa yang kami andaikan dalam contoh lalai
+
+@@ 68565b7e10
+en: Category <x1/>, unit price {0} {1} ₽ (the &gt;{2} ₽ band, {3}% commission), volume {4} L, Moscow → Moscow cluster pair, last-mile {5} ₽, FBO processing not applicable, acquiring left at {6}.
+zh: 类目 <x1/>，单价 {0} {1} ₽（高于 {2} ₽ 档，佣金 {3}%），体积 {4} L，莫斯科 → 莫斯科集群，末端 {5} ₽，不适用 FBO 处理费，收单留为 {6}。
+ru: Категория <x1/>, цена единицы {0} {1} ₽ (полоса &gt;{2} ₽, комиссия {3}%), объём {4} л, пара кластеров Москва → Москва, последняя миля {5} ₽, обработка FBO не применяется, эквайринг оставлен равным {6}.
+ms: Kategori <x1/>, harga unit {0} {1} ₽ (jalur &gt;{2} ₽, komisen {3}%), isipadu {4} L, pasangan kluster Moscow → Moscow, last-mile {5} ₽, pemprosesan FBO tidak terpakai, acquiring dibiarkan {6}.
+
+@@ b9714bae31
+en: Commission is charged on the seller price including VAT and your discounts, at the rate in force when the order is placed, once the item is delivered — as Ozon describes it.
+zh: 按 Ozon 的说明，佣金在商品签收后，按下单时有效的费率，对含 VAT 且含你的折扣的卖家价格收取。
+ru: Вознаграждение начисляется на цену продавца с НДС и вашими скидками, по ставке, действовавшей на момент заказа, после доставки товара — так описывает это Ozon.
+ms: Komisen dikenakan pada harga penjual termasuk VAT dan diskaun anda, pada kadar yang berkuat kuasa apabila pesanan dibuat, setelah item dihantar — sebagaimana Ozon menerangkannya.
+
+@@ 3554bc0f8c
+en: Logistics tariffs are the published cluster × volume bucket × price-band cells, and Ozon says they are fixed for {0} days from the supply request. Unknown clusters use the universal (“default”) tariff sheet.
+zh: 物流资费取已公布的「集群 × 体积档 × 价位档」单元格，Ozon 称其自供货申请起锁定 {0} 天。未知集群使用通用（“default”）资费表。
+ru: Тарифы логистики — опубликованные ячейки «кластер × корзина объёма × ценовая полоса», и Ozon указывает, что они фиксируются на {0} дней с заявки на поставку. Неизвестные кластеры используют универсальный («default») лист тарифов.
+ms: Tarif logistik ialah sel kluster × bakul isipadu × jalur harga yang diterbitkan, dan Ozon menyatakan ia dikunci selama {0} hari dari permintaan bekalan. Kluster yang tidak diketahui menggunakan helaian tarif universal (“default”).
+
+@@ 19f65fdc38
+en: FBO vs FBS vs realFBS on the same item
+zh: 同一商品在 FBO、FBS 与 realFBS 下的对比
+ru: FBO, FBS и realFBS на одном и том же товаре
+ms: FBO lwn FBS lwn realFBS pada item yang sama
+
+@@ f4cd23cfda
+en: For that {0} {1} ₽, {2} L cosmetics example, FBO fees total {3} ₽ ({4}% of the price). FBS is {5} ₽ — the difference is the processing fee (typically {6} ₽) when the Moscow clusters match. realFBS is {7} ₽ ({8}%), because you deliver the order yourself and Ozon’s logistics and last-mile drop out; only the category commission remains. realFBS is cheaper in this model only if your own delivery costs less than the logistics + last-mile + processing you would have paid Ozon. Type those costs into “Other costs” before you treat realFBS as a saving.
+zh: 以该 {0} {1} ₽、{2} L 的化妆品为例，FBO 费用合计 {3} ₽（占售价 {4}%）。FBS 为 {5} ₽——在莫斯科集群一致时，差额就是处理费（通常 {6} ₽）。realFBS 为 {7} ₽（{8}%），因为你自行配送，Ozon 的物流和末端不再计入，只剩类目佣金。只有当你自己的配送成本低于本应支付给 Ozon 的物流 + 末端 + 处理费时，realFBS 在该模型里才更便宜。在把 realFBS 当成节省之前，请先把这些成本填入「其他成本」。
+ru: Для этого примера косметики за {0} {1} ₽ и {2} л комиссии FBO составляют {3} ₽ ({4}% цены). FBS — {5} ₽; разница — плата за обработку (обычно {6} ₽), когда кластеры Москвы совпадают. realFBS — {7} ₽ ({8}%), потому что доставляете вы сами, и логистика с последней милей Ozon выпадают; остаётся только комиссия категории. realFBS дешевле в этой модели только если ваша собственная доставка стоит меньше, чем логистика + последняя миля + обработка, которые вы заплатили бы Ozon. Впишите эти расходы в «Другие затраты», прежде чем считать realFBS экономией.
+ms: Untuk contoh kosmetik {0} {1} ₽, {2} L itu, yuran FBO berjumlah {3} ₽ ({4}% daripada harga). FBS ialah {5} ₽ — bezanya ialah yuran pemprosesan (lazimnya {6} ₽) apabila kluster Moscow sepadan. realFBS ialah {7} ₽ ({8}%), kerana anda menghantar sendiri dan logistik serta last-mile Ozon gugur; hanya komisen kategori kekal. realFBS lebih murah dalam model ini hanya jika kos penghantaran anda sendiri kurang daripada logistik + last-mile + pemprosesan yang anda akan bayar kepada Ozon. Taip kos itu ke “Other costs” sebelum anda anggap realFBS sebagai penjimatan.
+
+@@ 4bc469da3b
+en: How volume moves logistics (FBO, same {0} {1} ₽ item)
+zh: 体积如何影响物流（FBO，同一件 {0} {1} ₽ 商品）
+ru: Как объём меняет логистику (FBO, тот же товар за {0} {1} ₽)
+ms: Bagaimana isipadu menggerakkan logistik (FBO, item {0} {1} ₽ yang sama)
+
+@@ 24635b4caa
+en: Commission and last-mile stay put when only volume changes. Logistics steps through the official volume buckets on the Moscow → Moscow, &gt;{0} ₽ column. This is why a bulky low-price unit can lose money even when the commission band looks familiar.
+zh: 只改变体积时，佣金和末端配送不变。物流按莫斯科 → 莫斯科、高于 {0} ₽ 这一列的官方体积档递进。所以一件体积大、售价低的商品，即使佣金档看起来眼熟，仍可能亏损。
+ru: Комиссия и последняя миля не меняются, если меняется только объём. Логистика идёт по официальным корзинам объёма в колонке Москва → Москва, &gt;{0} ₽. Поэтому крупногабаритный недорогой товар может быть убыточным, даже если ценовая полоса комиссии выглядит привычно.
+ms: Komisen dan last-mile kekal apabila hanya isipadu berubah. Logistik melalui bakul isipadu rasmi pada lajur Moscow → Moscow, &gt;{0} ₽. Inilah sebab unit harga rendah yang bulky boleh rugi walaupun jalur komisen kelihatan biasa.
+
+@@ 3b18e8e332
+en: Volume
+zh: 体积
+ru: Объём
+ms: Isipadu
+
+@@ 2ae88591c5
+en: Last-mile
+zh: 末端配送
+ru: Последняя миля
+ms: Last-mile
+
+@@ 4e68d6effd
+en: Same category and route as the worked example; acquiring still {0}. Change the origin/destination clusters in the calculator if you ship between other regions — the universal tariff is only the fallback.
+zh: 类目和线路与计算示例相同；收单仍为 {0}。如果在其他地区之间发货，请在计算器中改出发/目的集群——通用资费只是后备方案。
+ru: Та же категория и маршрут, что в примере; эквайринг по-прежнему {0}. Если отгрузка между другими регионами, смените кластеры отправления и назначения в калькуляторе — универсальный тариф только запасной вариант.
+ms: Kategori dan laluan sama seperti contoh kerja; acquiring masih {0}. Tukar kluster asal/destinasi dalam kalkulator jika anda menghantar antara wilayah lain — tarif universal hanyalah sandaran.
+
+@@ 99d8c6f521
+en: As already flagged above: non-local FBO markup ({0}–{1}%), FBO Fresh, FBO PVZ (−{2} pp until {3} December {4}), Fashion new-seller {5}%, realFBS motorbike &gt;{6}k ₽, returns, forced storage ({7} ₽/L/day) and other storage, and acquiring unless you enter it. Your contract may also use a different processing fee than {8} ₽.
+zh: 如上所述未计入的项目：非本地 FBO 加价（{0}–{1}%）、FBO Fresh、FBO PVZ（至 {4} 年 12 月 {3} 日 −{2} 个百分点）、时装新卖家 {5}%、realFBS 摩托车类超过 {6}k ₽、退货、强制仓储（{7} ₽/升/天）及其他仓储，以及除非你填入否则不算的收单。你的合同使用的处理费也可能不是 {8} ₽。
+ru: Как уже указано выше: надбавка за нелокальный FBO ({0}–{1}%), FBO Fresh, FBO ПВЗ (−{2} п.п. до {3} декабря {4}), Fashion для новых продавцов {5}%, realFBS мототехника &gt;{6} тыс. ₽, возвраты, вынужденное хранение ({7} ₽/л/сутки) и прочее хранение, а также эквайринг, пока вы его не впишете. В договоре обработка может отличаться от {8} ₽.
+ms: Sebagaimana sudah ditanda di atas: markup FBO bukan tempatan ({0}–{1}%), FBO Fresh, FBO PVZ (−{2} pp hingga {3} Disember {4}), Fashion penjual baharu {5}%, motosikal realFBS &gt;{6}k ₽, pulangan, storan terpaksa ({7} ₽/L/hari) dan storan lain, serta acquiring melainkan anda memasukkannya. Kontrak anda mungkin juga menggunakan yuran pemprosesan berbeza daripada {8} ₽.
+
+@@ ed881ecf0e
+en: How to check this against an Ozon payout report
+zh: 如何用 Ozon 打款报告核对
+ru: Как сверить это с отчётом о выплатах Ozon
+ms: Cara menyemak ini dengan laporan bayaran Ozon
+
+@@ a85ed5aacd
+en: Open one delivered item and write down the seller price, fulfilment model, volume, origin and destination clusters, and each charge: commission, logistics, last-mile, processing, acquiring, extras.
+zh: 打开一件已签收商品，记下卖家价格、履约模式、体积、出发与目的集群，以及每一项收费：佣金、物流、末端、处理费、收单、附加费。
+ru: Откройте одну доставленную позицию и запишите цену продавца, схему фулфилмента, объём, кластеры отправления и назначения и каждое начисление: вознаграждение, логистику, последнюю милю, обработку, эквайринг, доплаты.
+ms: Buka satu item yang telah dihantar dan catatkan harga penjual, model penunaian, isipadu, kluster asal dan destinasi, serta setiap caj: komisen, logistik, last-mile, pemprosesan, acquiring, extras.
+
+@@ 99507619a7
+en: Select the same product type, price and model in this calculator, and set the same clusters and volume.
+zh: 在本计算器中选择相同的商品类型、价格和履约模式，并设置相同的集群和体积。
+ru: Выберите в этом калькуляторе тот же тип товара, цену и схему и задайте те же кластеры и объём.
+ms: Pilih jenis produk, harga dan model yang sama dalam kalkulator ini, dan tetapkan kluster serta isipadu yang sama.
+
+@@ 7cfc142379
+en: If acquiring appears on the report and we left it at {0}, enter that percentage. If logistics disagrees, check whether Ozon applied the universal tariff or a {1}-day locked tariff from an earlier supply request.
+zh: 如果报告里有收单而我们将其留为 {0}，请填入该百分比。如果物流对不上，检查 Ozon 用的是通用资费，还是更早供货申请锁定的 {1} 天资费。
+ru: Если в отчёте есть эквайринг, а мы оставили {0}, впишите этот процент. Если логистика не совпадает, проверьте, применил ли Ozon универсальный тариф или зафиксированный на {1} дней тариф от более ранней заявки на поставку.
+ms: Jika acquiring muncul pada laporan dan kami membiarkannya {0}, masukkan peratusan itu. Jika logistik tidak sepadan, semak sama ada Ozon menggunakan tarif universal atau tarif terkunci {1} hari daripada permintaan bekalan terdahulu.
+
+@@ 341e6dbdcd
+en: Commission should match the price-band cell for that product type. If it does not, the listing may be in a different product type than you think.
+zh: 佣金应与该商品类型的价位档单元格一致。如果对不上，商品可能被归在与你以为不同的类型里。
+ru: Вознаграждение должно совпадать с ячейкой ценовой полосы для этого типа товара. Если нет, карточка может стоять в другом типе, чем вы думаете.
+ms: Komisen sepatutnya sepadan dengan sel jalur harga untuk jenis produk itu. Jika tidak, senarai itu mungkin dalam jenis produk yang berbeza daripada yang anda sangka.
+
+@@ 3be839b3ea
+en: Rates in this calculator were last verified on {0} October {1}: КВВ from the official PDF in force from {2} July {3}, logistics from seller instructions updated {4} October {5} (the {6}+{7} ₽/L formula and the {8}% warehouse coefficient in force from {9} August {10}). The notes below were added on {11} December {12} and do not re-verify those files. FBS speed discounts still come from a secondary source (Kommersant, {13} October {14}) and should be confirmed in your account.
+zh: 本计算器中的费率最近核实于 {1} 年 10 月 {0} 日：КВВ 来自自 {3} 年 7 月 {2} 日起生效的官方 PDF，物流来自 {5} 年 10 月 {4} 日更新的卖家说明（{6}+{7} ₽/升公式以及自 {10} 年 8 月 {9} 日起生效的 {8}% 仓库系数）。以下说明添加于 {12} 年 12 月 {11} 日，并不重新核实这些文件。FBS 加速折扣仍来自二手来源（Kommersant，{14} 年 10 月 {13} 日），应在你的账户中确认。
+ru: Ставки в этом калькуляторе последний раз проверены {0} октября {1}: КВВ из официального PDF, действующего с {2} июля {3}, логистика из инструкций продавца, обновлённых {4} октября {5} (формула {6}+{7} ₽/л и коэффициент склада {8}%, действующий с {9} августа {10}). Примечания ниже добавлены {11} декабря {12} и не являются повторной проверкой этих файлов. Скидки FBS за скорость по-прежнему взяты из вторичного источника (Коммерсант, {13} октября {14}) и должны быть подтверждены в кабинете.
+ms: Kadar dalam kalkulator ini terakhir disahkan pada {0} Oktober {1}: КВВ daripada PDF rasmi yang berkuat kuasa dari {2} Julai {3}, logistik daripada arahan penjual yang dikemas kini {4} Oktober {5} (formula {6}+{7} ₽/L dan pekali gudang {8}% yang berkuat kuasa dari {9} Ogos {10}). Nota di bawah ditambah pada {11} Disember {12} dan tidak mengesahkan semula fail itu. Diskaun kelajuan FBS masih datang daripada sumber sekunder (Kommersant, {13} Oktober {14}) dan hendaklah disahkan dalam akaun anda.
+
+@@ e19094471d
+en: Subject <x1/>: FBW {0}%, FBS {1}%, DBS {2}%.
+zh: 品类 <x1/>：FBW {0}%，FBS {1}%，DBS {2}%。
+ru: Предмет <x1/>: FBW {0}%, FBS {1}%, DBS {2}%.
+ms: Subjek <x1/>: FBW {0}%, FBS {1}%, DBS {2}%.
+
+@@ 29c8ecf775
+en: Unit price {0} {1} ₽, volume {2} L, warehouse coefficient {3}% (the published coefficient for ordinary WB warehouses since {4} August {5}). Acquiring left at {6} because no public fixed percentage is published.
+zh: 单价 {0} {1} ₽，体积 {2} L，仓库系数 {3}%（自 {5} 年 8 月 {4} 日起普通 WB 仓公布的系数）。收单留为 {6}，因为没有已公布的固定公开百分比。
+ru: Цена единицы {0} {1} ₽, объём {2} л, коэффициент склада {3}% (опубликованный коэффициент для обычных складов WB с {4} августа {5}). Эквайринг оставлен равным {6}, потому что публичного фиксированного процента нет.
+ms: Harga unit {0} {1} ₽, isipadu {2} L, pekali gudang {3}% (pekali yang diterbitkan untuk gudang WB biasa sejak {4} Ogos {5}). Acquiring dibiarkan {6} kerana tiada peratusan tetap awam yang diterbitkan.
+
+@@ 526a2c6728
+en: Logistics follows the official steps to {0} L, then {1} ₽ for the first litre plus {2} ₽ per extra litre, multiplied by the coefficient. Reverse delivery is not included in the default total.
+zh: 物流按官方规则：至 {0} L 用分档，之后第一升 {1} ₽，再每增加一升加 {2} ₽，然后乘以系数。默认合计不含逆向物流。
+ru: Логистика следует официальным ступеням до {0} л, затем {1} ₽ за первый литр плюс {2} ₽ за каждый дополнительный литр, после чего умножается на коэффициент. Обратная доставка в сумму по умолчанию не входит.
+ms: Logistik mengikuti tangga rasmi hingga {0} L, kemudian {1} ₽ untuk liter pertama plus {2} ₽ bagi setiap liter tambahan, didarab pekali. Penghantaran pulang tidak disertakan dalam jumlah lalai.
+
+@@ f4f22e2781
+en: FBW vs FBS vs DBS on the same item
+zh: 同一商品在 FBW、FBS 与 DBS 下的对比
+ru: FBW, FBS и DBS на одном и том же товаре
+ms: FBW lwn FBS lwn DBS pada item yang sama
+
+@@ 0d77d63eae
+en: For that T-shirt example, FBW fees total {0} ₽ ({1}% of the price). FBS without a speed discount is {2} ₽ ({3}%), because КВВ is higher. DBS is {4} ₽ ({5}%) — commission only, so it is cheaper in this model only if your own delivery costs less than WB logistics. Enter those costs before you treat DBS as a saving.
+zh: 以该 T 恤为例，FBW 费用合计 {0} ₽（占售价 {1}%）。没有加速折扣的 FBS 为 {2} ₽（{3}%），因为 КВВ 更高。DBS 为 {4} ₽（{5}%）——只有佣金，因此只有当你自己的配送成本低于 WB 物流时，该模型里 DBS 才更便宜。在把 DBS 当成节省之前，请先填入这些成本。
+ru: Для этого примера с футболкой комиссии FBW составляют {0} ₽ ({1}% цены). FBS без скидки за скорость — {2} ₽ ({3}%), потому что КВВ выше. DBS — {4} ₽ ({5}%): только комиссия, так что в этой модели это дешевле только если ваша собственная доставка стоит меньше логистики WB. Впишите эти расходы, прежде чем считать DBS экономией.
+ms: Untuk contoh T-shirt itu, yuran FBW berjumlah {0} ₽ ({1}% daripada harga). FBS tanpa diskaun kelajuan ialah {2} ₽ ({3}%), kerana КВВ lebih tinggi. DBS ialah {4} ₽ ({5}%) — komisen sahaja, jadi ia lebih murah dalam model ini hanya jika kos penghantaran anda sendiri kurang daripada logistik WB. Masukkan kos itu sebelum anda anggap DBS sebagai penjimatan.
+
+@@ 6bfe6b8043
+en: How volume and the warehouse coefficient move the result (FBW)
+zh: 体积和仓库系数如何改变结果（FBW）
+ru: Как объём и коэффициент склада меняют результат (FBW)
+ms: Bagaimana isipadu dan pekali gudang menggerakkan hasil (FBW)
+
+@@ f669bd6654
+en: КВВ does not change with volume. Logistics does. The {0} L and {1} L rows below are the official worked examples already used in the formula section; the others use the same published formula at {2}%.
+zh: КВВ 不随体积变化，物流会变。下面 {0} L 和 {1} L 两行是公式部分已使用的官方例题；其余行按同一已公布公式、系数 {2}% 计算。
+ru: КВВ не меняется с объёмом. Логистика меняется. Строки {0} л и {1} л ниже — официальные примеры, уже использованные в блоке формулы; остальные считаются по той же опубликованной формуле при {2}%.
+ms: КВВ tidak berubah dengan isipadu. Logistik berubah. Baris {0} L dan {1} L di bawah ialah contoh kerja rasmi yang sudah digunakan dalam bahagian formula; yang lain menggunakan formula diterbitkan yang sama pada {2}%.
+
+@@ 5830c768ba
+en: Logistics at {0}%
+zh: 物流（系数 {0}%）
+ru: Логистика при {0}%
+ms: Logistik pada {0}%
+
+@@ 67b4148e12
+en: If your warehouse is not on the {0}% coefficient (oversize is often {1}%; some locations differ), the logistics line moves even when volume is unchanged:
+zh: 如果你的仓库不是 {0}% 系数（超大件常常是 {1}%；有些地点不同），即使体积不变，物流这一行也会变：
+ru: Если ваш склад не на коэффициенте {0}% (для крупногабарита часто {1}%; некоторые локации отличаются), строка логистики меняется даже при том же объёме:
+ms: Jika gudang anda bukan pada pekali {0}% (saiz berlebihan sering {1}%; sesetengah lokasi berbeza), baris logistik bergerak walaupun isipadu tidak berubah:
+
+@@ 656a9ff0e8
+en: Warehouse coefficient
+zh: 仓库系数
+ru: Коэффициент склада
+ms: Pekali gudang
+
+@@ fa9c1876c3
+en: Logistics on {0} L
+zh: {0} L 的物流
+ru: Логистика при {0} л
+ms: Logistik pada {0} L
+
+@@ 869f1f463e
+en: Same {0} {1} ₽ T-shirt, {2} L, FBW, acquiring {3}. Set the coefficient in the calculator to the figure in your WB “rates” cabinet.
+zh: 同一件 {0} {1} ₽ 的 T 恤，{2} L，FBW，收单 {3}。请在计算器中把系数设为你 WB「费率」后台里的数字。
+ru: Та же футболка за {0} {1} ₽, {2} л, FBW, эквайринг {3}. Установите в калькуляторе коэффициент из раздела «тарифы» в кабинете WB.
+ms: T-shirt {0} {1} ₽ yang sama, {2} L, FBW, acquiring {3}. Tetapkan pekali dalam kalkulator kepada angka dalam kabinet “kadar” WB anda.
+
+@@ 21c6d2a02f
+en: As already flagged: oversize clamp ({0} {1}–{2} {3} ₽, {4}% coefficient), reverse logistics, return-to-pickup-point fees ({5} ₽ + {6} ₽/L above {7} L), storage, and acquiring unless you enter it. FBS −{8} / −{9} pp speed discounts are optional and cited from a secondary source.
+zh: 如上所述未计入的项目：超大件限制（{0} {1}–{2} {3} ₽，系数 {4}%）、逆向物流、退回自提点费用（{5} ₽ + 超过 {7} L 后每升 {6} ₽）、仓储，以及除非你填入否则不算的收单。FBS −{8} / −{9} 个百分点的加速折扣是可选项，来自二手来源。
+ru: Как уже указано: ограничение для крупногабарита ({0} {1}–{2} {3} ₽, коэффициент {4}%), обратная логистика, плата за возврат в пункт выдачи ({5} ₽ + {6} ₽/л свыше {7} л), хранение и эквайринг, пока вы его не впишете. Скидки FBS за скорость −{8} / −{9} п.п. необязательны и взяты из вторичного источника.
+ms: Sebagaimana sudah ditanda: kekangan saiz berlebihan ({0} {1}–{2} {3} ₽, pekali {4}%), logistik pulang, yuran pulangan ke titik pengambilan ({5} ₽ + {6} ₽/L di atas {7} L), storan, dan acquiring melainkan anda memasukkannya. Diskaun kelajuan FBS −{8} / −{9} pp adalah pilihan dan dipetik daripada sumber sekunder.
+
+@@ 3ffa08e7d4
+en: How to check this against a Wildberries report
+zh: 如何用 Wildberries 报告核对
+ru: Как сверить это с отчётом Wildberries
+ms: Cara menyemak ini dengan laporan Wildberries
+
+@@ 0cf4c8c870
+en: Open one sold item and write down the subject, scheme (FBW, FBS or DBS), sale price, volume, warehouse coefficient, КВВ, logistics, and any acquiring or return fees.
+zh: 打开一件已售出商品，记下品类、模式（FBW、FBS 或 DBS）、售价、体积、仓库系数、КВВ、物流，以及任何收单或退货费用。
+ru: Откройте одну проданную позицию и запишите предмет, схему (FBW, FBS или DBS), цену продажи, объём, коэффициент склада, КВВ, логистику и любые платы за эквайринг или возврат.
+ms: Buka satu item terjual dan catatkan subjek, skim (FBW, FBS atau DBS), harga jualan, isipadu, pekali gudang, КВВ, logistik, dan sebarang yuran acquiring atau pulangan.
+
+@@ cbb8b26a91
+en: Select the same subject and scheme here, and enter the same price, volume and coefficient.
+zh: 在这里选择相同的品类和模式，并填入相同的售价、体积和系数。
+ru: Выберите здесь тот же предмет и схему и введите ту же цену, объём и коэффициент.
+ms: Pilih subjek dan skim yang sama di sini, dan masukkan harga, isipadu dan pekali yang sama.
+
+@@ d5ff980ad8
+en: КВВ as a percentage should match the PDF row for that subject and scheme. Logistics should match the official formula at your coefficient. If FBS speed discounts were applied in the cabinet, turn on the matching option (and treat it as unconfirmed until you see it on the official fee screen).
+zh: КВВ 百分比应与该品类和模式在 PDF 中的行一致。物流应按你的系数符合官方公式。如果后台已应用 FBS 加速折扣，请打开对应选项（在官方费用屏幕上看到之前，请视为未确认）。
+ru: КВВ в процентах должен совпадать со строкой PDF для этого предмета и схемы. Логистика должна совпадать с официальной формулой при вашем коэффициенте. Если в кабинете применили скидки FBS за скорость, включите соответствующую опцию (и считайте её неподтверждённой, пока не увидите на официальном экране комиссий).
+ms: КВВ sebagai peratusan sepatutnya sepadan dengan baris PDF untuk subjek dan skim itu. Logistik sepatutnya sepadan dengan formula rasmi pada pekali anda. Jika diskaun kelajuan FBS digunakan dalam kabinet, hidupkan pilihan yang sepadan (dan anggap ia belum disahkan sehingga anda melihatnya pada skrin yuran rasmi).
+
+@@ c198ebdacd
+en: Profit after {0} ₽ cost
+zh: 扣除 {0} ₽ 成本后的利润
+ru: Прибыль после себестоимости {0} ₽
+ms: Untung selepas kos {0} ₽
+
+@@ a0fb18d37d
+en: Assumptions, limitations and settlement checks
+zh: 假设、限制与对账
+ru: Допущения, ограничения и сверка отчётов
+ms: Andaian, had dan semakan settlement
+
+@@ d5c7bde6f5
+en: What does this calculator leave out?
+zh: 本计算器不包括什么？
+ru: Чего этот калькулятор не учитывает?
+ms: Apa yang kalkulator ini tinggalkan?
+
+@@ 81f071480e
+en: Advertising, campaign co-funding, affiliate or creator commission unless you enter it, penalties, and third-party logistics bills outside TikTok's seller-fee overview. The ₱{0} Order Processing Fee is not refunded if a delivered order is later returned. New-seller and first-{1}-order exemptions apply only when you turn those switches on. Kids' Fashion and Pet Supplies are assumed at a {2}% growth fee because they are not named on TikTok's list.
+zh: 广告、活动共担、联盟或创作者佣金（除非你自行填入）、罚金，以及 TikTok 卖家费用总览之外的第三方物流费用。已签收后又退货的订单，₱{0} 订单处理费不会退还。新卖家以及每月前 {1} 单的豁免，只有打开相应开关时才生效。Kids' Fashion 和 Pet Supplies 因未出现在 TikTok 名单中，按 {2}% 成长费估算。
+ru: Реклама, софинансирование акций, комиссия аффилиата или автора, если вы её не вписали, штрафы и счета сторонней логистики вне обзора комиссий продавца TikTok. Order Processing Fee ₱{0} не возвращается, если доставленный заказ позже вернули. Льготы для новых продавцов и первых {1} заказов месяца действуют только если вы включили эти переключатели. Для Kids' Fashion и Pet Supplies предполагается growth fee {2}%, потому что они не названы в списке TikTok.
+ms: Pengiklanan, pembiayaan bersama kempen, komisen afiliasi atau pencipta melainkan anda memasukkannya, penalti, dan bil logistik pihak ketiga di luar tinjauan yuran penjual TikTok. Order Processing Fee ₱{0} tidak dibayar balik jika pesanan yang sudah dihantar kemudian dipulangkan. Pengecualian penjual baharu dan {1} pesanan pertama hanya terpakai apabila anda menghidupkan suis itu. Kids' Fashion dan Pet Supplies diandaikan pada yuran pertumbuhan {2}% kerana ia tidak dinamakan dalam senarai TikTok.
+
+@@ 7a2c34cb78
+en: Logistics
+ru: Логистика
+
+@@ dfa40ec1de
+en: Assumptions, limitations and payout checks
+zh: 假设、限制与打款核对
+ru: Допущения, ограничения и сверка выплат
+ms: Andaian, had dan semakan bayaran
+
