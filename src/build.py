@@ -649,7 +649,7 @@ def plumbing():
 <link rel="alternate" hreflang="en" href="{BASE}en/"><link rel="alternate" hreflang="ms" href="{BASE}ms/"><link rel="alternate" hreflang="ru" href="{BASE}ru/"><link rel="alternate" hreflang="zh-CN" href="{BASE}zh/"><link rel="alternate" hreflang="x-default" href="{BASE}en/">
 <meta http-equiv="refresh" content="0; url=/en/"><meta name="robots" content="noindex,follow">
 <script>(function(){{var l=(navigator.language||'').toLowerCase();location.replace(l.indexOf('zh')===0?'/zh/':l.indexOf('ru')===0?'/ru/':l.indexOf('ms')===0?'/ms/':'/en/')}})()</script></head>
-<body><p>Redirecting to <a href="/en/">SellerFee (English)</a>…</p><p><a href="/en/">English</a> · <a href="/zh/">中文</a> · <a href="/ru/">Русский</a> · <a href="/ms/">Bahasa Melayu</a></p></body></html>''')
+<body><p>Redirecting to <a href="/en/">SellerFee (English)</a>…</p><p><a href="/en/">English</a> · <a href="/zh/">中文</a> · <a href="/ru/">Русский</a> · <a href="/ms/">Bahasa Melayu</a></p><p style="margin-top:24px"><a href="https://peerpush.com/p/sellerfee" target="_blank" rel="noopener"><img src="https://peerpush.com/p/sellerfee/badge.png" alt="SellerFee on PeerPush" width="230" height="65" style="width: 230px; max-width: 100%; height: auto;" /></a></p></body></html>''')
     write_llms_txt()
     for old, new in [('malaysia/', 'en/tiktok-shop/malaysia/'), ('philippines/', 'en/tiktok-shop/philippines/')]:
         w(old, f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{BASE}{new}"><meta http-equiv="refresh" content="0; url=../{new}"><meta name="robots" content="noindex"></head><body><a href="../{new}">This page has moved.</a></body></html>')

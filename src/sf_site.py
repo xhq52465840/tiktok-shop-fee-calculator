@@ -126,6 +126,12 @@ def header(lang, path, alt=None):
 <button class="menu-btn" aria-expanded="false" aria-controls="menu" onclick="var n=document.getElementById('menu');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">{ic("menu", 20)}<span class="sr">{esc(L("menu"))}</span></button></div></div></header>
 '''
 
+# PeerPush listing badge (official embed code from the PeerPush "Get Verified" dialog).
+PEERPUSH_URL = 'https://peerpush.com/p/sellerfee'
+PEERPUSH_BADGE = (f'<a class="pp-badge" href="{PEERPUSH_URL}" target="_blank" rel="noopener" lang="en">'
+                 f'<img src="{PEERPUSH_URL}/badge.png" alt="SellerFee on PeerPush" width="230" height="65" loading="lazy" '
+                 'style="width: 230px; max-width: 100%; height: auto;" /></a>')
+
 def footer(lang, path, alt=None):
     r = rel(path); L = lambda k: tr(lang, k)
     from markets import COMING
@@ -142,7 +148,7 @@ def footer(lang, path, alt=None):
     langs = ''.join(f'<a class="{"on" if l == lang else ""}" href="{r}{tgt[l]}" hreflang="{v["html"]}" lang="{v["html"]}"{" aria-current=true" if l == lang else ""}>{esc(v["name"])}</a>' for l, v in LANGS.items() if l in tgt)
     soon_h = {'en': 'Coming soon', 'ms': 'Akan datang', 'ru': 'Скоро', 'zh': '即将上线'}[lang]
     return f'''<footer class="footer"><div class="wrap"><div class="grid"><div><a class="logo" href="{r}{lang}/">{MARK}<span>SellerFee<span class="tld">.app</span></span></a>
-<p class="ftag">{esc(L('f_tag'))}</p><div class="langs">{langs}</div></div>
+<p class="ftag">{esc(L('f_tag'))}</p><div class="langs">{langs}</div>{PEERPUSH_BADGE}</div>
 <div><h2>{esc(L('f_tools'))}</h2><ul>{calcs}</ul></div><div><h2>{soon_h}</h2><ul>{soon}</ul></div><div><h2>{esc(L('f_guides'))}</h2><ul>{guides}<li><a href="{r}{lang}/guides/">{esc(L("all_guides"))} →</a></li></ul></div>
 <div><h2>{esc(L('f_company'))}</h2><ul>{comp}</ul></div></div>
 <div class="legal"><p>{esc(L('disclaimer'))} {esc({"en": "Rates last verified", "ms": "Kadar terakhir disahkan", "ru": "Тарифы проверены", "zh": "费率最近核实于"}[lang])} {VFULL[lang]}.</p><p class="nowrap">© 2026 SellerFee · sellerfee.app</p></div></div></footer>

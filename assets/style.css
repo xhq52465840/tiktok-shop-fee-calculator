@@ -489,3 +489,5 @@ pre.code{background:#0B1220;color:#E6EAF2;border-radius:10px;padding:14px 16px;o
 .prose pre.code code{background:none;border:0;padding:0;font-size:inherit;color:inherit;border-radius:0}
 .emb>summary{justify-content:flex-start;font-size:15px;color:var(--ink-900);padding:14px 0}
 .emb>summary>.i:last-child{margin-left:auto}
+.footer .pp-badge{display:inline-block;margin-top:18px;line-height:0}
+.footer .pp-badge img{display:block;border-radius:10px}
