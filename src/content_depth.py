@@ -358,7 +358,7 @@ def russia_hub_depth_html():
 <ul>
 <li><b>Ozon</b> — commission depends on fulfilment and on a 100 / 300 ₽ price band; FBO and FBS also pay cluster logistics and a 25 ₽ last-mile. realFBS is commission only. Acquiring is not a published public percentage.</li>
 <li><b>Wildberries</b> — subject-level КВВ differs for FBW, FBS and DBS. FBW/FBS logistics is a volume tariff times a warehouse coefficient (170% for ordinary WB warehouses since 15 August 2026). DBS is commission only.</li>
-<li><b>Yandex Market</b> — placement plus the FBY/FBS/DBS logistics and payment lines in the official tables, including the 42% low-price tariff where it applies. Storage is free in a published window to 31 December 2026; do not assume that lasts.</li>
+<li><b>Yandex Market</b> — placement plus the FBY/FBS/DBS logistics and payment lines in the official tables, including the 42% low-price tariff where it applies. Storage is free in a published window to 15 January 2027; do not assume that lasts.</li>
 </ul>
 <p>Open the matching calculator to edit category, volume, route or coefficient, and read the limitations on that page — storage, returns and acquiring are often left out of the default total on purpose. Found a tariff we missed? The official file and the verification date are listed under Sources on each calculator.</p>
 </div>

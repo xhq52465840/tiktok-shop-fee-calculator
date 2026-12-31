@@ -20,11 +20,11 @@
     "source_commit": "cf913fcd06c5dc4f4a038edcbe48426e869cebd3"
   },
   "en/russia/": {
-    "modified": "2026-12-03",
+    "modified": "2026-12-31",
     "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "en/rate-changes/": {
-    "modified": "2026-10-28",
+    "modified": "2026-12-31",
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "en/about/": {
@@ -52,11 +52,11 @@
     "source_commit": "cf913fcd06c5dc4f4a038edcbe48426e869cebd3"
   },
   "zh/russia/": {
-    "modified": "2026-12-03",
+    "modified": "2026-12-31",
     "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "zh/rate-changes/": {
-    "modified": "2026-10-28",
+    "modified": "2026-12-31",
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "zh/about/": {
@@ -84,11 +84,11 @@
     "source_commit": "cf913fcd06c5dc4f4a038edcbe48426e869cebd3"
   },
   "ru/russia/": {
-    "modified": "2026-12-03",
+    "modified": "2026-12-31",
     "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ru/rate-changes/": {
-    "modified": "2026-10-28",
+    "modified": "2026-12-31",
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "ru/about/": {
@@ -116,11 +116,11 @@
     "source_commit": "cf913fcd06c5dc4f4a038edcbe48426e869cebd3"
   },
   "ms/russia/": {
-    "modified": "2026-12-03",
+    "modified": "2026-12-31",
     "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ms/rate-changes/": {
-    "modified": "2026-10-28",
+    "modified": "2026-12-31",
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "ms/about/": {
@@ -368,19 +368,19 @@
     "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "en/yandex-market/": {
-    "modified": "2026-10-26",
+    "modified": "2026-12-31",
     "source_commit": "85786701aae48b7ab8c79471d32e06deafd299f0"
   },
   "zh/yandex-market/": {
-    "modified": "2026-10-26",
+    "modified": "2026-12-31",
     "source_commit": "e1b2126b4f9bdc5c08959354d944c674f35d9c38"
   },
   "ru/yandex-market/": {
-    "modified": "2026-10-27",
+    "modified": "2026-12-31",
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "ms/yandex-market/": {
-    "modified": "2026-10-27",
+    "modified": "2026-12-31",
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "en/shopee/malaysia/": {
@@ -528,7 +528,7 @@
     "source_commit": "85786701aae48b7ab8c79471d32e06deafd299f0"
   },
   "en/guides/yandex-market-42-percent-low-price-2026/": {
-    "modified": "2026-10-26",
+    "modified": "2026-12-31",
     "source_commit": "85786701aae48b7ab8c79471d32e06deafd299f0"
   },
   "en/guides/shopee-malaysia-fees-august-2026/": {
@@ -604,7 +604,7 @@
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "zh/guides/yandex-market-42-percent-low-price-2026/": {
-    "modified": "2026-10-27",
+    "modified": "2026-12-31",
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "zh/guides/shopee-malaysia-fees-august-2026/": {
@@ -680,7 +680,7 @@
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "ru/guides/yandex-market-42-percent-low-price-2026/": {
-    "modified": "2026-10-26",
+    "modified": "2026-12-31",
     "source_commit": "85786701aae48b7ab8c79471d32e06deafd299f0"
   },
   "ru/guides/shopee-malaysia-fees-august-2026/": {
@@ -756,7 +756,7 @@
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "ms/guides/yandex-market-42-percent-low-price-2026/": {
-    "modified": "2026-10-27",
+    "modified": "2026-12-31",
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "ms/guides/shopee-malaysia-fees-august-2026/": {

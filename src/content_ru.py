@@ -320,7 +320,7 @@ def ym_en():
 
 <h2 id="models">FBY, FBS and DBS</h2>
 <ul>
-<li><b>FBY</b> — stock in a Market warehouse. Placement + delivery + middle mile + payment fees. Storage is free from 11 Oct to 31 Dec 2026.</li>
+<li><b>FBY</b> — stock in a Market warehouse. Placement + delivery + middle mile + payment fees. Storage is free from 11 Oct 2026 to 15 Jan 2027.</li>
 <li><b>FBS</b> — you ship to Market. Same stack plus 25 ₽ processing; optional speed discounts −4 / −7 pp on placement. Courier visit fee by daily order volume is not modelled.</li>
 <li><b>DBS</b> — you deliver. Placement + payment fees only.</li>
 </ul>
@@ -330,7 +330,8 @@ def ym_en():
 <p class="muted small">8,329 options (first two category levels kept; deeper levels folded when rates match the ancestor). Published range roughly 0.5–53%.</p>
 
 <h2 id="cheap">42% low-price tariff</h2>
-<p>Until the end of 2026, FBY/FBS orders with unit price ≤300 ₽ and volume ≤5 L use a flat <b>42% placement</b> and <b>zero</b> delivery and middle mile. Official example: 250 ₽ / 1 L → placement {RUB(cheap['fee']['ym_place'])}.</p>
+<p>Through 15 January 2027, FBY/FBS orders with unit price ≤300 ₽ and volume ≤5 L use a flat <b>42% placement</b> and <b>zero</b> delivery and middle mile. Official example: 250 ₽ / 1 L → placement {RUB(cheap['fee']['ym_place'])}.</p>
+<p class="callout">Announced for 16 January 2027: Yandex Market will expand the low-price tariff to FBY/FBS items priced ≤500 ₽ with volume ≤15 L, at 38% for FBY and 42% for FBS. It will also replace the fee for delivery to the buyer with a weight-based order assembly and distribution fee and revise other tariffs. This calculator currently uses the rates verified on 26 October 2026, not the changes announced for 16 January 2027.</p>
 {t_cheap}
 
 <h2 id="example">Worked example — face care, 1 500 ₽, 1.5 L, weekly payout</h2>
@@ -340,7 +341,7 @@ def ym_en():
 '''
     faq = [
      ('What is the 42% low-price tariff?',
-      'Until the end of 2026, FBY/FBS items priced ≤300 ₽ with volume ≤5 L pay 42% placement and no delivery or middle-mile fee. Confirmed by the official worked example (250 ₽ → 105 ₽ placement).'),
+      'Through 15 January 2027, FBY/FBS items priced ≤300 ₽ with volume ≤5 L pay 42% placement and no delivery or middle-mile fee. Confirmed by the official worked example (250 ₽ → 105 ₽ placement).'),
      ('How is middle mile calculated?',
       'Ceil litres: 92 ₽ for the first litre, +8 ₽ per litre to 200 L, then +5 ₽, capped at 5 500 ₽. Official example: 37 L → 380 ₽.'),
      ('What are the payment transfer rates?',
@@ -365,7 +366,7 @@ def ym_ru():
 
 <h2 id="models">FBY, FBS и DBS</h2>
 <ul>
-<li><b>FBY</b> — склад Маркета. Размещение + доставка + средняя миля + платежи. Хранение бесплатно с 11 октября по 31 декабря 2026.</li>
+<li><b>FBY</b> — склад Маркета. Размещение + доставка + средняя миля + платежи. Хранение бесплатно с 11 октября 2026 по 15 января 2027.</li>
 <li><b>FBS</b> — отгружаете на Маркет. То же плюс обработка 25 ₽; скидки за скорость −4 / −7 п.п. к размещению. Плата за визит курьера не моделируется.</li>
 <li><b>DBS</b> — доставляете сами. Размещение + платежи.</li>
 </ul>
@@ -375,7 +376,8 @@ def ym_ru():
 <p class="muted small">8 329 позиций (первые два уровня категорий; более глубокие свёрнуты, если ставки совпадают). Диапазон примерно 0,5–53%.</p>
 
 <h2 id="cheap">Тариф 42% для низких цен</h2>
-<p>До конца 2026 на FBY/FBS при цене ≤300 ₽ и объёме ≤5 л действует <b>42% размещения</b> и <b>ноль</b> за доставку и среднюю милю. Пример: 250 ₽ / 1 л → размещение {RUB(cheap['fee']['ym_place'],'ru')}.</p>
+<p>До 16 января 2027 на FBY/FBS при цене ≤300 ₽ и объёме ≤5 л действует <b>42% размещения</b> и <b>ноль</b> за доставку и среднюю милю. Пример: 250 ₽ / 1 л → размещение {RUB(cheap['fee']['ym_place'],'ru')}.</p>
+<p class="callout">Яндекс Маркет объявил, что с 16 января 2027 года специальный тариф для недорогих товаров FBY/FBS распространится на товары ценой до 500 ₽ и объёмом до 15 л включительно: 38% для FBY и 42% для FBS. Плату за доставку покупателю заменит плата за сборку и распределение заказов по весу, изменятся и другие тарифы. Сейчас этот калькулятор использует тарифы, проверенные 26 октября 2026 года, без изменений, объявленных с 16 января 2027 года.</p>
 {t_cheap}
 
 <h2 id="example">Пример — уход за лицом, 1 500 ₽, 1,5 л, выплата раз в неделю</h2>
@@ -385,7 +387,7 @@ def ym_ru():
 '''
     faq = [
      ('Что такое тариф 42%?',
-      'До конца 2026 на FBY/FBS при цене ≤300 ₽ и объёме ≤5 л — 42% размещения без доставки и средней мили. Официальный пример: 250 ₽ → 105 ₽.'),
+      'До 16 января 2027 на FBY/FBS при цене ≤300 ₽ и объёме ≤5 л — 42% размещения без доставки и средней мили. Официальный пример: 250 ₽ → 105 ₽.'),
      ('Как считается средняя миля?',
       'Литры вверх: 92 ₽ за первый литр, +8 ₽ до 200 л, далее +5 ₽, потолок 5 500 ₽. Пример: 37 л → 380 ₽.'),
      ('Какие ставки перевода платежа?',
@@ -449,7 +451,7 @@ def g_ym_cheap():
     m = compute('yandex-market', price=1500, vol=37)
     return f'''
 <div class="kt"><h4>Key takeaways</h4><ul>
-<li>{'<svg class="i" viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>'} Until end of 2026: ≤300 ₽ and ≤5 L on FBY/FBS → 42% placement, no delivery, no middle mile.</li>
+<li>{'<svg class="i" viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>'} Through 15 January 2027: ≤300 ₽ and ≤5 L on FBY/FBS → 42% placement, no delivery, no middle mile.</li>
 <li>{'<svg class="i" viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>'} Official check: 250 ₽ / 1 L → placement {RUB(c["fee"]["ym_place"])}.</li>
 <li>{'<svg class="i" viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>'} Above the threshold, delivery 5% (cap 1 000 ₽) and middle mile (37 L → {RUB(m["fee"]["ym_mid"])}) return.</li>
 </ul></div>
@@ -503,7 +505,7 @@ def g_ym_cheap_ru():
     n = compute('yandex-market', price=1500, cost=450, vol=1.5)
     return f'''
 <div class="kt"><h4>Главное</h4><ul>
-<li>До конца 2026: ≤300 ₽ и ≤5 л на FBY/FBS → 42% размещения без доставки и средней мили.</li>
+<li>До 16 января 2027: ≤300 ₽ и ≤5 л на FBY/FBS → 42% размещения без доставки и средней мили.</li>
 <li>Проверка: 250 ₽ / 1 л → {RUB(c["fee"]["ym_place"],"ru")}.</li>
 <li>Выше порога возвращаются доставка 5% и средняя миля.</li>
 </ul></div>
@@ -530,7 +532,7 @@ GUIDES_RU = [
       sources=[('Таблица КВВ, с 7 Jul 2026 — Wildberries PDF', 'https://static-basket-02.wbbasket.ru/vol20/folder/comission/KVV_Wildberries_ru_20260630.pdf'),
                ('Доставка: виды и расчёт — WB instructions (19 Oct 2026)', 'https://seller.wildberries.ru/instructions/ru/ru/material/logistics-types-and-cost-calculation')]),
  dict(slug='yandex-market-42-percent-low-price-2026', short='Yandex Market 42% tariff', lang='en', cov='cov-green', fig='42%',
-      title='Yandex Market’s 42% low-price tariff until the end of 2026',
+      title='Yandex Market’s 42% low-price tariff through 15 January 2027',
       desc='When the 42% placement override applies (≤300 ₽, ≤5 L), what it zeroes out, and how fees jump once you leave it.',
       market='yandex-market', body=g_ym_cheap,
       sources=[('Размещение товаров на витрине — Yandex Market', 'https://yandex.ru/support/marketplace/ru/introduction/rates/placement'),
@@ -551,7 +553,7 @@ GUIDES_RU = [
       sources=[('Таблица КВВ с 07.07.2026 — Wildberries PDF', 'https://static-basket-02.wbbasket.ru/vol20/folder/comission/KVV_Wildberries_ru_20260630.pdf'),
                ('Доставка: виды и расчёт — инструкции WB (19.10.2026)', 'https://seller.wildberries.ru/instructions/ru/ru/material/logistics-types-and-cost-calculation')]),
  dict(slug='yandex-market-42-percent-low-price-2026', short='Тариф 42% Маркета', lang='ru', cov='cov-green', fig='42%',
-      title='Тариф Яндекс Маркета 42% для низких цен до конца 2026',
+      title='Тариф Яндекс Маркета 42% для низких цен до 16 января 2027',
       desc='Когда действует тариф 42% (≤300 ₽, ≤5 л), что обнуляется и как растут комиссии после выхода из него.',
       market='yandex-market', body=g_ym_cheap_ru,
       sources=[('Размещение товаров на витрине — Яндекс Маркет', 'https://yandex.ru/support/marketplace/ru/introduction/rates/placement'),

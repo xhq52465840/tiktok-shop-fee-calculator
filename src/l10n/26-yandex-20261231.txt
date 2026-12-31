@@ -1,0 +1,43 @@
+@@ 9b0cd33b81
+en: Yandex Market’s {0}% low-price tariff through {1} January {2}
+ms: Tarif harga rendah {0}% Yandex Market sehingga {1} Januari {2}
+zh: Yandex Market {0}% 低价商品费率（至 {2} 年 1 月 {1} 日）
+
+@@ 3a9db3681d
+en: <b1>Yandex Market</b1> — placement plus the FBY/FBS/DBS logistics and payment lines in the official tables, including the {0}% low-price tariff where it applies. Storage is free in a published window to {1} January {2}; do not assume that lasts.
+zh: <b1>Yandex Market</b1>——展示费，加上官方表格中 FBY/FBS/DBS 的物流与支付费用项，并在适用时包含 {0}% 低价费率。仓储在已公布的窗口内免费至 {2} 年 1 月 {1} 日；不要假设这会一直持续。
+ru: <b1>Яндекс Маркет</b1> — размещение плюс строки логистики и оплаты FBY/FBS/DBS из официальных таблиц, включая тариф {0}% для низких цен, где он действует. Хранение бесплатно в опубликованном окне до {1} января {2}; не считайте, что это сохранится навсегда.
+ms: <b1>Yandex Market</b1> — penempatan plus baris logistik dan pembayaran FBY/FBS/DBS dalam jadual rasmi, termasuk tarif harga rendah {0}% apabila ia terpakai. Storan percuma dalam tetingkap yang diterbitkan hingga {1} Januari {2}; jangan anggap ia berterusan.
+
+@@ 5dd49ac007
+en: {0} Oct {1} – {2} Jan {3}
+ms: {0} Okt {1} – {2} Jan {3}
+ru: {0} окт. {1} – {2} янв. {3}
+zh: {1}年10月{0}日至{3}年1月{2}日
+
+@@ a9beaa6328
+en: Through {0} Jan {1}
+ms: Sehingga {0} Jan {1}
+ru: До {0} янв. {1} включительно
+zh: 截至 {1} 年 1 月 {0} 日
+
+@@ 839b61c020
+en: Through {0} January {1}: ≤{2} ₽ and ≤{3} L on FBY/FBS → {4}% placement, no delivery, no middle mile.
+ms: Sehingga {0} Januari {1}: ≤{2} ₽ dan ≤{3} L pada FBY/FBS → penempatan {4}%, tiada penghantaran, tiada batu tengah.
+zh: 截至 {1} 年 1 月 {0} 日：FBY/FBS 下 ≤{2} ₽ 且 ≤{3} 升 → 展示费 {4}%，免配送费，免中程物流费。
+
+@@ 53def0f63e
+en: Through {0} January {1}, FBY/FBS items priced ≤{2} ₽ with volume ≤{3} L pay {4}% placement and no delivery or middle-mile fee. Confirmed by the official worked example ({5} ₽ → {6} ₽ placement).
+ms: Sehingga {0} Januari {1}, item FBY/FBS berharga ≤{2} ₽ dengan isi padu ≤{3} L membayar penempatan {4}% dan tiada yuran penghantaran atau batu tengah. Disahkan oleh contoh pengiraan rasmi ({5} ₽ → penempatan {6} ₽).
+
+@@ ce37bd955f
+en: <b1>FBY</b1> — stock in a Market warehouse. Placement + delivery + middle mile + payment fees. Storage is free from {0} Oct {1} to {2} Jan {3}.
+ms: <b1>FBY</b1> — stok di gudang Yandex Market. Penempatan + penghantaran + batu tengah + yuran pembayaran. Penyimpanan percuma dari {0} Okt {1} hingga {2} Jan {3}.
+
+@@ c4e39b2fe1
+en: Through {0} January {1}, FBY/FBS orders with unit price ≤{2} ₽ and volume ≤{3} L use a flat <b1>{4}% placement</b1> and <b2>zero</b2> delivery and middle mile. Official example: {5} ₽ / {6} L → placement {7} ₽.
+ms: Sehingga {0} Januari {1}, pesanan FBY/FBS dengan harga seunit ≤{2} ₽ dan isi padu ≤{3} L menggunakan <b1>penempatan {4}%</b1> rata dan <b2>sifar</b2> penghantaran serta batu tengah. Contoh rasmi: {5} ₽ / {6} L → penempatan {7} ₽.
+
+@@ b14a7e1ad9
+en: Announced for {0} January {1}: Yandex Market will expand the low-price tariff to FBY/FBS items priced ≤{2} ₽ with volume ≤{3} L, at {4}% for FBY and {5}% for FBS. It will also replace the fee for delivery to the buyer with a weight-based order assembly and distribution fee and revise other tariffs. This calculator currently uses the rates verified on {6} October {7}, not the changes announced for {8} January {9}.
+ms: Diumumkan untuk {0} Januari {1}: Yandex Market akan meluaskan tarif harga rendah kepada item FBY/FBS berharga ≤{2} ₽ dengan isi padu ≤{3} L, pada kadar {4}% untuk FBY dan {5}% untuk FBS. Yuran penghantaran kepada pembeli juga akan digantikan dengan yuran penyediaan dan pengagihan pesanan berdasarkan berat, dan tarif lain akan disemak. Kalkulator ini kini menggunakan kadar yang disahkan pada {6} Oktober {7}, bukan perubahan yang diumumkan untuk {8} Januari {9}.
