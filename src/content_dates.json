@@ -16,7 +16,7 @@
     "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "en/tiktok-shop/": {
-    "modified": "2026-10-28",
+    "modified": "2027-01-01",
     "source_commit": "cf913fcd06c5dc4f4a038edcbe48426e869cebd3"
   },
   "en/russia/": {
@@ -24,7 +24,7 @@
     "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "en/rate-changes/": {
-    "modified": "2026-12-31",
+    "modified": "2027-01-01",
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "en/about/": {
@@ -48,7 +48,7 @@
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "zh/tiktok-shop/": {
-    "modified": "2026-10-28",
+    "modified": "2027-01-01",
     "source_commit": "cf913fcd06c5dc4f4a038edcbe48426e869cebd3"
   },
   "zh/russia/": {
@@ -56,7 +56,7 @@
     "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "zh/rate-changes/": {
-    "modified": "2026-12-31",
+    "modified": "2027-01-01",
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "zh/about/": {
@@ -80,7 +80,7 @@
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "ru/tiktok-shop/": {
-    "modified": "2026-10-28",
+    "modified": "2027-01-01",
     "source_commit": "cf913fcd06c5dc4f4a038edcbe48426e869cebd3"
   },
   "ru/russia/": {
@@ -88,7 +88,7 @@
     "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ru/rate-changes/": {
-    "modified": "2026-12-31",
+    "modified": "2027-01-01",
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "ru/about/": {
@@ -112,7 +112,7 @@
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "ms/tiktok-shop/": {
-    "modified": "2026-10-28",
+    "modified": "2027-01-01",
     "source_commit": "cf913fcd06c5dc4f4a038edcbe48426e869cebd3"
   },
   "ms/russia/": {
@@ -120,7 +120,7 @@
     "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ms/rate-changes/": {
-    "modified": "2026-12-31",
+    "modified": "2027-01-01",
     "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
   },
   "ms/about/": {
@@ -208,19 +208,19 @@
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "en/tiktok-shop/singapore/": {
-    "modified": "2026-10-27",
+    "modified": "2027-01-01",
     "source_commit": "8e7f490f923ab06b006fa9a9f13b23e33f3ac189"
   },
   "zh/tiktok-shop/singapore/": {
-    "modified": "2026-10-27",
+    "modified": "2027-01-01",
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "ru/tiktok-shop/singapore/": {
-    "modified": "2026-10-27",
+    "modified": "2027-01-01",
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "ms/tiktok-shop/singapore/": {
-    "modified": "2026-10-27",
+    "modified": "2027-01-01",
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "en/tiktok-shop/thailand/": {
@@ -540,7 +540,7 @@
     "source_commit": "3122bdd6e41aa4558caf383bd0393b45b110e4a1"
   },
   "en/guides/tiktok-shop-singapore-commission-september-2026/": {
-    "modified": "2026-10-27",
+    "modified": "2027-01-01",
     "source_commit": "8e7f490f923ab06b006fa9a9f13b23e33f3ac189"
   },
   "en/guides/tiktok-shop-thailand-seller-fees-2026/": {
@@ -616,7 +616,7 @@
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "zh/guides/tiktok-shop-singapore-commission-september-2026/": {
-    "modified": "2026-10-27",
+    "modified": "2027-01-01",
     "source_commit": "8e7f490f923ab06b006fa9a9f13b23e33f3ac189"
   },
   "zh/guides/tiktok-shop-thailand-seller-fees-2026/": {
@@ -692,7 +692,7 @@
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "ru/guides/tiktok-shop-singapore-commission-september-2026/": {
-    "modified": "2026-10-27",
+    "modified": "2027-01-01",
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "ru/guides/tiktok-shop-thailand-seller-fees-2026/": {
@@ -768,7 +768,7 @@
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "ms/guides/tiktok-shop-singapore-commission-september-2026/": {
-    "modified": "2026-10-27",
+    "modified": "2027-01-01",
     "source_commit": "2e917fb2d0ff68688e832552b62809c26ddc9c69"
   },
   "ms/guides/tiktok-shop-thailand-seller-fees-2026/": {

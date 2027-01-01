@@ -1,0 +1,257 @@
+@@ c129b788a4
+en: Updated {0} Dec {1}
+ms: Dikemas kini {0} Dis {1}
+ru: Обновлено {0} дек. {1}
+zh: 更新于 {1} 年 12 月 {0} 日
+
+@@ 8dd8f066dd
+en: Different fees in every market: category commission in Malaysia, Thailand, the Philippines, Vietnam and Indonesia, GST-inclusive category commission in Singapore, a referral fee in the US and a single commission rate in the UK.
+ms: Yuran berbeza di setiap pasaran: komisen mengikut kategori di Malaysia, Thailand, Filipina, Vietnam dan Indonesia, komisen mengikut kategori termasuk GST di Singapura, yuran rujukan di AS dan satu kadar komisen di UK.
+ru: Комиссии различаются по рынкам: в Малайзии, Таиланде, на Филиппинах, во Вьетнаме и Индонезии комиссия зависит от категории, в Сингапуре комиссия зависит от категории и включает GST, в США взимается реферальный сбор, а в Великобритании действует единая ставка комиссии.
+zh: 各市场费用不同：马来西亚、泰国、菲律宾、越南和印度尼西亚按类目收取佣金，新加坡按类目收取含 GST 的佣金，美国收取推荐费，英国采用单一佣金费率。
+
+@@ 9c97086c63
+en: Category commission from {0} Dec {1}, mostly {2}% / {3}% BXP, {4}% TX, BXP fee.
+ms: Komisen mengikut kategori mulai {0} Dis {1}, kebanyakannya {2}% / {3}% BXP, {4}% TX, yuran BXP.
+ru: Комиссия по категориям с {0} дек. {1} года: для большинства {2}% / {3}% BXP, транзакционный сбор {4}% (TX), сбор BXP.
+zh: {1} 年 12 月 {0} 日起按类目收取佣金，多数类目为 {2}% / BXP {3}%，交易手续费 {4}%，另有 BXP 服务费。
+
+@@ 8fc219ce7b
+en: Category rates {0}%–{1}% standard / {2}%–{3}% BXP (GST-incl.), with category-specific caps
+ms: Kadar kategori {0}%–{1}% standard / {2}%–{3}% BXP (termasuk GST), dengan had mengikut kategori
+ru: Ставки по категориям: {0}%–{1}% для стандартных продавцов / {2}%–{3}% для BXP (включая GST), лимиты зависят от категории
+zh: 分类佣金：标准卖家 {0}%–{1}% / BXP {2}%–{3}%（含 GST），各类目封顶不同
+
+@@ e30f08635f
+en: TikTok Shop Singapore Fee Calculator {0} (Rates from {1} Dec {2})
+ms: Kalkulator Yuran TikTok Shop Singapura {0} (Kadar mulai {1} Dis {2})
+ru: Калькулятор комиссий TikTok Shop Сингапур {0} (ставки с {1} дек. {2})
+zh: TikTok Shop 新加坡费用计算器 {0}（费率自 {2} 年 12 月 {1} 日起）
+
+@@ 82f0109048
+en: Free TikTok Shop Singapore fee and profit calculator using official rates from {0} Dec {1}: category commission, caps, {2}% transaction fee and BXP service fee. GST-inclusive.
+ms: Kalkulator yuran dan keuntungan TikTok Shop Singapura percuma menggunakan kadar rasmi mulai {0} Dis {1}: komisen kategori, had, yuran transaksi {2}% dan yuran perkhidmatan BXP. Termasuk GST.
+ru: Бесплатный калькулятор комиссий и прибыли TikTok Shop Сингапур по официальным ставкам с {0} дек. {1} года: комиссия по категориям, лимиты, транзакционный сбор {2}% и сервисный сбор BXP. Включая GST.
+zh: 免费 TikTok Shop 新加坡费用与利润计算器，采用 {1} 年 12 月 {0} 日起的官方费率：分类佣金、封顶、{2}% 交易手续费和 BXP 服务费，均含 GST。
+
+@@ a923e166c0
+en: See what TikTok Shop Singapore deducts from each order and what you keep, using the official GST-inclusive commission table for orders from {0} December {1}.
+ms: Lihat potongan TikTok Shop Singapura bagi setiap pesanan dan baki yang anda terima, menggunakan jadual komisen rasmi termasuk GST untuk pesanan mulai {0} Disember {1}.
+ru: Узнайте, сколько TikTok Shop Сингапур удерживает с каждого заказа и сколько вы получаете, по официальной таблице комиссий с учётом GST для заказов с {0} декабря {1} года.
+zh: 按照适用于 {1} 年 12 月 {0} 日起订单的官方含 GST 佣金表，查看 TikTok Shop 新加坡每笔订单的扣费和您的收入。
+
+@@ 3872f0917a
+en: What changed on {0} December {1}
+ms: Perubahan pada {0} Disember {1}
+ru: Что изменилось {0} декабря {1} года
+zh: {1} 年 12 月 {0} 日的变化
+
+@@ df43e02fa8
+en: What are TikTok Shop Singapore's current seller fees?
+ms: Apakah yuran penjual semasa TikTok Shop Singapura?
+ru: Какие комиссии продавцов сейчас действуют в TikTok Shop Сингапур?
+zh: TikTok Shop 新加坡目前收哪些卖家费用？
+
+@@ b8188466b3
+en: Since {0} December {1}, Platform Commission is {2}% to {3}% for standard sellers and {4}% to {5}% for BXP sellers, depending on category. Most categories pay {6}% standard or {7}% BXP. The Transaction Fee is {8}%. BXP sellers also pay a {9}% or {10}% BXP service fee (capped at S${11} per item). All rates include {12}% GST.
+ms: Sejak {0} Disember {1}, Komisen Platform ialah {2}% hingga {3}% untuk penjual standard dan {4}% hingga {5}% untuk penjual BXP, bergantung pada kategori. Kebanyakan kategori membayar {6}% standard atau {7}% BXP. Yuran Transaksi ialah {8}%. Penjual BXP juga membayar yuran perkhidmatan BXP {9}% atau {10}% (had S${11} seunit). Semua kadar termasuk GST {12}%.
+ru: С {0} декабря {1} года комиссия платформы составляет от {2}% до {3}% для стандартных продавцов и от {4}% до {5}% для продавцов BXP в зависимости от категории. Для большинства категорий ставка составляет {6}% для стандартных продавцов или {7}% для BXP. Транзакционный сбор составляет {8}%. Продавцы BXP также платят сервисный сбор BXP в размере {9}% или {10}% (не более S${11} за единицу товара). Все ставки включают GST {12}%.
+zh: 自 {1} 年 12 月 {0} 日起，平台佣金因类目而异，标准卖家为 {2}% 至 {3}%，BXP 卖家为 {4}% 至 {5}%。多数类目的标准费率为 {6}%，BXP 为 {7}%。交易手续费为 {8}%。BXP 卖家另付 {9}% 或 {10}% 的 BXP 服务费（每件封顶 S${11}）。所有费率均含 {12}% GST。
+
+@@ 00481c1636
+en: No. Since {0} December {1}, rates vary by category, and some categories have commission caps of S${2}, S${3}, S${4} or S${5} per item. Select your category in the calculator to see its rate and cap.
+ms: Tidak. Sejak {0} Disember {1}, kadar berbeza mengikut kategori, dan sesetengah kategori mempunyai had komisen S${2}, S${3}, S${4} atau S${5} seunit. Pilih kategori anda dalam kalkulator untuk melihat kadar dan hadnya.
+ru: Нет. С {0} декабря {1} года ставки зависят от категории, а в некоторых категориях действует лимит комиссии S${2}, S${3}, S${4} или S${5} за единицу товара. Выберите категорию в калькуляторе, чтобы увидеть её ставку и лимит.
+zh: 不一样。自 {1} 年 12 月 {0} 日起，费率因类目而异，部分类目每件佣金封顶为 S${2}、S${3}、S${4} 或 S${5}。在计算器中选择类目即可查看其费率和封顶。
+
+@@ 3f5479194d
+en: From {0}:{1} on {2} December {3} (GMT+{4}), commission depends on the product category. Standard sellers pay <b1>{5}% to {6}%</b1> and BXP sellers pay <b2>{7}% to {8}%</b2>. Most categories are <b3>{9}%</b3> standard and <b4>{10}%</b4> BXP. Some categories have a commission cap of S${11}, S${12}, S${13} or S${14} per item; others have no cap. The base is <b5>(item price − seller discount) × rate</b5>. Shipping and TikTok-funded discounts are not part of it.
+ms: Mulai {0}:{1} pada {2} Disember {3} (GMT+{4}), komisen bergantung pada kategori produk. Penjual standard membayar <b1>{5}% hingga {6}%</b1> dan penjual BXP membayar <b2>{7}% hingga {8}%</b2>. Kebanyakan kategori ialah <b3>{9}%</b3> standard dan <b4>{10}%</b4> BXP. Sesetengah kategori mempunyai had komisen S${11}, S${12}, S${13} atau S${14} seunit; kategori lain tiada had. Asasnya ialah <b5>(harga barang − diskaun penjual) × kadar</b5>. Penghantaran dan diskaun yang dibiayai TikTok tidak termasuk.
+ru: С {0}:{1} {2} декабря {3} года (GMT+{4}) комиссия зависит от категории товара. Стандартные продавцы платят <b1>от {5}% до {6}%</b1>, а продавцы BXP платят <b2>от {7}% до {8}%</b2>. Для большинства категорий ставка составляет <b3>{9}%</b3> для стандартных продавцов и <b4>{10}%</b4> для BXP. В некоторых категориях действует лимит комиссии S${11}, S${12}, S${13} или S${14} за единицу товара; в остальных лимита нет. Расчёт: <b5>(цена товара − скидка продавца) × ставка</b5>. Доставка и скидки за счёт TikTok не учитываются.
+zh: 自 {3} 年 12 月 {2} 日 {0}:{1}（GMT+{4}）起，佣金取决于商品类目。标准卖家支付 <b1>{5}% 至 {6}%</b1>，BXP 卖家支付 <b2>{7}% 至 {8}%</b2>。多数类目的标准费率为 <b3>{9}%</b3>，BXP 为 <b4>{10}%</b4>。部分类目每件佣金封顶为 S${11}、S${12}、S${13} 或 S${14}，其他类目不封顶。计算方式为 <b5>（商品价格 − 卖家折扣）× 费率</b5>，不含运费和 TikTok 承担的折扣。
+
+@@ ff8c022a8c
+en: Example {0}: a S${1} serum, not in BXP, before and after {2} December
+ms: Contoh {0}: serum S${1}, bukan BXP, sebelum dan selepas {2} Disember
+ru: Пример {0}: сыворотка за S${1} без BXP до и после {2} декабря
+zh: 示例 {0}：S${1} 精华，非 BXP，12 月 {2} 日前后对比
+
+@@ b1f1fd8787
+en: {0} Sep – {1} Dec
+ms: {0} Sep – {1} Dis
+ru: {0} сент. – {1} дек.
+zh: 9 月 {0} 日–12 月 {1} 日
+
+@@ 1f1ddcea00
+en: From {0} Dec
+ms: Mulai {0} Dis
+ru: С {0} дек.
+zh: 12 月 {0} 日起
+
+@@ cfe005661e
+en: The {0} December table costs this seller S${1} per order; margin moves from {2}% to {3}%.
+ms: Jadual {0} Disember menambah kos penjual ini sebanyak S${1} setiap pesanan; margin berubah daripada {2}% kepada {3}%.
+ru: По таблице от {0} декабря этот продавец теряет S${1} с каждого заказа; маржа меняется с {2}% до {3}%.
+zh: 按照 12 月 {0} 日的费率表，该卖家每单多付 S${1}；利润率从 {2}% 变为 {3}%。
+
+@@ caf4ad9575
+en: Example {0}: a S${1} phone and the mobile phone cap
+ms: Contoh {0}: telefon S${1} dan had telefon mudah alih
+ru: Пример {0}: телефон за S${1} и лимит для мобильных телефонов
+zh: 示例 {0}：S${1} 手机及手机佣金封顶
+
+@@ 99e3ec4271
+en: For mobile phones, the standard commission remains {0}%, but the cap increased from S${1} to S${2} per item on {3} December {4}.
+ms: Bagi telefon mudah alih, komisen standard kekal {0}%, tetapi had meningkat daripada S${1} kepada S${2} seunit pada {3} Disember {4}.
+ru: Для мобильных телефонов стандартная комиссия остаётся {0}%, но {3} декабря {4} года лимит за единицу товара увеличился с S${1} до S${2}.
+zh: 手机的标准佣金仍为 {0}%，但自 {4} 年 12 月 {3} 日起，每件封顶从 S${1} 提高到 S${2}。
+
+@@ 25585a0a94
+en: The higher cap reduces profit on this phone by S${0}. The new S${1} ceiling applies to mobile phones priced above about S${2} for standard sellers.
+ms: Had yang lebih tinggi mengurangkan keuntungan telefon ini sebanyak S${0}. Had baharu S${1} terpakai kepada telefon mudah alih berharga melebihi kira-kira S${2} bagi penjual standard.
+ru: Из-за повышения лимита прибыль с этого телефона снизилась на S${0}. Новый лимит S${1} применяется для стандартных продавцов к мобильным телефонам дороже примерно S${2}.
+zh: 封顶提高使这部手机的利润减少 S${0}。对于标准卖家，价格超过约 S${2} 的手机适用新的 S${1} 封顶。
+
+@@ 963cc6ed32
+en: From {0} September to {1} December {2}, all categories paid {3}% for standard sellers and {4}% for BXP sellers. The current table has six combinations of rates:
+ms: Dari {0} September hingga {1} Disember {2}, semua kategori membayar {3}% untuk penjual standard dan {4}% untuk penjual BXP. Jadual semasa mempunyai enam gabungan kadar:
+ru: С {0} сентября по {1} декабря {2} года во всех категориях действовали ставки {3}% для стандартных продавцов и {4}% для продавцов BXP. В текущей таблице шесть сочетаний ставок:
+zh: {2} 年 9 月 {0} 日至 12 月 {1} 日，所有类目的标准卖家佣金为 {3}%，BXP 卖家为 {4}%。现行费率表有六种费率组合：
+
+@@ 6ccb60071b
+en: Categories
+ms: Kategori
+ru: Категории
+zh: 类目数
+
+@@ 5b11377bbd
+en: Example categories
+ms: Contoh kategori
+ru: Примеры категорий
+zh: 适用类目示例
+
+@@ cfa0799703
+en: Most categories, including beauty, home supplies and sports
+ms: Kebanyakan kategori, termasuk kecantikan, bekalan rumah dan sukan
+ru: Большинство категорий, включая красоту, товары для дома и спорт
+zh: 多数类目，包括美妆、家居用品和运动户外
+
+@@ 43295e2fe6
+en: Some baby, food and electronics categories, including mobile phones
+ms: Sebahagian kategori bayi, makanan dan elektronik, termasuk telefon mudah alih
+ru: Некоторые категории детских товаров, продуктов питания и электроники, включая мобильные телефоны
+zh: 部分母婴、食品和电子类目，包括手机
+
+@@ 5236e48695
+en: Some pet and baby categories
+ms: Sebahagian kategori haiwan peliharaan dan bayi
+ru: Некоторые категории товаров для животных и детей
+zh: 部分宠物和母婴类目
+
+@@ 4b2090efae
+en: Books, magazines and audio
+ms: Buku, majalah dan audio
+ru: Книги, журналы и аудио
+zh: 图书、杂志和有声读物
+
+@@ 0cde350750
+en: Some food categories
+ms: Sebahagian kategori makanan
+ru: Некоторые категории продуктов питания
+zh: 部分食品类目
+
+@@ 2edd52ad6a
+en: Some collectibles and pre-owned categories
+ms: Sebahagian kategori koleksi dan barangan terpakai
+ru: Некоторые категории коллекционных и бывших в употреблении товаров
+zh: 部分收藏品和二手商品类目
+
+@@ c2efffea85
+en: The previous S${0} cap applied to {1} categories. The current caps are S${2} in {3} categories, S${4} in {5} categories, S${6} in {7} categories, S${8} in {9} categories. The remaining {10} categories have no commission cap.
+ms: Had S${0} sebelum ini terpakai kepada {1} kategori. Had semasa ialah S${2} dalam {3} kategori, S${4} dalam {5} kategori, S${6} dalam {7} kategori, S${8} dalam {9} kategori. Baki {10} kategori tiada had komisen.
+ru: Прежний лимит S${0} действовал для стольких категорий: {1}. Текущие лимиты: S${2} (категорий: {3}), S${4} (категорий: {5}), S${6} (категорий: {7}), S${8} (категорий: {9}). Остальные категории не имеют лимита комиссии: {10}.
+zh: 上一版的 S${0} 封顶适用于 {1} 个类目。现行封顶为：S${2} 适用于 {3} 个类目，S${4} 适用于 {5} 个类目，S${6} 适用于 {7} 个类目，S${8} 适用于 {9} 个类目。其余 {10} 个类目不设佣金封顶。
+
+@@ d34159f437
+en: Earlier tables took effect on {0} April {1}, {2} July {3} and {4} September {5}. The calculator keeps the {6} July and {7} September tables for checking historical orders. For the earlier change, see <a1>our historical guide to the {8} September change</a1>.
+ms: Jadual terdahulu berkuat kuasa pada {0} April {1}, {2} Julai {3} dan {4} September {5}. Kalkulator menyimpan jadual {6} Julai dan {7} September untuk menyemak pesanan lalu. Untuk perubahan terdahulu, lihat <a1>panduan sejarah kami tentang perubahan {8} September</a1>.
+ru: Предыдущие таблицы вступили в силу {0} апреля {1} года, {2} июля {3} года и {4} сентября {5} года. В калькуляторе сохранены таблицы от {6} июля и {7} сентября для проверки прошлых заказов. О предыдущем изменении см. <a1>наше историческое руководство по изменению {8} сентября</a1>.
+zh: 更早的费率表分别于 {1} 年 4 月 {0} 日、{3} 年 7 月 {2} 日和 {5} 年 9 月 {4} 日生效。计算器保留了 7 月 {6} 日和 9 月 {7} 日的费率表，供核对历史订单。有关之前的调整，请参阅 <a1>9 月 {8} 日调整的历史指南</a1>。
+
+@@ 854a56ad35
+en: Non-BXP from {0} Dec
+ms: Bukan BXP mulai {0} Dis
+ru: Без BXP с {0} дек.
+zh: 12 月 {0} 日起非 BXP
+
+@@ a4093b0756
+en: BXP from {0} Dec
+ms: BXP mulai {0} Dis
+ru: BXP с {0} дек.
+zh: 12 月 {0} 日起 BXP
+
+@@ f570c781d6
+en: Cap from {0} Dec
+ms: Had mulai {0} Dis
+ru: Лимит с {0} дек.
+zh: 12 月 {0} 日起封顶
+
+@@ 898a7f3fcf
+en: Non-BXP {0} Sep
+ms: Bukan BXP {0} Sep
+ru: Без BXP {0} сент.
+zh: 9 月 {0} 日非 BXP
+
+@@ a7d71e577f
+en: BXP {0} Sep
+ms: BXP {0} Sep
+ru: BXP {0} сент.
+zh: 9 月 {0} 日 BXP
+
+@@ 534da98835
+en: Cap {0} Sep
+ms: Had {0} Sep
+ru: Лимит {0} сент.
+zh: 9 月 {0} 日封顶
+
+@@ cf13ba91a1
+en: <b1>Marketplace and Mall.</b1> TikTok's page says Marketplace and Mall rates can differ, but the {0} December PDF publishes a single set of rates. If your Mall contract shows something else, edit the commission rate.
+ms: <b1>Marketplace dan Mall.</b1> Halaman TikTok menyatakan kadar Marketplace dan Mall boleh berbeza, tetapi PDF {0} Disember menerbitkan satu set kadar. Jika kontrak Mall anda menunjukkan kadar lain, edit kadar komisen.
+ru: <b1>Marketplace и Mall.</b1> На странице TikTok указано, что ставки Marketplace и Mall могут различаться, но в PDF от {0} декабря опубликован единый набор ставок. Если в вашем договоре Mall указаны другие ставки, измените ставку комиссии.
+zh: <b1>Marketplace 与 Mall。</b1>TikTok 页面称 Marketplace 和 Mall 的费率可能不同，但 12 月 {0} 日的 PDF 只公布了一套费率。如果您的 Mall 合同费率不同，请修改佣金费率。
+
+@@ d26b1d654e
+en: <b1>Cap per item.</b1> TikTok labels the limits as a "fee upper cap"; we apply them per item, the same way TikTok words the BXP cap.
+ms: <b1>Had seunit.</b1> TikTok melabelkan had ini sebagai "fee upper cap"; kami menggunakannya bagi setiap unit, sama seperti penerangan TikTok tentang had BXP.
+ru: <b1>Лимит за единицу товара.</b1> TikTok называет эти ограничения «fee upper cap»; мы применяем их к каждой единице товара так же, как TikTok описывает лимит BXP.
+zh: <b1>按件封顶。</b1>TikTok 将这些限制称为「fee upper cap」；我们按每件计算，与 TikTok 对 BXP 封顶的说明一致。
+
+@@ f2fdb971e4
+en: <b1>Reprice category by category.</b1> For a standard seller, most categories rose from {0}% to {1}%. On an uncapped S${2} item, the extra {3} points cost S${4} per order. Some other categories became cheaper.
+ms: <b1>Tetapkan semula harga mengikut kategori.</b1> Bagi penjual standard, kebanyakan kategori meningkat daripada {0}% kepada {1}%. Bagi barang S${2} tanpa had, tambahan {3} mata peratusan menelan kos S${4} setiap pesanan. Sebahagian kategori lain menjadi lebih murah.
+ru: <b1>Пересмотрите цены по каждой категории.</b1> Для стандартного продавца ставка в большинстве категорий выросла с {0}% до {1}%. Для товара за S${2} без лимита дополнительные {3} процентного пункта стоят S${4} за заказ. В некоторых других категориях комиссия снизилась.
+zh: <b1>逐个类目调整定价。</b1>对于标准卖家，多数类目从 {0}% 升至 {1}%。对于不受封顶限制的 S${2} 商品，额外的 {3} 个百分点意味着每单多付 S${4}。其他一些类目的佣金则降低了。
+
+@@ 9f42559874
+en: <b1>Check BXP category by category.</b1> BXP saves {0} to {1} commission points but costs {2}% or {3}% in service fees, with caps on some fees. Compare both settings in the calculator; vouchers may also bring in extra sales.
+ms: <b1>Semak BXP mengikut kategori.</b1> BXP menjimatkan {0} hingga {1} mata peratusan komisen tetapi mengenakan yuran perkhidmatan {2}% atau {3}%, dengan had bagi sesetengah yuran. Bandingkan kedua-dua tetapan dalam kalkulator; baucar juga boleh membawa jualan tambahan.
+ru: <b1>Проверяйте BXP для каждой категории.</b1> BXP снижает комиссию на величину от {0} до {1} процентного пункта, но добавляет сервисный сбор {2}% или {3}%; для некоторых сборов действуют лимиты. Сравните оба варианта в калькуляторе; купоны также могут принести дополнительные продажи.
+zh: <b1>逐个类目检查 BXP。</b1>BXP 可减少 {0} 至 {1} 个百分点的佣金，但需支付 {2}% 或 {3}% 的服务费，部分费用设有封顶。请在计算器中比较两种设置；优惠券也可能带来额外销量。
+
+@@ 177ad0aff2
+en: <b1>Check the cap for your category.</b1> Commission caps differ by category. For standard sellers, mobile phones reach their S${0} ceiling above about S${1} per item.
+ms: <b1>Semak had kategori anda.</b1> Had komisen berbeza mengikut kategori. Bagi penjual standard, telefon mudah alih mencapai had S${0} apabila harga melebihi kira-kira S${1} seunit.
+ru: <b1>Проверьте лимит своей категории.</b1> Лимиты комиссии зависят от категории. Для стандартных продавцов мобильные телефоны достигают лимита S${0} при цене выше примерно S${1} за единицу товара.
+zh: <b1>查看您所售类目的封顶。</b1>佣金封顶因类目而异。对于标准卖家，手机每件价格超过约 S${1} 时会达到 S${0} 封顶。
+
+@@ 832284bc6d
+en: <b1>Historical guide:</b1> The September {0} rates below applied only until {1} December {2}. New category rates took effect on {3} December {4}; use the <a2>current TikTok Shop Singapore calculator</a2> for today's orders.
+ms: <b1>Panduan sejarah:</b1> Kadar September {0} di bawah hanya terpakai sehingga {1} Disember {2}. Kadar kategori baharu berkuat kuasa pada {3} Disember {4}; gunakan <a2>kalkulator semasa TikTok Shop Singapura</a2> untuk pesanan hari ini.
+ru: <b1>Историческое руководство:</b1> Приведённые ниже ставки сентября {0} года действовали только до {1} декабря {2} года. Новые ставки по категориям вступили в силу {3} декабря {4} года; для текущих заказов используйте <a2>актуальный калькулятор TikTok Shop Сингапур</a2>.
+zh: <b1>历史指南：</b1>以下 {0} 年 9 月的费率仅适用至 {2} 年 12 月 {1} 日。新的分类费率已于 {4} 年 12 月 {3} 日生效，当前订单请使用 <a2>现行 TikTok Shop 新加坡计算器</a2>。
+
+@@ 654ad76d61
+en: {0} Sep – {1} Dec {2}
+ms: {0} Sep – {1} Dis {2}
+ru: {0} сент. – {1} дек. {2}
+zh: {2} 年 9 月 {0} 日–12 月 {1} 日

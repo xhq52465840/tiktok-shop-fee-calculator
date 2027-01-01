@@ -1,7 +1,7 @@
 """Simplified Chinese pages and guides for TikTok Shop Singapore & Thailand and Etsy UK. Numbers from markets.compute() / rate files only."""
 from markets import MARKETS, compute, USD_GBP
 from site_helpers import money, pct, ex_table
-from content_new import sg_stats, th_stats, LIST_GBP, CAP_GBP
+from content_new import sg_historical, sg_changes_table, sg_caps, sg_stats, th_stats, LIST_GBP, CAP_GBP
 
 SGD = lambda v: money(v, 'SGD'); THB = lambda v: money(v, 'THB'); GBP = lambda v: money(v, 'GBP')
 FIXED = ('pif', 'listing', 'epf')
@@ -20,6 +20,10 @@ def ex_rows(f, cur, extra_top=()):
 
 # ------------------------------------------------------------------ 新加坡
 def sg_zh():
+    from markets import compute as base_compute
+    def compute(mid, **kw):
+        kw['period'] = {'new': 'dec', 'old': 'new'}[kw.get('period', 'new')]
+        return base_compute(mid, **kw)
     st = sg_stats()
     new = compute('tiktok-shop-sg', price=29.90, cost=9); old = compute('tiktok-shop-sg', period='old', price=29.90, cost=9)
     bxp = compute('tiktok-shop-sg', tg={'bxp': True}, price=29.90, cost=9)
@@ -27,18 +31,18 @@ def sg_zh():
     po = compute('tiktok-shop-sg', sel='Phones & Tablets › Mobile Phones', period='old', price=499, cost=380)
     e1 = compute('tiktok-shop-sg', tg={'bxp': True}, price=160, sellerDisc=20, buyerShip=2)
     e2 = compute('tiktok-shop-sg', tg={'bxp': True}, price=600, sellerDisc=10, buyerShip=2)
-    toc = [('how', 'TikTok Shop 新加坡费用怎么算'), ('examples', '计算示例'), ('changes', '9月1日改了什么'), ('limits', '计算器的假设'), ('faq', '常见问题'), ('sources', '官方来源')]
+    toc = [('how', 'TikTok Shop 新加坡费用怎么算'), ('examples', '计算示例'), ('changes', '12月28日改了什么'), ('limits', '计算器的假设'), ('faq', '常见问题'), ('sources', '官方来源')]
     body = f'''
 <h2 id="how">TikTok Shop 新加坡费用怎么算</h2>
 <p>官方「卖家费用介绍」列出两项卖家费用：<b>平台佣金</b>与<b>交易手续费</b>；参加 Bonus Extra Program（BXP）的卖家另收 <b>BXP 服务费</b>。新加坡站公布的费率均<b>已含 9% GST</b>。</p>
 <ul>
-<li><b>平台佣金：</b>自 2026年9月1日 00:00（GMT+8）起，官方费率表所有类目统一为<b>标准 9.810%</b>、<b>BXP 7.085%</b>。「<span lang="en">EL, Toys &amp; Collectibles</span>」行业（电子、家电、电脑、玩具、收藏品、券类等，共 {st['cap_new']} 个三级类目）设 <b>S$30 封顶</b>，其余不封顶。基数 =（商品价 − 卖家折扣）× 费率，不含运费和平台补贴。</li>
+<li><b>平台佣金：</b>自 2026年12月28日 00:00（GMT+8）起，佣金按商品类目计算，<b>标准卖家为 7.63%–14.17%</b>，<b>BXP 卖家为 2.18%–10.9%</b>。多数类目为标准 11.99%、BXP 8.72%。部分类目每件佣金封顶 S$30、S$50、S$60 或 S$300，其余不封顶。佣金 =（商品价 − 卖家折扣）× 费率，不含运费和平台补贴。</li>
 <li><b>交易手续费：</b>自 2025年10月1日起为 <b>3.27%</b>（此前 2.18%）。自 2026年4月1日起按「买家实付（含运费）+ 平台折扣 − 退款」计。退货按比例退还。</li>
 <li><b>BXP 服务费：</b>每笔完成订单都收（无论是否用券）：指定电子、母婴、家电二级类目 <b>3.27%</b>，其余 <b>5.45%</b>；基数为（商品净价 − 卖家折扣），<b>每件封顶 S$30</b>。双数日与 Payday 大促期间 +1.09 个百分点（4.36% / 6.54%）。</li>
 </ul>
 <h2 id="examples">计算示例</h2>
-<div class="example"><h4>示例 1：S$29.90 精华，非 BXP，9月1日前后对比（成本 S$9）</h4>
-<div class="tablewrap"><table><thead><tr><th></th><th class="n">7月27日–8月31日</th><th class="n">9月1日起</th></tr></thead><tbody>
+<div class="example"><h4>示例 1：S$29.90 精华，非 BXP，12月28日前后对比（成本 S$9）</h4>
+<div class="tablewrap"><table><thead><tr><th></th><th class="n">9月1日–12月27日</th><th class="n">12月28日起</th></tr></thead><tbody>
 <tr><td>佣金</td><td class="n">{pct(old['rate']['commission'])} = −{SGD(old['fee']['commission'])}</td><td class="n">{pct(new['rate']['commission'])} = −{SGD(new['fee']['commission'])}</td></tr>
 <tr><td>交易手续费（3.27%）</td><td class="n">−{SGD(old['fee']['tx'])}</td><td class="n">−{SGD(new['fee']['tx'])}</td></tr>
 <tr><td><b>利润</b></td><td class="n"><b>{SGD(old['profit'])}</b></td><td class="n"><b>{SGD(new['profit'])}</b></td></tr>
@@ -47,37 +51,35 @@ def sg_zh():
 <div class="example"><h4>示例 2：同一商品，BXP 卖家</h4>
 {ex_table(ex_rows(bxp, 'SGD'))}
 <p>利润 {SGD(bxp['profit'])}，低于非 BXP 的 {SGD(new['profit'])}——BXP 只有在优惠券带来增量订单时才划算。</p></div>
-<div class="example"><h4>示例 3：S$499 手机——新的 S$30 封顶</h4>
-<p>旧表 {pct(po['rate']['commission'])}（封顶 S$50）佣金 {SGD(po['fee']['commission'])}；新表 9.81% 本应 {SGD(499 * 0.0981)}，封顶后为 <b>{SGD(pn['fee']['commission'])}</b>。利润由 {SGD(po['profit'])} 升至 {SGD(pn['profit'])}——高客单电子产品反而更便宜。</p></div>
+<div class="example"><h4>示例 3：S$499 手机的佣金封顶</h4>
+<p>手机的标准佣金仍为 9.81%，但从 2026年12月28日起，每件封顶由 S$30 提高到 S$50。旧表佣金为 {SGD(po['fee']['commission'])}；新表 {pct(pn['rate']['commission'])} 对应佣金 <b>{SGD(pn['fee']['commission'])}</b>。利润由 {SGD(po['profit'])} 降至 {SGD(pn['profit'])}。</p></div>
 <div class="example"><h4>示例 4：官方 BXP 例题</h4>
 <p>S$160、卖家折扣 S$20：BXP 服务费 <b>{SGD(e1['fee']['bxp'])}</b>（(160 − 20) × 5.45%）；S$600、折扣 S$10：本应 {SGD(590 * 0.0545)}，封顶为 <b>{SGD(e2['fee']['bxp'])}</b>。与官方结果一致。</p></div>
-<h2 id="changes">9月1日改了什么</h2>
-<div class="tablewrap"><table><thead><tr><th></th><th>2026年7月27日–8月31日</th><th>2026年9月1日起</th></tr></thead><tbody>
-<tr><td>标准佣金</td><td>多数 8.175%；{st['old_non'].get(6.54, 0)} 个电子与家电类目 6.54%</td><td>全部 9.810%</td></tr>
-<tr><td>BXP 佣金</td><td>7.085%；上述类目 5.45%</td><td>全部 7.085%</td></tr>
-<tr><td>封顶</td><td>{st['cap_old']} 个类目 S$50</td><td>{st['cap_new']} 个类目 S$30</td></tr>
-</tbody></table></div>
-<p>详细解读见 <a href="/zh/guides/tiktok-shop-singapore-commission-september-2026/">9月1日佣金调整指南</a>；完整 {st['n']:,} 个类目费率表见 <a href="/en/tiktok-shop/singapore/#rates">英文版页面</a>。</p>
+<h2 id="changes">12月28日改了什么</h2>
+<p>2026年9月1日至12月27日，所有类目统一为标准佣金 9.81%、BXP 佣金 7.085%。现行费率分为以下六档：</p>
+{sg_changes_table(zh=True)}
+<p>上一版有 {st['cap_old']:,} 个类目封顶 S$30。现行封顶为 {sg_caps(zh=True)}，其余 {st['n'] - st['cap_new']:,} 个类目不设佣金封顶。</p>
+<p>计算器保留了两版历史费率，方便核对旧订单。更早的调整见 <a href="/zh/guides/tiktok-shop-singapore-commission-september-2026/">9月1日佣金调整历史指南</a>；完整 {st['n']:,} 个类目费率表见 <a href="/en/tiktok-shop/singapore/#rates">英文版页面</a>。</p>
 <h2 id="limits">计算器的假设</h2>
 <ul>
 <li><b>本地卖家费率。</b>跨境卖家走全球卖家（<span lang="en">Global Seller</span>）体系，其 2026年9月3日公告示例中的费率不同，请以全球卖家中心为准。</li>
-<li><b>Mall 与 Marketplace。</b>官方页面称两者费率可能不同，但 9月1日 PDF 只公布一套费率；若你的 Mall 合同不同，请修改佣金费率。</li>
-<li><b>S$30 按件封顶。</b>官方写作「<span lang="en">fee upper cap</span>」，我们按每件计（与 BXP 封顶表述一致）。</li>
+<li><b>Mall 与 Marketplace。</b>官方页面称两者费率可能不同，但 12月28日 PDF 只公布一套费率；若你的 Mall 合同不同，请修改佣金费率。</li>
+<li><b>佣金按件封顶。</b>官方写作「<span lang="en">fee upper cap</span>」，我们按每件计（与 BXP 封顶表述一致）。</li>
 <li><b>不能参加 BXP 的商品</b>（虚拟商品、婴儿配方奶粉、黄金）按标准费率收取，请关闭 BXP 开关。</li>
 <li>未计入 1.09% 预售服务费，如适用请填入「其他成本」。</li>
 </ul>
 '''
     faq = [
-     ('TikTok Shop 新加坡 2026 年收哪些费用？', '2026年9月1日起平台佣金 9.810%（BXP 7.085%），电子、玩具与收藏品类目每件封顶 S$30；交易手续费 3.27%；BXP 卖家另收 3.27% 或 5.45% 的服务费（每件封顶 S$30）。均含 9% GST。'),
-     ('佣金所有类目都一样吗？', '9月1日起官方表中所有类目都是标准 9.810%、BXP 7.085%；区别只在电子、玩具与收藏品行业（官方行业名 EL, Toys & Collectibles）有 S$30 封顶。'),
+     ('TikTok Shop 新加坡目前收哪些费用？', '2026年12月28日起，平台佣金按类目收取，标准卖家为 7.63%–14.17%，BXP 卖家为 2.18%–10.9%。多数类目为标准 11.99%、BXP 8.72%。交易手续费 3.27%；BXP 卖家另收 3.27% 或 5.45% 的 BXP 服务费（每件封顶 S$30）。均含 9% GST。'),
+     ('佣金所有类目都一样吗？', '不一样。2026年12月28日起，佣金按类目计算，部分类目每件封顶 S$30、S$50、S$60 或 S$300。在计算器中选择类目即可查看对应费率和封顶。'),
      ('交易手续费怎么算？', '按买家实付（含运费）加平台折扣、减去退款计算，费率 3.27%，退货按比例退还。'),
      ('BXP 服务费什么时候变高？', '双数日与 Payday 大促期间 +1.09 个百分点：3.27% → 4.36%，5.45% → 6.54%。'),
      ('跨境卖家能用这个计算器吗？', '本计算器用的是本地卖家费率表。跨境卖家请以全球卖家中心为准，并在「所用费率」中修改。'),
     ]
-    return dict(title='TikTok Shop 新加坡费用计算器 2026（9月1日起佣金 9.81%）| SellerFee',
-                desc='免费 TikTok Shop 新加坡费用与利润计算器：2026年9月1日起佣金 9.81% / BXP 7.085%、电子类 S$30 封顶、3.27% 交易手续费与 BXP 服务费，均含 GST。',
+    return dict(title='TikTok Shop 新加坡费用计算器 2027（2026年12月28日起新费率）| SellerFee',
+                desc='免费 TikTok Shop 新加坡费用与利润计算器：采用 2026年12月28日起的官方分类佣金和封顶，计算 3.27% 交易手续费与 BXP 服务费，均含 GST。',
                 h1='TikTok Shop 新加坡费用计算器',
-                lede='按 2026年9月1日起的官方含 GST 佣金表，算出 TikTok Shop 新加坡每单扣费、结算与利润。',
+                lede='按 2026年12月28日起的官方含 GST 佣金表，算出 TikTok Shop 新加坡每单扣费、结算与利润。',
                 body=body, faq=faq, toc=toc)
 
 # ------------------------------------------------------------------ 泰国
@@ -191,10 +193,15 @@ def etsy_uk_zh():
 
 # ------------------------------------------------------------------ 指南
 def g_sg_zh():
-    st = sg_stats()
+    st = sg_historical()
+    from markets import compute as base_compute
+    def compute(mid, **kw):
+        kw['period'] = {'new': 'new', 'old': 'old'}[kw.get('period', 'new')]
+        return base_compute(mid, **kw)
     new = compute('tiktok-shop-sg', price=29.90, cost=9); old = compute('tiktok-shop-sg', period='old', price=29.90, cost=9)
     pn = compute('tiktok-shop-sg', sel='Phones & Tablets › Mobile Phones', price=499, cost=380); po = compute('tiktok-shop-sg', sel='Phones & Tablets › Mobile Phones', period='old', price=499, cost=380)
     return f'''
+<p><b>历史指南：</b>以下 2026年9月费率仅适用至 2026年12月27日。新的分类目费率已于 2026年12月28日生效，当前订单请使用 <a href="/zh/tiktok-shop/singapore/">现行新加坡费用计算器</a>。</p>
 <p>TikTok Shop 新加坡自 <b>2026年9月1日</b>起把分类目佣金表改成统一费率：标准 <b>9.810%</b>、BXP <b>7.085%</b>（含 GST），电子、玩具与收藏品类目每件封顶 <b>S$30</b>。下面用 <a href="/zh/tiktok-shop/singapore/">新加坡费用计算器</a> 看谁多付、谁少付。</p>
 <h2 id="what">改了什么</h2>
 <ul>

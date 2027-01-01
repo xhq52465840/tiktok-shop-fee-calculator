@@ -13,7 +13,7 @@ C_SUM_ZH = {
  'tiktok-shop-ph': '₱5 订单处理费，1%–1.5% 卖家成长费，交易手续费 2.24%，物流服务费。',
  'tiktok-shop-us': '按类目推荐费 6%，精品珠宝与二手 5%，超 $10K 部分 3%。',
  'tiktok-shop-uk': '佣金 9%，指定电子与美妆类目 5%。',
- 'tiktok-shop-sg': '2026年9月1日起佣金 9.81%（BXP 7.085%），电子类 S$30 封顶，交易手续费 3.27%，BXP 服务费。',
+ 'tiktok-shop-sg': '2026年12月28日起按类目收取佣金，多数类目 11.99%（BXP 8.72%），交易手续费 3.27%，另有 BXP 服务费。',
  'tiktok-shop-id': 'TikTok Shop 与 Tokopedia：2026年5月18日起 Marketplace / Mall 佣金、GMV Max 减免、3–8% 动态佣金，每单 Rp1,250。',
  'tiktok-shop-vn': '2,000+ 个类目的 Marketplace / Mall 佣金（Mall 自 2026年10月20日），交易手续费 6%（含广告减免），每单 3,000 ₫。',
  'tiktok-shop-th': '2026年7月5日起 Marketplace / Mall 佣金，交易手续费 3.21%，商业增长费 6.96%/8.03%，每单 ฿1.07。',

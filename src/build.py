@@ -193,7 +193,7 @@ C_SUM = {
  'tiktok-shop-ph': '₱5 Order Processing Fee, 1%–1.5% Seller Growth Fee, 2.24% transaction fee, Shipping Service Fee.',
  'tiktok-shop-us': '6% referral fee by category, 5% fine jewelry and Pre-Owned, 3% over $10K.',
  'tiktok-shop-uk': '9% commission, 5% for specified electronics and beauty categories.',
- 'tiktok-shop-sg': '9.81% / 7.085% BXP commission from 1 Sep 2026, S$30 electronics cap, 3.27% TX, BXP fee.',
+ 'tiktok-shop-sg': 'Category commission from 28 Dec 2026, mostly 11.99% / 8.72% BXP, 3.27% TX, BXP fee.',
  'tiktok-shop-id': 'TikTok Shop & Tokopedia: Marketplace & Mall commission from 18 May 2026, GMV Max savings, 3–8% dynamic fee, Rp1,250 per order.',
  'tiktok-shop-vn': 'Marketplace & Mall commission for 2,000+ categories (Mall from 20 Oct 2026), 6% TX with ads savings, 3,000 ₫ per order.',
  'tiktok-shop-th': 'Marketplace & Mall commission from 5 Jul 2026, 3.21% TX, 6.96%/8.03% growth fee, ฿1.07.',
@@ -221,7 +221,7 @@ C_SUM_ZH = {
  'tiktok-shop-ph': '₱5 订单处理费，1%–1.5% 卖家成长费，交易手续费 2.24%，物流服务费。',
  'tiktok-shop-us': '按类目推荐费 6%，精品珠宝与二手 5%，超 $10K 部分 3%。',
  'tiktok-shop-uk': '佣金 9%，指定电子与美妆类目 5%。',
- 'tiktok-shop-sg': '2026年9月1日起佣金 9.81%（BXP 7.085%），电子类 S$30 封顶，交易手续费 3.27%，BXP 服务费。',
+ 'tiktok-shop-sg': '2026年12月28日起按类目收取佣金，多数类目 11.99%（BXP 8.72%），交易手续费 3.27%，另有 BXP 服务费。',
  'tiktok-shop-id': 'TikTok Shop 与 Tokopedia：2026年5月18日起 Marketplace / Mall 佣金、GMV Max 减免、3–8% 动态佣金，每单 Rp1,250。',
  'tiktok-shop-vn': '2,000+ 个类目的 Marketplace / Mall 佣金（Mall 自 2026年10月20日），交易手续费 6%（含广告减免），每单 3,000 ₫。',
  'tiktok-shop-th': '2026年7月5日起 Marketplace / Mall 佣金，交易手续费 3.21%，商业增长费 6.96%/8.03%，每单 ฿1.07。',
@@ -300,7 +300,7 @@ def home(lang='en'):
      ('🇵🇭', 'TikTok Shop PH', 'Introduction to Seller Fees', 'Updated 13 Oct 2026', '/en/tiktok-shop/philippines/#sources'),
      ('🇺🇸', 'TikTok Shop US', 'Referral Fees by Category', 'Revised 8 Oct 2026', '/en/tiktok-shop/united-states/#sources'),
      ('🇬🇧', 'TikTok Shop UK', 'Commission Rate Policy', 'Dated 18 Sep 2025', '/en/tiktok-shop/united-kingdom/#sources'),
-     ('🇸🇬', 'TikTok Shop SG', 'Platform Commission Fee (table from 1 Sep 2026)', 'Updated 17 Aug 2026', '/en/tiktok-shop/singapore/#sources'),
+     ('🇸🇬', 'TikTok Shop SG', 'Platform Commission Fee (table from 28 Dec 2026)', 'Updated 7 Dec 2026', '/en/tiktok-shop/singapore/#sources'),
      ('🇹🇭', 'TikTok Shop TH', 'Commission (5 Jul 2026) · Commerce Growth Fee', 'Updated 17 Jul / 21 Sep 2026', '/en/tiktok-shop/thailand/#sources'),
      ('🇻🇳', 'TikTok Shop VN', 'Platform Commission Fee (Mall from 20 Oct 2026) · Transaction Fee', 'Updated 30 Sep / 13 Oct 2026', '/en/tiktok-shop/vietnam/#sources'),
      ('🇮🇩', 'TikTok Shop ID', 'Platform Commission Fee & Savings (18 May 2026) · Dynamic Commission Fee', 'Updated 28 Apr / 16 Sep 2026', '/en/tiktok-shop/indonesia/#sources'),
@@ -439,7 +439,7 @@ def tiktok_hub(lang='en'):
     guides = [g for g in sf_site.GUIDES_ALL if g.get('lang') == lang and (g.get('market') or '').startswith('tiktok')]
     body = f'''<div class="phead"><div class="wrap"><!--CRUMBS-->
 <h1 class="h-display" style="margin-top:18px">TikTok Shop fee calculators by country</h1>
-<p class="lead" style="margin-top:12px">Different fees in every market: category commission in Malaysia, Thailand, the Philippines, Vietnam and Indonesia, a flat GST-inclusive rate in Singapore, a referral fee in the US and a single commission rate in the UK.</p></div></div>
+<p class="lead" style="margin-top:12px">Different fees in every market: category commission in Malaysia, Thailand, the Philippines, Vietnam and Indonesia, GST-inclusive category commission in Singapore, a referral fee in the US and a single commission rate in the UK.</p></div></div>
 <section class="s"><div class="wrap"><div class="cards">{cards}{soon}</div>
 <h2 class="h2" style="margin-top:48px">How fees differ by market</h2>
 <div class="tablewrap"><table><thead><tr><th>Market</th><th>Main fees</th></tr></thead><tbody>{rows}</tbody></table></div>
@@ -489,6 +489,7 @@ def rate_changes(lang='en'):
      ('30 Oct 2026', 'Ozon', 'FBO/FBS logistics tariffs', 'New cluster × volume × price-band table', 'en/ozon/'),
      ('1 Nov 2026', 'TikTok Shop PH', 'Seller Growth Fee', 'Charged on every order for all sellers; Lifestyle (except Large Appliances) 1% → 1.5% (reported)', 'en/tiktok-shop/philippines/'),
      ('31 Oct 2026', 'TikTok Shop MY', 'Category commission', 'New commission table (side-by-side with old rates in the calculator)', 'en/tiktok-shop/malaysia/'),
+     ('28 Dec 2026', 'TikTok Shop SG', 'Platform commission', 'Category rates 7.63%–14.17% standard / 2.18%–10.9% BXP (GST-incl.), with category-specific caps', 'en/tiktok-shop/singapore/'),
      ('1 Sep 2026', 'TikTok Shop SG', 'Platform commission', 'Flat 9.81% standard / 7.085% BXP (GST-incl.), S$30 cap on electronics, toys & collectibles', 'en/tiktok-shop/singapore/'),
      ('5 Jul 2026', 'TikTok Shop TH', 'Marketplace & Mall commission', 'Most Marketplace categories 8.56% → 10.70%, most Mall 11.77% → 13.91%', 'en/tiktok-shop/thailand/'),
      ('22 Jun 2026', 'Etsy UK', 'Regulatory operating fee', '0.32% → 0.48% of the order total', 'en/etsy/uk/'),

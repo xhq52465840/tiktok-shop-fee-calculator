@@ -42,11 +42,39 @@ def grouped(opts, keys):
 
 # ------------------------------------------------------------------ shared stats (computed from the rate files)
 def sg_stats():
-    old_non = Counter(o['r']['old.non'] for o in SGO); new_non = Counter(o['r']['new.non'] for o in SGO)
-    moved = Counter((o['r']['old.non'], o['r']['new.non']) for o in SGO)
-    cap_new = sum(1 for o in SGO if o['r'].get('cap_new')); cap_old = sum(1 for o in SGO if o['r'].get('cap_old'))
+    old_non = Counter(o['r']['new.non'] for o in SGO); new_non = Counter(o['r']['dec.non'] for o in SGO)
+    moved = Counter((o['r']['new.non'], o['r']['dec.non']) for o in SGO)
+    cap_new = sum(1 for o in SGO if o['r'].get('cap_dec')); cap_old = sum(1 for o in SGO if o['r'].get('cap_new'))
     low = sum(1 for o in SGO if o['r']['bxpfee'] == 3.27)
     return dict(old_non=old_non, new_non=new_non, moved=moved, cap_new=cap_new, cap_old=cap_old, low=low, n=len(SGO))
+
+def sg_historical(new='new', old='old'):
+    old_non = Counter(o['r'][old + '.non'] for o in SGO); new_non = Counter(o['r'][new + '.non'] for o in SGO)
+    moved = Counter((o['r'][old + '.non'], o['r'][new + '.non']) for o in SGO)
+    return dict(old_non=old_non, new_non=new_non, moved=moved,
+                cap_new=sum(1 for o in SGO if o['r'].get('cap_' + new)),
+                cap_old=sum(1 for o in SGO if o['r'].get('cap_' + old)),
+                low=sum(1 for o in SGO if o['r']['bxpfee'] == 3.27), n=len(SGO))
+
+def sg_changes_table(zh=False):
+    pairs = Counter((o['r']['dec.non'], o['r']['dec.bxp']) for o in SGO)
+    names = {
+      (11.99, 8.72): ('Most categories, including beauty, home supplies and sports', '多数类目，包括美妆、家居用品和运动户外'),
+      (9.81, 6.54): ('Some baby, food and electronics categories, including mobile phones', '部分母婴、食品和电子类目，包括手机'),
+      (7.63, 4.36): ('Some pet and baby categories', '部分宠物和母婴类目'),
+      (8.72, 4.36): ('Books, magazines and audio', '图书、杂志和有声读物'),
+      (7.63, 2.18): ('Some food categories', '部分食品类目'),
+      (14.17, 10.9): ('Some collectibles and pre-owned categories', '部分收藏品和二手商品类目')}
+    head = ('标准佣金', 'BXP 佣金', '三级类目数', '适用类目示例') if zh else ('Standard commission', 'BXP commission', 'Categories', 'Example categories')
+    out = '<div class="tablewrap"><table><thead><tr>' + ''.join('<th>' + h + '</th>' for h in head) + '</tr></thead><tbody>'
+    for (a,b), n in sorted(pairs.items(), key=lambda x: -x[1]):
+        out += f'<tr><td>{pct(a)}</td><td>{pct(b)}</td><td>{n:,}</td><td>{names[(a,b)][1 if zh else 0]}</td></tr>'
+    return out + '</tbody></table></div>'
+
+def sg_caps(zh=False):
+    caps = Counter(o['r']['cap_dec'] for o in SGO if o['r'].get('cap_dec'))
+    parts = [f'{n:,} 个类目 S${c:g}' if zh else f'S${c:g} in {n:,} categories' for c,n in sorted(caps.items())]
+    return ('，' if zh else ', ').join(parts)
 
 def th_stats():
     nm = Counter(o['r']['new.mp'] for o in THO)
@@ -73,6 +101,10 @@ def _sg_sample():
 def _cap(v): return f'S${v:g}' if v else '–'
 
 def sg_page():
+    from markets import compute as base_compute
+    def compute(mid, **kw):
+        kw['period'] = {'new': 'dec', 'old': 'new'}[kw.get('period', 'new')]
+        return base_compute(mid, **kw)
     sk = ('Beauty & Personal Care', 'Skincare › Serums & Essences'); ph = 'Phones & Tablets › Mobile Phones'
     new = compute('tiktok-shop-sg', price=29.90, cost=9); old = compute('tiktok-shop-sg', period='old', price=29.90, cost=9)
     bxp = compute('tiktok-shop-sg', tg={'bxp': True}, price=29.90, cost=9); bxpc = compute('tiktok-shop-sg', tg={'bxp': True, 'sgCampaign': True}, price=29.90, cost=9)
@@ -81,19 +113,19 @@ def sg_page():
     e2 = compute('tiktok-shop-sg', tg={'bxp': True}, price=600, sellerDisc=10, buyerShip=2)
     t1 = compute('tiktok-shop-sg', price=1000, buyerShip=10)
     st = sg_stats()
-    rows = ''.join(f"<tr><td>{label(o)}</td><td class='n'><b>{pct(o['r']['new.non'])}</b></td><td class='n'>{pct(o['r']['new.bxp'])}</td><td class='n'>{_cap(o['r'].get('cap_new'))}</td>"
-                   f"<td class='n'>{pct(o['r']['old.non'])}</td><td class='n'>{pct(o['r']['old.bxp'])}</td><td class='n'>{_cap(o['r'].get('cap_old'))}</td><td class='n'>{pct(o['r']['bxpfee'])}</td></tr>" for o in _sg_sample())
-    full = ''.join(f"<tr><td>{n}</td><td class='n'>{pct(r['new.non'])}</td><td class='n'>{pct(r['new.bxp'])}</td><td class='n'>{_cap(r.get('cap_new'))}</td>"
-                   f"<td class='n'>{pct(r['old.non'])}</td><td class='n'>{pct(r['old.bxp'])}</td><td class='n'>{_cap(r.get('cap_old'))}</td><td class='n'>{pct(r['bxpfee'])}</td></tr>"
-                   for n, r in grouped(SGO, ['new.non', 'new.bxp', 'cap_new', 'old.non', 'old.bxp', 'cap_old', 'bxpfee']))
-    thead = "<thead><tr><th>Category</th><th class='n'>Non-BXP from 1 Sep</th><th class='n'>BXP from 1 Sep</th><th class='n'>Cap from 1 Sep</th><th class='n'>Non-BXP 27 Jul</th><th class='n'>BXP 27 Jul</th><th class='n'>Cap 27 Jul</th><th class='n'>BXP service fee</th></tr></thead>"
-    toc = [('how', 'How TikTok Shop Singapore fees work'), ('examples', 'Worked examples'), ('changes', 'What changed on 1 September 2026'),
+    rows = ''.join(f"<tr><td>{label(o)}</td><td class='n'><b>{pct(o['r']['dec.non'])}</b></td><td class='n'>{pct(o['r']['dec.bxp'])}</td><td class='n'>{_cap(o['r'].get('cap_dec'))}</td>"
+                   f"<td class='n'>{pct(o['r']['new.non'])}</td><td class='n'>{pct(o['r']['new.bxp'])}</td><td class='n'>{_cap(o['r'].get('cap_new'))}</td><td class='n'>{pct(o['r']['bxpfee'])}</td></tr>" for o in _sg_sample())
+    full = ''.join(f"<tr><td>{n}</td><td class='n'>{pct(r['dec.non'])}</td><td class='n'>{pct(r['dec.bxp'])}</td><td class='n'>{_cap(r.get('cap_dec'))}</td>"
+                   f"<td class='n'>{pct(r['new.non'])}</td><td class='n'>{pct(r['new.bxp'])}</td><td class='n'>{_cap(r.get('cap_new'))}</td><td class='n'>{pct(r['bxpfee'])}</td></tr>"
+                   for n, r in grouped(SGO, ['dec.non', 'dec.bxp', 'cap_dec', 'new.non', 'new.bxp', 'cap_new', 'bxpfee']))
+    thead = "<thead><tr><th>Category</th><th class='n'>Non-BXP from 28 Dec</th><th class='n'>BXP from 28 Dec</th><th class='n'>Cap from 28 Dec</th><th class='n'>Non-BXP 1 Sep</th><th class='n'>BXP 1 Sep</th><th class='n'>Cap 1 Sep</th><th class='n'>BXP service fee</th></tr></thead>"
+    toc = [('how', 'How TikTok Shop Singapore fees work'), ('examples', 'Worked examples'), ('changes', 'What changed on 28 December 2026'),
            ('rates', 'Commission rates by category'), ('limits', 'What the calculator assumes'), ('tips', 'Protecting your margin'), ('faq', 'FAQ'), ('sources', 'Sources')]
     body = f'''
 <h2 id="how">How TikTok Shop Singapore fees work</h2>
 <p>TikTok Shop Singapore's own fee overview lists two seller fees on a delivered order: a <b>Platform Commission Fee</b> and a <b>Transaction Fee</b>. Sellers in the Bonus Extra Program (BXP) pay a third, the BXP service fee. Every rate TikTok publishes for Singapore already includes 9% GST, so nothing is added on top.</p>
 <h3>1. Platform Commission Fee</h3>
-<p>From 00:00 on 1 September 2026 (GMT+8), the official table charges <b>9.810%</b> to standard sellers and <b>7.085%</b> to BXP sellers in every category. Rows in the "EL, Toys &amp; Collectibles" industry — electronics, appliances, computers, toys, collectibles, vouchers and similar — carry a <b>S$30 fee cap</b>; every other row has no cap. The base is <b>(item price − seller discount) × rate</b>. Shipping and TikTok-funded discounts are not part of it.</p>
+<p>From 00:00 on 28 December 2026 (GMT+8), commission depends on the product category. Standard sellers pay <b>7.63% to 14.17%</b> and BXP sellers pay <b>2.18% to 10.9%</b>. Most categories are <b>11.99%</b> standard and <b>8.72%</b> BXP. Some categories have a commission cap of S$30, S$50, S$60 or S$300 per item; others have no cap. The base is <b>(item price − seller discount) × rate</b>. Shipping and TikTok-funded discounts are not part of it.</p>
 <h3>2. Transaction Fee</h3>
 <p><b>3.27%</b> (GST-inclusive) since 1 October 2025, up from 2.18%. Since 1 April 2026 it is charged on what the customer paid (including shipping) plus TikTok's platform discount, minus any refunds. TikTok's example: S$1,010 × 3.27% = S$33.027. It is refunded proportionally when an order is returned.</p>
 <h3>3. BXP service fee (BXP sellers only)</h3>
@@ -101,38 +133,34 @@ def sg_page():
 
 <h2 id="examples">Worked examples</h2>
 <p>All examples use the official tables and the same formulas as the calculator above.</p>
-<div class="example"><h4>Example 1: a S$29.90 serum, not in BXP, before and after 1 September</h4>
+<div class="example"><h4>Example 1: a S$29.90 serum, not in BXP, before and after 28 December</h4>
 <p>Product cost S$9, no discount, free shipping funded by the platform.</p>
-<div class="tablewrap"><table><thead><tr><th></th><th class="n">27 Jul – 31 Aug</th><th class="n">From 1 Sep</th></tr></thead><tbody>
+<div class="tablewrap"><table><thead><tr><th></th><th class="n">1 Sep – 27 Dec</th><th class="n">From 28 Dec</th></tr></thead><tbody>
 <tr><td>Commission</td><td class="n">{pct(old['rate']['commission'])} = −{SGD(old['fee']['commission'])}</td><td class="n">{pct(new['rate']['commission'])} = −{SGD(new['fee']['commission'])}</td></tr>
 <tr><td>Transaction fee (3.27%)</td><td class="n">−{SGD(old['fee']['tx'])}</td><td class="n">−{SGD(new['fee']['tx'])}</td></tr>
 <tr><td><b>Payout</b></td><td class="n"><b>{SGD(old['payout'])}</b></td><td class="n"><b>{SGD(new['payout'])}</b></td></tr>
 <tr><td><b>Profit after S$9 cost</b></td><td class="n"><b>{SGD(old['profit'])}</b></td><td class="n"><b>{SGD(new['profit'])}</b></td></tr>
 </tbody></table></div>
-<p>The 1 September table costs this seller {SGD(old['profit'] - new['profit'])} per order; margin moves from {old['margin']:.1f}% to {new['margin']:.1f}%.</p></div>
+<p>The 28 December table costs this seller {SGD(old['profit'] - new['profit'])} per order; margin moves from {old['margin']:.1f}% to {new['margin']:.1f}%.</p></div>
 <div class="example"><h4>Example 2: the same serum as a BXP seller</h4>
 {ex_table(ex_rows(bxp, 'SGD'))}
 <p>Profit {SGD(bxp['profit'])} on a normal day and {SGD(bxpc['profit'])} on a campaign day (BXP fee 6.54%), against {SGD(new['profit'])} outside BXP. BXP only pays for itself if its vouchers bring in extra orders.</p></div>
-<div class="example"><h4>Example 3: a S$499 phone — the new S$30 cap</h4>
-<p>Mobile phones sit in the capped electronics group. Uncapped, 9.81% would be {SGD(499 * 0.0981)}.</p>
-<div class="tablewrap"><table><thead><tr><th></th><th class="n">27 Jul – 31 Aug</th><th class="n">From 1 Sep</th></tr></thead><tbody>
-<tr><td>Commission</td><td class="n">{pct(po['rate']['commission'])} = −{SGD(po['fee']['commission'])}</td><td class="n">capped −{SGD(pn['fee']['commission'])}</td></tr>
+<div class="example"><h4>Example 3: a S$499 phone and the mobile phone cap</h4>
+<p>For mobile phones, the standard commission remains 9.81%, but the cap increased from S$30 to S$50 per item on 28 December 2026.</p>
+<div class="tablewrap"><table><thead><tr><th></th><th class="n">1 Sep – 27 Dec</th><th class="n">From 28 Dec</th></tr></thead><tbody>
+<tr><td>Commission</td><td class="n">{pct(po['rate']['commission'])} = −{SGD(po['fee']['commission'])}</td><td class="n">{pct(pn['rate']['commission'])} = −{SGD(pn['fee']['commission'])}</td></tr>
 <tr><td>Transaction fee (3.27%)</td><td class="n">−{SGD(po['fee']['tx'])}</td><td class="n">−{SGD(pn['fee']['tx'])}</td></tr>
 <tr><td><b>Profit after S$380 cost</b></td><td class="n"><b>{SGD(po['profit'])}</b></td><td class="n"><b>{SGD(pn['profit'])}</b></td></tr>
 </tbody></table></div>
-<p>For high-ticket electronics the new table is cheaper: the cap fell from S$50 to S$30 per item, so this phone keeps {SGD(pn['profit'] - po['profit'])} more per order.</p></div>
+<p>The higher cap reduces profit on this phone by {SGD(po['profit'] - pn['profit'])}. The new S$50 ceiling applies to mobile phones priced above about {SGD(50 / 0.0981)} for standard sellers.</p></div>
 <div class="example"><h4>Example 4: TikTok's own BXP examples</h4>
 <p>TikTok's BXP page uses two orders at 5.45%. The calculator reproduces both: S$160 with a S$20 seller discount gives a BXP fee of <b>{SGD(e1['fee']['bxp'])}</b> ((160 − 20) × 5.45%), and S$600 with a S$10 discount gives {SGD(590 * 0.0545)} before the cap, charged as <b>{SGD(e2['fee']['bxp'])}</b>. The transaction-fee example (S$1,010 × 3.27%) comes out at {SGD(t1['fee']['tx'])} after rounding.</p></div>
 
-<h2 id="changes">What changed on 1 September 2026</h2>
-<p>TikTok replaced the 27 July 2026 table with a single flat structure:</p>
-<div class="tablewrap"><table><thead><tr><th></th><th>27 Jul – 31 Aug 2026</th><th>From 1 Sep 2026</th></tr></thead><tbody>
-<tr><td>Standard (non-BXP)</td><td>8.175% in most categories; 6.54% in {st['old_non'].get(6.54, 0)} electronics and appliance categories</td><td>9.810% everywhere</td></tr>
-<tr><td>BXP</td><td>7.085%; 5.45% in the same electronics and appliance categories</td><td>7.085% everywhere</td></tr>
-<tr><td>Fee cap</td><td>S$50 in {st['cap_old']} categories</td><td>S$30 in {st['cap_new']} categories ("EL, Toys &amp; Collectibles")</td></tr>
-</tbody></table></div>
-<p>For a standard seller that is +{9.81 - 8.175:.3f} points in {st['moved'].get((8.175, 9.81), 0):,} of {st['n']:,} categories and +{9.81 - 6.54:.2f} points in {st['moved'].get((6.54, 9.81), 0)}. In capped categories, any item priced above about {SGD(30 / 0.0981)} (standard) or {SGD(30 / 0.07085)} (BXP) hits the S$30 ceiling. Full analysis: <a href="/en/guides/tiktok-shop-singapore-commission-september-2026/">our guide to the 1 September change</a>.</p>
-<p>Earlier tables on TikTok's page took effect on 1 October 2025, 1 April 2026 and 27 July 2026. The calculator keeps the 27 July table so you can compare.</p>
+<h2 id="changes">What changed on 28 December 2026</h2>
+<p>From 1 September to 27 December 2026, all categories paid 9.81% for standard sellers and 7.085% for BXP sellers. The current table has six combinations of rates:</p>
+{sg_changes_table()}
+<p>The previous S$30 cap applied to {st['cap_old']:,} categories. The current caps are {sg_caps()}. The remaining {st['n'] - st['cap_new']:,} categories have no commission cap.</p>
+<p>Earlier tables took effect on 1 April 2026, 27 July 2026 and 1 September 2026. The calculator keeps the 27 July and 1 September tables for checking historical orders. For the earlier change, see <a href="/en/guides/tiktok-shop-singapore-commission-september-2026/">our historical guide to the 1 September change</a>.</p>
 
 <h2 id="rates">Commission rates by category</h2>
 <p>Popular categories. All rates include GST.</p>
@@ -145,33 +173,34 @@ def sg_page():
 <h2 id="limits">What the calculator assumes</h2>
 <ul>
 <li><b>Local sellers.</b> The tables are TikTok Shop Singapore's local-seller tables. Cross-border sellers are billed under the Global Seller programme, and its 3 September 2026 notice shows different rates in its examples — check your Global Seller Center.</li>
-<li><b>Marketplace and Mall.</b> TikTok's page says Marketplace and Mall rates can differ, but the 1 September PDF publishes a single set of rates. If your Mall contract shows something else, edit the commission rate.</li>
-<li><b>Cap per item.</b> TikTok labels the S$30 as a "fee upper cap"; we apply it per item, the same way TikTok words the BXP cap.</li>
+<li><b>Marketplace and Mall.</b> TikTok's page says Marketplace and Mall rates can differ, but the 28 December PDF publishes a single set of rates. If your Mall contract shows something else, edit the commission rate.</li>
+<li><b>Cap per item.</b> TikTok labels the limits as a "fee upper cap"; we apply them per item, the same way TikTok words the BXP cap.</li>
 <li><b>BXP-restricted products.</b> Virtual products, infant formula and gold can't use BXP and are charged the standard rate, so leave the BXP switch off for them.</li>
 <li><b>Not included:</b> the 1.09% pre-order service fee, affiliate partner fees, shipping adjustments and penalties. Add any that apply under "Other costs".</li>
 </ul>
 
 <h2 id="tips">Protecting your margin</h2>
 <ul>
-<li><b>Reprice everyday items.</b> Low-ticket beauty, fashion and food took the full increase to 9.81%. On a S$20 item the extra 1.635 points cost about S$0.33 per order.</li>
-<li><b>Check BXP category by category.</b> BXP saves 2.725 commission points but costs 3.27% or 5.45% more, so per-order fees go up. It is worth it only if the vouchers lift sales.</li>
-<li><b>Use the cap.</b> Bundles of capped electronics above about S$306 pay no more commission per item, which can make premium bundles more attractive.</li>
+<li><b>Reprice category by category.</b> For a standard seller, most categories rose from 9.81% to 11.99%. On an uncapped S$20 item, the extra 2.18 points cost S${20 * 0.0218:.2f} per order. Some other categories became cheaper.</li>
+<li><b>Check BXP category by category.</b> BXP saves 3.27 to 5.45 commission points but costs 3.27% or 5.45% in service fees, with caps on some fees. Compare both settings in the calculator; vouchers may also bring in extra sales.</li>
+<li><b>Check the cap for your category.</b> Commission caps differ by category. For standard sellers, mobile phones reach their S$50 ceiling above about S$510 per item.</li>
 <li><b>Fund discounts carefully.</b> Seller discounts reduce the commission base, but every dollar still comes out of your payout. Platform-funded discounts don't reduce commission; they are part of the transaction-fee base.</li>
 </ul>
 '''
     faq = [
-     ("What are TikTok Shop Singapore's seller fees in 2026?", "A Platform Commission Fee of 9.810% (7.085% for BXP sellers) on orders from 1 September 2026, capped at S$30 in electronics, toys and collectibles categories, and a 3.27% Transaction Fee. BXP sellers also pay a 3.27% or 5.45% BXP service fee (capped at S$30 per item). All rates include 9% GST."),
-     ("Is TikTok Shop Singapore commission the same for every category?", "Since 1 September 2026, yes: 9.810% standard and 7.085% BXP in every category of the official table. What differs is the S$30 cap, which only applies to the 'EL, Toys & Collectibles' industry."),
+     ("What are TikTok Shop Singapore's current seller fees?", "Since 28 December 2026, Platform Commission is 7.63% to 14.17% for standard sellers and 2.18% to 10.9% for BXP sellers, depending on category. Most categories pay 11.99% standard or 8.72% BXP. The Transaction Fee is 3.27%. BXP sellers also pay a 3.27% or 5.45% BXP service fee (capped at S$30 per item). All rates include 9% GST."),
+     ("Is TikTok Shop Singapore commission the same for every category?", "No. Since 28 December 2026, rates vary by category, and some categories have commission caps of S$30, S$50, S$60 or S$300 per item. Select your category in the calculator to see its rate and cap."),
      ("How is commission calculated?", "(Item price − seller discount) × rate. Shipping and TikTok's platform discounts are excluded."),
      ("How is the 3.27% transaction fee calculated?", "On the customer's payment, including shipping, plus TikTok's platform discount, minus refunds. It is refunded proportionally on returns."),
      ("When does the BXP service fee go up?", "During double-digit and Payday campaigns it is 1.09 points higher: 4.36% instead of 3.27%, or 6.54% instead of 5.45%."),
      ("Do the rates include GST?", "Yes. TikTok publishes the commission, transaction and BXP service fees for Singapore inclusive of 9% GST."),
      ("Does this calculator work for cross-border sellers?", "It uses the local-seller tables. TikTok's Global Seller notice from 3 September 2026 shows different rates in its examples, so cross-border sellers should check their own Seller Center and edit the rates."),
     ]
-    return dict(title='TikTok Shop Singapore Fee Calculator 2026 (9.81% Commission from 1 Sep)',
-                desc='Free TikTok Shop Singapore fee and profit calculator: 9.81% / 7.085% BXP commission from 1 Sep 2026 with the S$30 electronics cap, 3.27% transaction fee and BXP service fee. GST-inclusive.',
+
+    return dict(title='TikTok Shop Singapore Fee Calculator 2027 (Rates from 28 Dec 2026)',
+                desc='Free TikTok Shop Singapore fee and profit calculator using official rates from 28 Dec 2026: category commission, caps, 3.27% transaction fee and BXP service fee. GST-inclusive.',
                 h1='TikTok Shop Fee Calculator Singapore',
-                lede='See what TikTok Shop Singapore deducts from each order and what you keep, using the official GST-inclusive commission table for orders from 1 September 2026.',
+                lede='See what TikTok Shop Singapore deducts from each order and what you keep, using the official GST-inclusive commission table for orders from 28 December 2026.',
                 body=body, faq=faq, toc=toc)
 
 # ================================================================== TikTok Shop Thailand
@@ -365,15 +394,20 @@ def etsy_uk_page():
 
 # ================================================================== Guides (en)
 def g_sg():
-    st = sg_stats()
+    st = sg_historical()
+    from markets import compute as base_compute
+    def compute(mid, **kw):
+        kw['period'] = {'new': 'new', 'old': 'old'}[kw.get('period', 'new')]
+        return base_compute(mid, **kw)
     new = compute('tiktok-shop-sg', price=29.90, cost=9); old = compute('tiktok-shop-sg', period='old', price=29.90, cost=9)
     tab_o = compute('tiktok-shop-sg', sel='Phones & Tablets › Tablets', period='old', price=399, cost=300)
     tab_n = compute('tiktok-shop-sg', sel='Phones & Tablets › Tablets', price=399, cost=300)
     pn = compute('tiktok-shop-sg', sel='Phones & Tablets › Mobile Phones', price=499, cost=380); po = compute('tiktok-shop-sg', sel='Phones & Tablets › Mobile Phones', period='old', price=499, cost=380)
     return f'''
+<p><b>Historical guide:</b> The September 2026 rates below applied only until 27 December 2026. New category rates took effect on 28 December 2026; use the <a href="/en/tiktok-shop/singapore/">current TikTok Shop Singapore calculator</a> for today's orders.</p>
 <p>On <b>1 September 2026</b> TikTok Shop Singapore replaced its category commission table with one flat rate: <b>9.810%</b> for standard sellers and <b>7.085%</b> for BXP sellers, GST included, with a <b>S$30 fee cap</b> on electronics, toys and collectibles. This guide shows who pays more, who pays less, and what it does to real orders. Every number links back to the <a href="/en/tiktok-shop/singapore/">TikTok Shop Singapore fee calculator</a>.</p>
 <h2 id="what">What changed</h2>
-<div class="tablewrap"><table><thead><tr><th></th><th>27 Jul – 31 Aug 2026</th><th>From 1 Sep 2026</th></tr></thead><tbody>
+<div class="tablewrap"><table><thead><tr><th></th><th>27 Jul – 31 Aug 2026</th><th>1 Sep – 27 Dec 2026</th></tr></thead><tbody>
 <tr><td>Standard commission</td><td>8.175% (6.54% in {st['old_non'].get(6.54, 0)} electronics &amp; appliance categories)</td><td>9.810% in all {st['n']:,} categories</td></tr>
 <tr><td>BXP commission</td><td>7.085% (5.45% in the same group)</td><td>7.085% everywhere</td></tr>
 <tr><td>Cap</td><td>S$50 in {st['cap_old']} categories</td><td>S$30 in {st['cap_new']} categories</td></tr>

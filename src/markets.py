@@ -112,15 +112,15 @@ MARKETS = {
    inputs=['price', 'qty', 'sellerDisc', 'cost', 'buyerShip', 'shipCost', 'affPct', 'other'],
    defaults={'price': 29.90, 'cost': 9}, selector={'label': 'cat', 'options': TT_SG, 'src': 'tiktok-sg'},
    defaultOption=gidx(TT_SG, 'Beauty & Personal Care', 'Skincare › Serums & Essences'),
-   store=None, periods=[('new', 'period_sg_new'), ('old', 'period_sg_old')],
+   store=None, periods=[('dec', 'period_sg_new'), ('new', 'period_sg_old'), ('old', 'period_sg_jul')],
    toggles=[dict(id='bxp', vals=['non', 'bxp']), dict(id='sgCampaign', vals=['', ''], requires='bxp')],
    components=[
      dict(id='commission', type='pct', rate='opt:{period}.{bxp}', base='net', capPerItem='opt:cap_{period}', color=C[0]),
      dict(id='tx', type='pct', rate=3.27, base='net_ship', color=C[1]),
      dict(id='bxp', type='pct', rate='opt:bxpfee', when='bxp', adj=[{'t': 'sgCampaign', 'd': 1.09}], base='net', capPerItem=30, color=C[2])],
-   compare=dict(vary=['commission'], a={'label': 'cmp_sg_a', 'state': {'period': 'old'}}, b={'label': 'cmp_sg_b', 'state': {'period': 'new'}}, note='cmp_sg_note'),
+   compare=dict(vary=['commission'], a={'label': 'cmp_sg_a', 'state': {'period': 'new'}}, b={'label': 'cmp_sg_b', 'state': {'period': 'dec'}}, note='cmp_sg_note'),
    sources=[
-     ('Platform Commission Fee (table from 1 Sep 2026, GST-inclusive) — TikTok Shop SG Seller University (updated 17 Aug 2026)', 'https://seller-sg.tiktok.com/university/essay?knowledge_id=2161524467910401&lang=en'),
+     ('Platform Commission Fee (table from 28 Dec 2026, GST-inclusive) — TikTok Shop SG Seller University (updated 7 Dec 2026)', 'https://seller-sg.tiktok.com/university/essay?knowledge_id=2161524467910401&lang=en'),
      ('Transaction Fee — TikTok Shop SG Seller University (13 Mar 2026)', 'https://seller-sg.tiktok.com/university/essay?knowledge_id=780268081530625&lang=en'),
      ('Bonus Extra Program (BXP) service fee — TikTok Shop SG Seller University (24 Aug 2026)', 'https://seller-sg.tiktok.com/university/essay?knowledge_id=2192573259400976&lang=en'),
      ('Introduction to Seller Fees — TikTok Shop SG Seller University (13 Mar 2026)', 'https://seller-sg.tiktok.com/university/essay?knowledge_id=113323786536705&lang=en')]),
