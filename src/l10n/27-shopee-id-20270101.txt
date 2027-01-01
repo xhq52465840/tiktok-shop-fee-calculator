@@ -1,0 +1,67 @@
+@@ 577e48ba65
+en: Which Gratis Ongkir XTRA rates apply now?
+ms: Kadar Gratis Ongkir XTRA manakah yang terpakai sekarang?
+ru: Какие ставки Gratis Ongkir XTRA действуют сейчас?
+zh: 现在适用哪一套 Gratis Ongkir XTRA 费率？
+
+@@ 59c9337d19
+en: Since {0} January {1}, all seller types, including Mall, use the same current Gratis Ongkir XTRA rates. Non-Mall sellers have used them since {2} December {3}. The cap is Rp{4} per item for regular-size products and Rp{5} for special-size products.
+ms: Sejak {0} Januari {1}, semua jenis penjual, termasuk Mall, menggunakan kadar semasa Gratis Ongkir XTRA yang sama. Penjual bukan Mall telah menggunakannya sejak {2} Disember {3}. Hadnya ialah Rp{4} seunit untuk produk saiz biasa dan Rp{5} untuk produk saiz khas.
+ru: С {0} января {1} года все типы продавцов, включая Mall, используют одинаковые текущие ставки Gratis Ongkir XTRA. Для продавцов не из Mall они действуют с {2} декабря {3} года. Максимальная комиссия за единицу товара составляет Rp{4} для товаров обычного размера и Rp{5} для товаров особого размера.
+zh: 自 {1} 年 1 月 {0} 日起，包括 Mall 在内的所有卖家类型均使用相同的现行 Gratis Ongkir XTRA 费率。非 Mall 卖家自 {3} 年 12 月 {2} 日起已使用这些费率。常规尺寸商品每件封顶 Rp{4}，特殊尺寸商品每件封顶 Rp{5}。
+
+@@ e677169f89
+en: Since {0} January {1}, Gratis Ongkir XTRA (free shipping) uses the same current rates for all seller types, including Mall. By product type, it charges {2}% to {3}% for regular-size products, capped at Rp{4} per item, and {5}% to {6}% for special-size products, capped at Rp{7} per item. These rates have applied to non-Mall sellers since {8} December {9}. Previous rates remain in the calculator only for checking past orders.
+ms: Sejak {0} Januari {1}, Gratis Ongkir XTRA (penghantaran percuma) menggunakan kadar semasa yang sama untuk semua jenis penjual, termasuk Mall. Mengikut jenis produk, yurannya ialah {2}% hingga {3}% untuk produk saiz biasa, dengan had Rp{4} seunit, dan {5}% hingga {6}% untuk produk saiz khas, dengan had Rp{7} seunit. Kadar ini terpakai kepada penjual bukan Mall sejak {8} Disember {9}. Kadar terdahulu masih disimpan dalam kalkulator hanya untuk menyemak pesanan lama.
+ru: С {0} января {1} года Gratis Ongkir XTRA (бесплатная доставка) использует одинаковые текущие ставки для всех типов продавцов, включая Mall. В зависимости от типа товара комиссия составляет от {2}% до {3}% для товаров обычного размера (не более Rp{4} за единицу) и от {5}% до {6}% для товаров особого размера (не более Rp{7} за единицу). Для продавцов не из Mall эти ставки действуют с {8} декабря {9} года. Прежние ставки сохранены в калькуляторе только для проверки прошлых заказов.
+zh: 自 {1} 年 1 月 {0} 日起，Gratis Ongkir XTRA（包邮）对包括 Mall 在内的所有卖家类型使用相同的现行费率。费用按商品类型收取：常规尺寸商品为 {2}% 至 {3}%，每件封顶 Rp{4}；特殊尺寸商品为 {5}% 至 {6}%，每件封顶 Rp{7}。这些费率自 {9} 年 12 月 {8} 日起已适用于非 Mall 卖家。计算器保留旧费率，仅用于核对历史订单。
+
+@@ 920ec03ade
+en: Example {0}: with Gratis Ongkir XTRA, previous and current rates
+ms: Contoh {0}: dengan Gratis Ongkir XTRA, kadar terdahulu dan semasa
+ru: Пример {0}: с Gratis Ongkir XTRA, прежние и текущие ставки
+zh: 示例 {0}：参加 Gratis Ongkir XTRA，旧费率与现行费率
+
+@@ 98a16a639c
+en: At the previous {0}% rate the fees were Rp{1}. At the current {2}% rate the fees are Rp{3}, leaving Rp{4} profit.
+ms: Pada kadar terdahulu {0}%, yurannya ialah Rp{1}. Pada kadar semasa {2}%, yurannya ialah Rp{3}, meninggalkan keuntungan Rp{4}.
+ru: При прежней ставке {0}% сборы составляли Rp{1}. При текущей ставке {2}% сборы составляют Rp{3}, остаётся прибыль Rp{4}.
+zh: 按旧费率 {0}%，费用为 Rp{1}。按现行费率 {2}%，费用为 Rp{3}，剩余利润 Rp{4}。
+
+@@ 9cbb492437
+en: Gratis Ongkir XTRA previous
+ms: Gratis Ongkir XTRA terdahulu
+ru: Gratis Ongkir XTRA: прежние ставки
+zh: Gratis Ongkir XTRA 旧费率
+
+@@ 195ec4e610
+en: Gratis Ongkir XTRA current
+# page: zh/guides/shopee-indonesia-fees-2026/
+ms: Gratis Ongkir XTRA semasa
+ru: Gratis Ongkir XTRA: текущие ставки
+zh: Gratis Ongkir XTRA 现行费率
+
+@@ 2c35b3573e
+en: Shopee Indonesia’s fees depend on your seller type and the product type. In {0} the new-seller free period ended for sellers starting from {1} August. The optional Gratis Ongkir XTRA programme has used higher rates since <b1>{2} December {3}</b1> for non-Mall sellers and since <b2>{4} January {5}</b2> for Mall. This guide lists every fee and works through examples. All the numbers come from the <a3>Shopee Indonesia fee calculator</a3>.
+ms: Yuran Shopee Indonesia bergantung pada jenis penjual dan jenis produk anda. Pada {0}, tempoh percuma penjual baharu berakhir bagi penjual yang bermula dari {1} Ogos. Program pilihan Gratis Ongkir XTRA menggunakan kadar yang lebih tinggi sejak <b1>{2} Disember {3}</b1> untuk penjual bukan Mall dan sejak <b2>{4} Januari {5}</b2> untuk Mall. Panduan ini menyenaraikan setiap yuran dan menunjukkan contoh. Semua angka datang daripada <a3>kalkulator yuran Shopee Indonesia</a3>.
+ru: Сборы Shopee Индонезия зависят от типа продавца и типа товара. В {0} году бесплатный период для новых продавцов отменили для тех, кто начал с {1} августа. Дополнительная программа Gratis Ongkir XTRA взимает повышенные ставки с <b1>{2} декабря {3}</b1> года для продавцов не из Mall и с <b2>{4} января {5}</b2> года для Mall. Это руководство перечисляет все сборы и приводит примеры. Все цифры взяты из <a3>калькулятора сборов Shopee Индонезия</a3>.
+zh: Shopee 印尼站的费用取决于卖家类型和商品类型。在 {0} 年，从 8 月 {1} 日起开始销售的卖家不再享有新卖家免费期。可选的 Gratis Ongkir XTRA 项目自 <b1>{3} 年 12 月 {2} 日</b1>起对非 Mall 卖家收取较高费率，自 <b2>{5} 年 1 月 {4} 日</b2>起对 Mall 收取较高费率。本指南列出所有费用并提供计算示例。所有数字均来自 <a3>Shopee 印尼站费用计算器</a3>。
+
+@@ 37fd0566ad
+en: Gratis Ongkir XTRA gives your products free-shipping vouchers in exchange for a fee by product type. The current rates apply to all seller types as of {0} January {1} (non-Mall since {2} December {3}). Compared with the previous rates, most regular-size rates rose by {4} to {5} points and most special-size rates by {6} to {7}. The cap per item went from Rp{8} to Rp{9} for regular-size products and from Rp{10} to Rp{11} for special-size products. For the same face care product ({12}% previously, {13}% now):
+ms: Gratis Ongkir XTRA memberi produk anda baucar penghantaran percuma sebagai pertukaran untuk yuran mengikut jenis produk. Kadar semasa terpakai kepada semua jenis penjual mulai {0} Januari {1} (bukan Mall sejak {2} Disember {3}). Berbanding kadar terdahulu, kebanyakan kadar saiz biasa meningkat {4} hingga {5} mata dan kebanyakan kadar saiz khas meningkat {6} hingga {7} mata. Had seunit berubah daripada Rp{8} kepada Rp{9} untuk produk saiz biasa dan daripada Rp{10} kepada Rp{11} untuk produk saiz khas. Untuk produk penjagaan muka yang sama ({12}% terdahulu, {13}% sekarang):
+ru: Gratis Ongkir XTRA предоставляет вашим товарам ваучеры на бесплатную доставку в обмен на комиссию, зависящую от типа товара. С {0} января {1} года текущие ставки действуют для всех типов продавцов (для продавцов не из Mall — с {2} декабря {3} года). По сравнению с прежними ставками большинство ставок для обычного размера выросло на {4}–{5} п.п., а для особого размера — на {6}–{7} п.п. Максимальная комиссия за единицу товара изменилась с Rp{8} до Rp{9} для товаров обычного размера и с Rp{10} до Rp{11} для товаров особого размера. Для того же средства по уходу за лицом ({12}% ранее, {13}% сейчас):
+zh: Gratis Ongkir XTRA 为你的商品提供包邮券，并按商品类型收费。自 {1} 年 1 月 {0} 日起，现行费率适用于所有卖家类型（非 Mall 卖家自 {3} 年 12 月 {2} 日起）。与旧费率相比，大多数常规尺寸商品的费率上调了 {4} 至 {5} 个百分点，大多数特殊尺寸商品的费率上调了 {6} 至 {7} 个百分点。常规尺寸商品每件封顶从 Rp{8} 提高到 Rp{9}，特殊尺寸商品从 Rp{10} 提高到 Rp{11}。以同一款面部护理商品为例（旧费率 {12}%，现行费率 {13}%）：
+
+@@ 19a194e390
+en: Gratis Ongkir XTRA, previous rate
+ms: Gratis Ongkir XTRA, kadar terdahulu
+ru: Gratis Ongkir XTRA, прежняя ставка
+zh: Gratis Ongkir XTRA，旧费率
+
+@@ 9106d7dc8f
+en: The higher cap matters for expensive products. On a Rp{0} item the fee was previously capped at Rp{1} and is now capped at Rp{2}: total fees rose from Rp{3} to Rp{4}.
+ms: Had yang lebih tinggi penting untuk produk mahal. Bagi item Rp{0}, yuran sebelum ini dihadkan pada Rp{1} dan kini dihadkan pada Rp{2}: jumlah yuran meningkat daripada Rp{3} kepada Rp{4}.
+ru: Повышенный лимит важен для дорогих товаров. Для товара за Rp{0} ранее комиссия составляла не более Rp{1}, а теперь не более Rp{2}: общие сборы выросли с Rp{3} до Rp{4}.
+zh: 对于高价商品，较高的封顶金额影响较大。以 Rp{0} 的商品为例，该费用以前封顶 Rp{1}，现在封顶 Rp{2}：总费用从 Rp{3} 增加到 Rp{4}。
+

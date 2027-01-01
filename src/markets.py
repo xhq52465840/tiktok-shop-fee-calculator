@@ -28,7 +28,7 @@ TT_ID_SAV = [('none', 'idsav_none'), ('gmo', 'idsav_gmo'), ('gx', 'idsav_gx'), (
 VND = dict(currency='VND', symbols={'VND': '₫'}, symbolAfter=True, locale='en-US', decimals=0, roundFees=0)
 IDR = dict(currency='IDR', symbols={'IDR': 'Rp'}, locale='en-US', decimals=0, roundFees=0)
 # Shopee ID optional programmes: Gratis Ongkir XTRA (current table, and the table from 1 Dec 2026 non-Mall / 1 Jan 2027 Mall) and Promo XTRA
-SH_ID_GOX = [('none', 'sidgox_none'), ('cur_reg', 'sidgox_cur_reg'), ('cur_spec', 'sidgox_cur_spec'), ('new_reg', 'sidgox_new_reg'), ('new_spec', 'sidgox_new_spec')]
+SH_ID_GOX = [('none', 'sidgox_none'), ('new_reg', 'sidgox_new_reg'), ('new_spec', 'sidgox_new_spec'), ('cur_reg', 'sidgox_cur_reg'), ('cur_spec', 'sidgox_cur_spec')]
 SH_ID_PX = [('none', 'sidpx_none'), ('px', 'sidpx_px'), ('pxp', 'sidpx_pxp')]
 # TikTok Shop VN Transaction Fee Savings from 21 Oct 2026, by the shop's L30D ads take rate
 TT_VN_TXS = [('none', 'txs_none'), ('t05', 'txs_t05'), ('t07', 'txs_t07'), ('t10', 'txs_t10'), ('t12', 'txs_t12'), ('t15', 'txs_t15')]

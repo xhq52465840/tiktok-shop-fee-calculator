@@ -49,7 +49,7 @@ def shopee_id_page():
 <h3>3. Order Processing Fee</h3>
 <p>{IDR(1250)} per completed order. On a multi-product order it is split across the products by value.</p>
 <h3>4. Optional programmes</h3>
-<p>Gratis Ongkir XTRA (free shipping) charges a rate by product type: {pct(RNG('cur_reg')[0])} to {pct(RNG('cur_reg')[1])} for regular-size products, capped at {IDR(40000)} per item, and up to {pct(RNG('cur_spec')[1])} for special-size products, capped at {IDR(60000)}. New rates apply from <b>1 December 2026</b> for non-Mall sellers and from <b>1 January 2027</b> for Mall: up to {pct(RNG('new_reg')[1])} with a {IDR(60000)} cap for regular size and up to {pct(RNG('new_spec')[1])} with an {IDR(80000)} cap for special size. Choose the current or the new rates in the calculator.</p>
+<p>Since 1 January 2027, Gratis Ongkir XTRA (free shipping) uses the same current rates for all seller types, including Mall. By product type, it charges {pct(RNG('new_reg')[0])} to {pct(RNG('new_reg')[1])} for regular-size products, capped at {IDR(60000)} per item, and {pct(RNG('new_spec')[0])} to {pct(RNG('new_spec')[1])} for special-size products, capped at {IDR(80000)} per item. These rates have applied to non-Mall sellers since 1 December 2026. Previous rates remain in the calculator only for checking past orders.</p>
 <p>Promo XTRA costs 4.5% (max {IDR(60000)} per item) and Promo XTRA+ 6.5% (max {IDR(80000)}). Orders through Shopee Live or Shopee Video pay 3%, or 2% if you are in Promo XTRA, capped at {IDR(20000)} per item. Pre-order products pay another 3%.</p>
 
 <h2 id="examples">Worked examples</h2>
@@ -59,19 +59,19 @@ def shopee_id_page():
 <p>Profit {IDR(a['profit'])} ({a['margin']:.1f}% margin).</p></div>
 <div class="example"><h4>Example 2: the same product in Shopee Mall</h4>
 <p>The Mall admin fee is {pct(r['mall'])}, plus the 1.8% payment fee: total fees {IDR(m['total'])}, profit {IDR(m['profit'])}.</p></div>
-<div class="example"><h4>Example 3: with Gratis Ongkir XTRA, now and from 1 December 2026</h4>
-<p>At the current {pct(r['cur_reg'])} rate the fees are {IDR(gc['total'])}. From 1 December 2026 the rate for this product rises to {pct(r['new_reg'])} and the fees to {IDR(gn['total'])}, leaving {IDR(gn['profit'])} profit.</p></div>
+<div class="example"><h4>Example 3: with Gratis Ongkir XTRA, previous and current rates</h4>
+<p>At the previous {pct(r['cur_reg'])} rate the fees were {IDR(gc['total'])}. At the current {pct(r['new_reg'])} rate the fees are {IDR(gn['total'])}, leaving {IDR(gn['profit'])} profit.</p></div>
 
 <h2 id="rates">Sample rates</h2>
 <p>Admin fee and the Gratis Ongkir XTRA rate for regular-size products. The calculator has all {len(SID):,} product types.</p>
-<div class="tablewrap"><table class="tbl"><thead><tr><th>Category</th><th class="n">Admin fee, Non-Star &amp; Star</th><th class="n">Admin fee, Mall</th><th class="n">Gratis Ongkir XTRA now</th><th class="n">Gratis Ongkir XTRA from 1 Dec 2026</th></tr></thead><tbody>{_rows()}</tbody></table></div>
+<div class="tablewrap"><table class="tbl"><thead><tr><th>Category</th><th class="n">Admin fee, Non-Star &amp; Star</th><th class="n">Admin fee, Mall</th><th class="n">Gratis Ongkir XTRA previous</th><th class="n">Gratis Ongkir XTRA current</th></tr></thead><tbody>{_rows()}</tbody></table></div>
 <p>Read the full picture in our guide to <a href="../../guides/shopee-indonesia-fees-2026/">Shopee Indonesia seller fees in 2026</a>.</p>
 """
     faq = [
      ('How much is the Shopee Indonesia admin fee?', f'{pct(lo)} to {pct(hi)} of the item price for Non-Star and Star/Star+ sellers and {pct(mlo)} to {pct(mhi)} for Shopee Mall, by product type, with no cap per item.'),
      ('Do Star sellers pay less than Non-Star sellers?', 'No. Non-Star and Star/Star+ sellers pay the same admin fee rates. Only new Non-Star sellers who started before 1 August 2026 still get the free period.'),
      ('Is Gratis Ongkir XTRA compulsory?', 'No. It is an optional programme. You pay its fee only if you join, and you can leave at any time.'),
-     ('What changes on 1 December 2026?', 'New Gratis Ongkir XTRA rates for non-Mall sellers, with Mall following on 1 January 2027. Most regular-size rates go up by 3 to 3.5 points (special size by 3.5 to 4) and the caps rise from Rp40,000 to Rp60,000 (regular size) and from Rp60,000 to Rp80,000 (special size).'),
+     ('Which Gratis Ongkir XTRA rates apply now?', 'Since 1 January 2027, all seller types, including Mall, use the same current Gratis Ongkir XTRA rates. Non-Mall sellers have used them since 1 December 2026. The cap is Rp60,000 per item for regular-size products and Rp80,000 for special-size products.'),
      ('Is there a fee per order?', 'Yes. The Order Processing Fee is Rp1,250 per completed order.'),
     ]
     return dict(title='Shopee Indonesia Fee Calculator 2026 (Admin Fee, Gratis Ongkir XTRA, Mall)',
@@ -84,13 +84,13 @@ def g_shopee_id():
     r = _o(*FW)['r']; sel = SID.index(_o(*FW))
     a = compute('shopee-id', sel=sel, price=89000, cost=30000)
     trs = ''
-    for k, lab in [('none', 'Not in Gratis Ongkir XTRA'), ('cur_reg', 'Gratis Ongkir XTRA, current rate'), ('new_reg', 'Gratis Ongkir XTRA from 1 Dec 2026')]:
+    for k, lab in [('none', 'Not in Gratis Ongkir XTRA'), ('cur_reg', 'Gratis Ongkir XTRA, previous rate'), ('new_reg', 'Gratis Ongkir XTRA, current rate')]:
         f = compute('shopee-id', sel=sel, price=89000, cost=30000, x={'gox': k})
         trs += f"<tr><td>{lab}</td><td class='n'>{IDR(f['total'])}</td><td class='n'>{IDR(f['profit'])}</td></tr>"
     big = compute('shopee-id', sel=sel, price=1500000, cost=600000, x={'gox': 'cur_reg'})
     bign = compute('shopee-id', sel=sel, price=1500000, cost=600000, x={'gox': 'new_reg'})
     return f"""
-<p>Shopee Indonesia’s fees depend on your seller type and the product type. In 2026 the new-seller free period ended for sellers starting from 1 August, and the optional Gratis Ongkir XTRA programme gets new, higher rates from <b>1 December 2026</b> (1 January 2027 for Mall). This guide lists every fee and works through examples. All the numbers come from the <a href="../../shopee/indonesia/">Shopee Indonesia fee calculator</a>.</p>
+<p>Shopee Indonesia’s fees depend on your seller type and the product type. In 2026 the new-seller free period ended for sellers starting from 1 August. The optional Gratis Ongkir XTRA programme has used higher rates since <b>1 December 2026</b> for non-Mall sellers and since <b>1 January 2027</b> for Mall. This guide lists every fee and works through examples. All the numbers come from the <a href="../../shopee/indonesia/">Shopee Indonesia fee calculator</a>.</p>
 <h2 id="fees">The fees on every order</h2>
 <div class="tablewrap"><table><thead><tr><th>Fee</th><th>Non-Star and Star/Star+</th><th>Shopee Mall</th></tr></thead><tbody>
 <tr><td>Admin fee</td><td>{pct(RNG('nonstar')[0])} to {pct(RNG('nonstar')[1])} by product type</td><td>{pct(RNG('mall')[0])} to {pct(RNG('mall')[1])} by product type</td></tr>
@@ -103,9 +103,9 @@ def g_shopee_id():
 {ex_table(_ex(a))}
 <p>Profit is {IDR(a['profit'])}, a {a['margin']:.1f}% margin.</p>
 <h2 id="gox">Gratis Ongkir XTRA from 1 December 2026</h2>
-<p>Gratis Ongkir XTRA gives your products free-shipping vouchers in exchange for a fee by product type. From 1 December 2026 (non-Mall) and 1 January 2027 (Mall), most regular-size rates rise by 3 to 3.5 points and most special-size rates by 3.5 to 4. The cap per item goes from {IDR(40000)} to {IDR(60000)} for regular-size products and from {IDR(60000)} to {IDR(80000)} for special-size products. For the same face care product ({pct(r['cur_reg'])} now, {pct(r['new_reg'])} from December):</p>
+<p>Gratis Ongkir XTRA gives your products free-shipping vouchers in exchange for a fee by product type. The current rates apply to all seller types as of 1 January 2027 (non-Mall since 1 December 2026). Compared with the previous rates, most regular-size rates rose by 3 to 3.5 points and most special-size rates by 3.5 to 4. The cap per item went from {IDR(40000)} to {IDR(60000)} for regular-size products and from {IDR(60000)} to {IDR(80000)} for special-size products. For the same face care product ({pct(r['cur_reg'])} previously, {pct(r['new_reg'])} now):</p>
 <div class="tablewrap"><table><thead><tr><th>Situation</th><th class="n">Fees</th><th class="n">Profit</th></tr></thead><tbody>{trs}</tbody></table></div>
-<p>The higher cap matters for expensive products. On a {IDR(1500000)} item the fee is capped at {IDR(40000)} now. From December it is capped at {IDR(60000)}: total fees go from {IDR(big['total'])} to {IDR(bign['total'])}.</p>
+<p>The higher cap matters for expensive products. On a {IDR(1500000)} item the fee was previously capped at {IDR(40000)} and is now capped at {IDR(60000)}: total fees rose from {IDR(big['total'])} to {IDR(bign['total'])}.</p>
 <h2 id="new">The new-seller free period</h2>
 <p>Non-Star sellers who uploaded their first product before 1 August 2026 pay no admin fee and no Order Processing Fee until 50 completed orders or 6 months, whichever comes first. Sellers who start on or after 1 August 2026 pay the normal fees from the first order. Shopee runs separate support programmes for new small businesses instead.</p>
 <h2 id="other">Other optional fees</h2>
