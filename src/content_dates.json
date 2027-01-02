@@ -24,8 +24,8 @@
     "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "en/rate-changes/": {
-    "modified": "2027-01-01",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2027-01-02",
+    "source_commit": "069f72ef0375011b1bcd2738f9f41f5082534f2e"
   },
   "en/about/": {
     "modified": "2026-12-03",
@@ -56,8 +56,8 @@
     "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "zh/rate-changes/": {
-    "modified": "2027-01-01",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2027-01-02",
+    "source_commit": "069f72ef0375011b1bcd2738f9f41f5082534f2e"
   },
   "zh/about/": {
     "modified": "2026-12-03",
@@ -88,8 +88,8 @@
     "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ru/rate-changes/": {
-    "modified": "2027-01-01",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2027-01-02",
+    "source_commit": "069f72ef0375011b1bcd2738f9f41f5082534f2e"
   },
   "ru/about/": {
     "modified": "2026-12-03",
@@ -120,8 +120,8 @@
     "source_commit": "7bc70b61149baa1ee0940371f8bad16c14460990"
   },
   "ms/rate-changes/": {
-    "modified": "2027-01-01",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2027-01-02",
+    "source_commit": "069f72ef0375011b1bcd2738f9f41f5082534f2e"
   },
   "ms/about/": {
     "modified": "2026-12-03",
@@ -288,20 +288,20 @@
     "source_commit": "16557977805fa06f161ada37aae92444587b0351"
   },
   "en/shopee/vietnam/": {
-    "modified": "2026-10-28",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2027-01-02",
+    "source_commit": "069f72ef0375011b1bcd2738f9f41f5082534f2e"
   },
   "zh/shopee/vietnam/": {
-    "modified": "2026-10-28",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2027-01-02",
+    "source_commit": "069f72ef0375011b1bcd2738f9f41f5082534f2e"
   },
   "ru/shopee/vietnam/": {
-    "modified": "2026-10-28",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2027-01-02",
+    "source_commit": "069f72ef0375011b1bcd2738f9f41f5082534f2e"
   },
   "ms/shopee/vietnam/": {
-    "modified": "2026-10-28",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2027-01-02",
+    "source_commit": "069f72ef0375011b1bcd2738f9f41f5082534f2e"
   },
   "en/etsy/": {
     "modified": "2026-10-27",
@@ -484,8 +484,8 @@
     "source_commit": "16557977805fa06f161ada37aae92444587b0351"
   },
   "en/guides/shopee-vietnam-fees-2026/": {
-    "modified": "2026-10-28",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2027-01-02",
+    "source_commit": "069f72ef0375011b1bcd2738f9f41f5082534f2e"
   },
   "en/guides/tiktok-shop-vietnam-fees-2026/": {
     "modified": "2026-10-28",
@@ -560,8 +560,8 @@
     "source_commit": "16557977805fa06f161ada37aae92444587b0351"
   },
   "zh/guides/shopee-vietnam-fees-2026/": {
-    "modified": "2026-10-28",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2027-01-02",
+    "source_commit": "069f72ef0375011b1bcd2738f9f41f5082534f2e"
   },
   "zh/guides/tiktok-shop-vietnam-fees-2026/": {
     "modified": "2026-10-28",
@@ -636,8 +636,8 @@
     "source_commit": "16557977805fa06f161ada37aae92444587b0351"
   },
   "ru/guides/shopee-vietnam-fees-2026/": {
-    "modified": "2026-10-28",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2027-01-02",
+    "source_commit": "069f72ef0375011b1bcd2738f9f41f5082534f2e"
   },
   "ru/guides/tiktok-shop-vietnam-fees-2026/": {
     "modified": "2026-10-28",
@@ -712,8 +712,8 @@
     "source_commit": "16557977805fa06f161ada37aae92444587b0351"
   },
   "ms/guides/shopee-vietnam-fees-2026/": {
-    "modified": "2026-10-28",
-    "source_commit": "1f7f58c99667e972f9273be81eda5e063135f8d0"
+    "modified": "2027-01-02",
+    "source_commit": "069f72ef0375011b1bcd2738f9f41f5082534f2e"
   },
   "ms/guides/tiktok-shop-vietnam-fees-2026/": {
     "modified": "2026-10-28",

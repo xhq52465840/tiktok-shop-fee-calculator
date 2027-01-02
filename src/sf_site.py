@@ -362,7 +362,7 @@ def widget(mid, lang):
     if lang != 'en': cfg['locale'] = {'zh': 'zh-CN', 'ru': 'ru-RU', 'ms': 'ms-MY'}[lang]
     cfg['currencyFromOption'] = m.get('currencyFromOption', False)
     if big:
-        cfg['selector'] = {'src': rel(f'{lang}/{m["slug"]}/') + f'assets/rates/{mid}.json?v={VERIFIED}' + ('-20261228' if mid == 'tiktok-shop-sg' else '')}
+        cfg['selector'] = {'src': rel(f'{lang}/{m["slug"]}/') + f'assets/rates/{mid}.json?v={VERIFIED}' + ('-20261228' if mid == 'tiktok-shop-sg' else '-20270101' if mid == 'shopee-vn' else '')}
     else:
         cfg['selector'] = {'options': opts}
     cfg['selects'] = [{k: v for k, v in x.items() if k in ('id', 'fromTable', 'defIndex', 'stores')} | {'def': x.get('def_')} for x in m.get('selects', [])]

@@ -161,14 +161,15 @@ def shopee_vn_page():
     body = f"""
 <h2 id="how">How Shopee Vietnam fees work</h2>
 <p>Every delivered Shopee Vietnam order pays three fees. All rates include VAT.</p>
+<p>Since 1 January 2027, VAT on Shopee seller fees has returned from 8% to 10%. The new rates apply to orders completed on or after that date, including orders placed earlier. The calculator also retains the 2026 rates for orders completed by 31 December 2026.</p>
 <h3>1. Fixed fee (commission)</h3>
-<p>The fixed fee (Phí Cố Định) is Shopee’s commission, a percentage by level-3 category, charged on each item’s value: {pct(lo)} to {pct(hi)} for non-Mall shops from the table effective <b>23 May 2026</b>, and {pct(mlo)} to {pct(mhi)} for Shopee Mall from the table effective <b>4 October 2026</b>. New non-Mall shops pay no fixed fee for the first 30 days after their first product goes live.</p>
+<p>The fixed fee (Phí Cố Định) is Shopee’s commission, a percentage by level-3 category, charged on each item’s value: {pct(lo)} to {pct(hi)} for non-Mall shops and {pct(mlo)} to {pct(mhi)} for Shopee Mall, from the tables effective <b>1 January 2027</b>. Eligible new non-Mall shops pay no fixed fee on up to 200 successful orders during the 30 days after their first product goes live.</p>
 <h3>2. Transaction processing fee</h3>
-<p>6% for every payment method (Phí Xử Lý Giao Dịch, renamed from Phí Thanh Toán in April 2026). It is charged on the item price plus the shipping the buyer paid, minus seller promotions.</p>
+<p>6.11% for every payment method (Phí Xử Lý Giao Dịch, renamed from Phí Thanh Toán in April 2026). It is charged on the item price plus the shipping the buyer paid, minus seller promotions.</p>
 <h3>3. Infrastructure fee</h3>
-<p>{VND(3000)} per delivered order (Phí Hạ Tầng).</p>
+<p>{VND(3056)} per delivered order (Phí Hạ Tầng).</p>
 <h3>Optional fees and tax</h3>
-<p>Voucher Xtra costs 5.5% of each item, capped at {VND(50000)} per item, and PiShip {VND(2700)} per order. For individual and business household sellers Shopee also withholds 1% VAT and 0.5% personal income tax on the item price after seller discount.</p>
+<p>Voucher Xtra costs 5.6% of each item, capped at {VND(50000)} per item, and PiShip {VND(2750)} per order. For individual and business household sellers Shopee also withholds 1% VAT and 0.5% personal income tax on the item price after seller discount.</p>
 <p>A few vehicle-parts categories are named differently in the non-Mall and Mall tables, so they show a rate for one shop type only.</p>
 
 <h2 id="examples">Worked examples</h2>
@@ -183,19 +184,19 @@ def shopee_vn_page():
 
 <h2 id="rates">Sample rates</h2>
 <p>Fixed fee by category. The calculator has all {len(SVN):,} categories.</p>
-<div class="tablewrap"><table class="tbl"><thead><tr><th>Category</th><th class="n">Non-Mall (23 May 2026)</th><th class="n">Mall (4 Oct 2026)</th></tr></thead><tbody>{_vrows()}</tbody></table></div>
-<p>Read the full picture in our guide to <a href="../../guides/shopee-vietnam-fees-2026/">Shopee Vietnam seller fees in 2026</a>.</p>
+<div class="tablewrap"><table class="tbl"><thead><tr><th>Category</th><th class="n">Non-Mall (1 Jan 2027)</th><th class="n">Mall (1 Jan 2027)</th></tr></thead><tbody>{_vrows()}</tbody></table></div>
+<p>Read the full picture in our guide to <a href="../../guides/shopee-vietnam-fees-2026/">Shopee Vietnam seller fees in 2027</a>.</p>
 """
     faq = [
-     ('How much is the Shopee Vietnam commission?', f'The fixed fee is {pct(lo)} to {pct(hi)} for non-Mall shops and {pct(mlo)} to {pct(mhi)} for Shopee Mall, by category. On top of that there is a 6% transaction processing fee and {VND(3000)} per order.'),
-     ('Is the Shopee Vietnam payment fee 6%?', 'Yes. Since 1 May 2026 (non-Mall) and 8 May 2026 (Mall) the transaction processing fee is 6% for every payment method, including COD. It includes the shipping the buyer paid.'),
+     ('How much is the Shopee Vietnam commission?', f'The fixed fee is {pct(lo)} to {pct(hi)} for non-Mall shops and {pct(mlo)} to {pct(mhi)} for Shopee Mall, by category. On top of that there is a 6.11% transaction processing fee and {VND(3056)} per order.'),
+     ('What is the Shopee Vietnam payment fee?', 'Since 1 January 2027 the transaction processing fee is 6.11% including VAT for every payment method, including COD. It includes the shipping the buyer paid.'),
      ('Does Shopee withhold tax?', 'For individual and business household sellers, yes: 1% VAT and 0.5% personal income tax on goods, since 1 July 2025. Registered companies declare their own tax.'),
-     ('Do new shops pay the fixed fee?', 'New non-Mall shops pay no fixed fee for 30 days after their first product goes live. The other fees still apply.'),
+     ('Do new shops pay the fixed fee?', 'Eligible new non-Mall shops pay no fixed fee on up to 200 successful orders during the 30 days after their first product goes live. The other fees still apply.'),
     ]
-    return dict(title='Shopee Vietnam Fee Calculator 2026 (Fixed Fee, 6% Transaction Fee, Mall)',
-                desc='Free Shopee Vietnam fee and profit calculator: non-Mall and Mall fixed fee for 1,500+ categories, the 6% transaction processing fee, 3,000 ₫ per order, Voucher Xtra, PiShip and the withheld tax for household sellers.',
+    return dict(title='Shopee Vietnam Fee Calculator 2027 (Fixed Fee, 6.11% Transaction Fee, Mall)',
+                desc='Free Shopee Vietnam fee and profit calculator: non-Mall and Mall fixed fee for 1,500+ categories, the 6.11% transaction processing fee, 3,056 ₫ per order, Voucher Xtra, PiShip and the withheld tax for household sellers.',
                 h1='Shopee Vietnam Fee Calculator',
-                lede='Non-Mall fixed fee from 23 May 2026 and Mall fixed fee from 4 October 2026 for every category, the 6% transaction processing fee, the 3,000 ₫ infrastructure fee, Voucher Xtra, PiShip and the withheld tax.',
+                lede='Non-Mall and Mall fixed fees from 1 January 2027 for every category, the 6.11% transaction processing fee, the 3,056 ₫ infrastructure fee, Voucher Xtra, PiShip and the withheld tax.',
                 body=body, faq=faq, toc=toc)
 
 def g_shopee_vn():
@@ -203,33 +204,34 @@ def g_shopee_vn():
     a = compute('shopee-vn', sel=sel, price=199000, cost=60000)
     big = compute('shopee-vn', sel=sel, price=1500000, cost=600000, tg={'vXtra': 1})
     return f"""
-<p>Shopee Vietnam raised most of its fees in 2026: a 6% transaction processing fee for every payment method from May, a new non-Mall fixed fee table on <b>23 May 2026</b>, and Voucher Xtra going from 4% to 5.5%. This guide lists every fee and works through an example. All the numbers come from the <a href="../../shopee/vietnam/">Shopee Vietnam fee calculator</a>.</p>
+<p>Since 1 January 2027, VAT on Shopee Vietnam seller fees has returned from 8% to 10%. The new rates apply to orders completed on or after that date, including orders placed earlier. The calculator also retains the 2026 rates for orders completed by 31 December 2026. This guide lists every fee and works through an example. All the numbers come from the <a href="../../shopee/vietnam/">Shopee Vietnam fee calculator</a>.</p>
 <h2 id="fees">The fees on every order</h2>
 <div class="tablewrap"><table><thead><tr><th>Fee</th><th>Rate</th><th>Charged on</th></tr></thead><tbody>
 <tr><td>Fixed fee</td><td>{pct(VRNG('mp')[0])} to {pct(VRNG('mp')[1])} (non-Mall), {pct(VRNG('mall')[0])} to {pct(VRNG('mall')[1])} (Mall) by category</td><td>Each item’s value</td></tr>
-<tr><td>Transaction processing fee</td><td>6%</td><td>Item price + buyer shipping − seller promotions</td></tr>
-<tr><td>Infrastructure fee</td><td>{VND(3000)} per order</td><td>Each delivered order</td></tr>
+<tr><td>Transaction processing fee</td><td>6.11%</td><td>Item price + buyer shipping − seller promotions</td></tr>
+<tr><td>Infrastructure fee</td><td>{VND(3056)} per order</td><td>Each delivered order</td></tr>
 <tr><td>Withheld VAT + personal income tax</td><td>1% + 0.5% (individual and household sellers only)</td><td>Item price after seller discounts</td></tr>
 </tbody></table></div>
 <h2 id="example">Worked example</h2>
 <p>A {VND(199000)} serum from a non-Mall shop, product cost {VND(60000)}, free shipping for the buyer.</p>
 {ex_table(_exv(a))}
-<p>Profit is {VND(a['profit'])}, a {a['margin']:.1f}% margin. The fixed fee and the transaction fee together take {pct(r['mp'] + 6)} of the price.</p>
-<h2 id="changes">What changed in 2026</h2>
+<p>Profit is {VND(a['profit'])}, a {a['margin']:.1f}% margin. The fixed fee and the transaction fee together take {pct(r['mp'] + 6.11)} of the price.</p>
+<h2 id="changes">Recent fee changes</h2>
 <ul>
+<li><b>1 January 2027</b>: VAT on Shopee seller fees returned from 8% to 10%. The transaction processing fee went from 6% to 6.11%, the infrastructure fee from {VND(3000)} to {VND(3056)} per order, Voucher Xtra from 5.5% to 5.6% (still capped at {VND(50000)} per item), and PiShip from {VND(2700)} to {VND(2750)} per order. Fixed fees also increased by category.</li>
 <li><b>1 May 2026</b> (non-Mall) and <b>8 May 2026</b> (Mall): the transaction processing fee became 6% for every payment method.</li>
 <li><b>23 May 2026</b>: new non-Mall fixed fee table. Beauty went from 14% to 17%, fashion from 12.5–13.5% to 13.5–16.5%. Voucher Xtra went from 4% to 5.5% (still capped at {VND(50000)} per item) and PiShip from {VND(1620)} to {VND(2700)} per order.</li>
 <li><b>29 May 2026</b>: new Mall fixed fee table, updated again for books and magazines on <b>4 October 2026</b>.</li>
 </ul>
 <h2 id="vxtra">Voucher Xtra</h2>
-<p>Voucher Xtra sends your shop’s vouchers to buyers every week. Its 5.5% fee is capped at {VND(50000)} per item, so it costs less in percentage terms on expensive items: on a {VND(1500000)} serum the fee is {VND(50000)} instead of {VND(82500)}, and total fees are {VND(big['total'])}.</p>
+<p>Voucher Xtra sends your shop’s vouchers to buyers every week. Its 5.6% fee is capped at {VND(50000)} per item, so it costs less in percentage terms on expensive items: on a {VND(1500000)} serum the fee is {VND(50000)} instead of {VND(84000)}, and total fees are {VND(big['total'])}.</p>
 <h2 id="tax">Tax for individual and household sellers</h2>
 <p>Since 1 July 2025, Shopee withholds tax from individual and business household sellers under Decree 117/2025: 1% VAT and 0.5% personal income tax on goods (5% and 2% on services), on the item price after seller discount. On the serum that is {VND(round(199000 * 0.015))}.</p>
 """
 GUIDES_SID.append(dict(lang='en', slug='shopee-vietnam-fees-2026', short='Shopee Vietnam fees 2026',
-      title='Shopee Vietnam Seller Fees 2026: Fixed Fee by Category, the 6% Transaction Fee and Voucher Xtra',
-      desc='Every Shopee Vietnam seller fee in 2026: non-Mall and Mall fixed fee by category, the 6% transaction processing fee, 3,000 ₫ per order, Voucher Xtra 5.5%, withheld tax and a worked example.',
-      market='shopee-vn', cov='cov-amber', fig='6%'))
+      title='Shopee Vietnam Seller Fees 2027: Fixed Fee by Category, the 6.11% Transaction Fee and Voucher Xtra',
+      desc='Every Shopee Vietnam seller fee in 2027: non-Mall and Mall fixed fee by category, the 6.11% transaction processing fee, 3,056 ₫ per order, Voucher Xtra 5.6%, withheld tax and a worked example.',
+      market='shopee-vn', cov='cov-amber', fig='6.11%'))
 GUIDE_BODY_SID['shopee-vietnam-fees-2026'] = g_shopee_vn
 GUIDE_SOURCES_SID['shopee-vietnam-fees-2026'] = MARKETS['shopee-vn']['sources']
 PAGE_FN_SID[('shopee-vn', 'en')] = shopee_vn_page

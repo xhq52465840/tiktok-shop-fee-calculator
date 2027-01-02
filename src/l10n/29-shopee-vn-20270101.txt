@@ -1,0 +1,74 @@
+@@ cf380d8bd3
+zh: {2}+ 个类目的非 Mall 与 Mall 固定费（自 {1} 年 1 月 {0} 日起），{3}% 交易处理费，{4} ₫ 基础设施费。
+ru: Фиксированный сбор для не-Mall и Mall с {0} января {1} года для {2}+ категорий, сбор за обработку транзакции {3}%, инфраструктурный сбор {4} ₫.
+ms: Yuran tetap bukan Mall &amp; Mall mulai {0} Jan {1} untuk {2}+ kategori, yuran pemprosesan transaksi {3}%, yuran infrastruktur {4} ₫.
+
+@@ 7a7122286e
+zh: {1} 年 1 月 {0} 日
+ru: {0} янв. {1}
+ms: {0} Jan {1}
+
+@@ b954570e06
+zh: 含 {0}% 增值税的卖家费用
+ru: Сборы продавца с учётом НДС {0}%
+ms: Yuran penjual termasuk VAT {0}%
+
+@@ a3a9f3a147
+zh: Shopee 卖家费用的增值税从 {0}% 恢复为 {1}%。交易处理费 {2}% → {3}%；基础设施费 {4} ₫ → {5} ₫
+ru: НДС на сборы продавца Shopee возвращается с {0}% до {1}%. Сбор за обработку транзакции {2}% → {3}%; инфраструктурный сбор {4} ₫ → {5} ₫
+ms: VAT atas yuran penjual Shopee kembali daripada {0}% kepada {1}%. Yuran pemprosesan transaksi {2}% → {3}%; yuran infrastruktur {4} ₫ → {5} ₫
+
+@@ ad3ddaea88
+zh: 自 {1} 年 1 月 {0} 日起适用于所有类目的非 Mall 与 Mall 固定费、{2}% 交易处理费、{3} ₫ 基础设施费、Voucher Xtra、PiShip 和代扣税。
+ru: Фиксированные сборы для не-Mall и Mall по всем категориям с {0} января {1} года, сбор за обработку транзакции {2}%, инфраструктурный сбор {3} ₫, Voucher Xtra, PiShip и удерживаемый налог.
+ms: Yuran tetap bukan Mall dan Mall untuk setiap kategori mulai {0} Januari {1}, yuran pemprosesan transaksi {2}%, yuran infrastruktur {3} ₫, Voucher Xtra, PiShip dan cukai yang ditahan.
+
+@@ 72ac8c75df
+zh: Shopee 越南站支付费是多少？
+ru: Какой платёжный сбор Shopee Вьетнам?
+ms: Berapakah yuran pembayaran Shopee Vietnam?
+
+@@ 4cd65be412
+zh: 自 {1} 年 1 月 {0} 日起，所有支付方式（包括货到付款）的交易处理费均为 {2}%，已含增值税。计费基数包括买家支付的运费。
+ru: С {0} января {1} года сбор за обработку транзакции составляет {2}% с учётом НДС для всех способов оплаты, включая оплату при получении. Доставка, оплаченная покупателем, также учитывается.
+ms: Sejak {0} Januari {1}, yuran pemprosesan transaksi ialah {2}% termasuk VAT untuk setiap kaedah pembayaran, termasuk COD. Ia termasuk penghantaran yang dibayar oleh pembeli.
+
+@@ cd754d0003
+zh: 符合条件的非 Mall 新店在首个商品上架后的 {1} 天内，最多 {0} 笔成功订单免收固定费。其他费用仍需支付。
+ru: Новые магазины не из Mall, соответствующие условиям, не платят фиксированный сбор максимум за {0} успешных заказов в течение {1} дней после публикации первого товара.
+ms: Kedai bukan Mall baharu yang layak tidak membayar yuran tetap bagi sehingga {0} pesanan berjaya dalam tempoh {1} hari selepas produk pertama disiarkan. Yuran lain masih dikenakan.
+
+@@ dc0acff96f
+zh: 自 {1} 年 1 月 {0} 日起，Shopee 卖家费用的增值税从 {2}% 恢复为 {3}%。新费率适用于该日及之后完成的订单，包括更早下单的订单。计算器还保留了 {4} 年费率，用于核对 {6} 年 12 月 {5} 日及之前完成的订单。
+ru: С {0} января {1} года НДС на сборы продавца Shopee вернулся с {2}% до {3}%. Новые тарифы применяются к заказам, завершённым в этот день или позже, включая заказы, оформленные раньше. Калькулятор также сохраняет тарифы {4} года для заказов, завершённых до {5} декабря {6} года включительно.
+ms: Sejak {0} Januari {1}, VAT atas yuran penjual Shopee kembali daripada {2}% kepada {3}%. Kadar baharu terpakai pada pesanan yang selesai pada atau selepas tarikh tersebut, termasuk pesanan yang dibuat lebih awal. Kalkulator juga menyimpan kadar {4} untuk pesanan yang selesai selewat-lewatnya {5} Disember {6}.
+
+@@ 8b59a8513a
+zh: 固定费（Phí Cố Định）是 Shopee 的佣金，按第 {0} 级类目设定百分比，按每件商品的金额收取。自 <b1>{6} 年 1 月 {5} 日</b1>生效的费率表起，非 Mall 店铺为 {1}% 至 {2}%，Shopee Mall 为 {3}% 至 {4}%。符合条件的非 Mall 新店在首个商品上架后的 {8} 天内，最多 {7} 笔成功订单免收固定费。
+ru: Фиксированный сбор (Phí Cố Định) — это комиссия Shopee в процентах по категориям {0}-го уровня, взимаемая со стоимости каждого товара: от {1}% до {2}% для магазинов не из Mall и от {3}% до {4}% для Shopee Mall согласно таблицам, действующим с <b1>{5} января {6}</b1> года. Новые магазины не из Mall, соответствующие условиям, не платят фиксированный сбор максимум за {7} успешных заказов в течение {8} дней после публикации первого товара.
+ms: Yuran tetap (Phí Cố Định) ialah komisen Shopee, iaitu peratusan mengikut kategori peringkat {0}, yang dikenakan atas nilai setiap item: {1}% hingga {2}% untuk kedai bukan Mall dan {3}% hingga {4}% untuk Shopee Mall, mengikut jadual yang berkuat kuasa <b1>{5} Januari {6}</b1>. Kedai bukan Mall baharu yang layak tidak membayar yuran tetap bagi sehingga {7} pesanan berjaya dalam tempoh {8} hari selepas produk pertama disiarkan.
+
+@@ 2667b4d375
+zh: 非 Mall（{1} 年 1 月 {0} 日）
+ru: Не-Mall ({0} янв. {1})
+ms: Bukan Mall ({0} Jan {1})
+
+@@ 756a58d823
+zh: Mall（{1} 年 1 月 {0} 日）
+ru: Mall ({0} янв. {1})
+ms: Mall ({0} Jan {1})
+
+@@ cad5264720
+zh: 自 {1} 年 1 月 {0} 日起，Shopee 越南站卖家费用的增值税从 {2}% 恢复为 {3}%。新费率适用于该日及之后完成的订单，包括更早下单的订单。计算器还保留了 {4} 年费率，用于核对 {6} 年 12 月 {5} 日及之前完成的订单。本指南列出所有费用并给出计算示例。所有数字均来自 <a1>Shopee 越南站费用计算器</a1>。
+ru: С {0} января {1} года НДС на сборы продавца Shopee Вьетнам вернулся с {2}% до {3}%. Новые тарифы применяются к заказам, завершённым в этот день или позже, включая заказы, оформленные раньше. Калькулятор также сохраняет тарифы {4} года для заказов, завершённых до {5} декабря {6} года включительно. В этом руководстве перечислены все сборы и приведён пример расчёта. Все цифры взяты из <a1>калькулятора сборов Shopee Вьетнам</a1>.
+ms: Sejak {0} Januari {1}, VAT atas yuran penjual Shopee Vietnam kembali daripada {2}% kepada {3}%. Kadar baharu terpakai pada pesanan yang selesai pada atau selepas tarikh tersebut, termasuk pesanan yang dibuat lebih awal. Kalkulator juga menyimpan kadar {4} untuk pesanan yang selesai selewat-lewatnya {5} Disember {6}. Panduan ini menyenaraikan setiap yuran dan menunjukkan contoh pengiraan. Semua angka diambil daripada <a1>kalkulator yuran Shopee Vietnam</a1>.
+
+@@ f5c1f778c7
+zh: 近期费用变化
+ru: Последние изменения сборов
+ms: Perubahan yuran terkini
+
+@@ e60b4cffb6
+zh: <b1>{1} 年 1 月 {0} 日</b1>：Shopee 卖家费用的增值税从 {2}% 恢复为 {3}%。交易处理费从 {4}% 变为 {5}%，基础设施费从每单 {6} ₫ 变为 {7} ₫，Voucher Xtra 从 {8}% 变为 {9}%（每件仍封顶 {10} ₫），PiShip 从每单 {11} ₫ 变为 {12} ₫。各类目的固定费也有所上调。
+ru: <b1>{0} января {1}</b1> года: НДС на сборы продавца Shopee вернулся с {2}% до {3}%. Сбор за обработку транзакции изменился с {4}% до {5}%, инфраструктурный сбор — с {6} ₫ до {7} ₫ за заказ, Voucher Xtra — с {8}% до {9}% (по-прежнему не более {10} ₫ за единицу), а PiShip — с {11} ₫ до {12} ₫ за заказ. Фиксированные сборы по категориям также выросли.
+ms: <b1>{0} Januari {1}</b1>: VAT atas yuran penjual Shopee kembali daripada {2}% kepada {3}%. Yuran pemprosesan transaksi berubah daripada {4}% kepada {5}%, yuran infrastruktur daripada {6} ₫ kepada {7} ₫ sepesanan, Voucher Xtra daripada {8}% kepada {9}% (masih dihadkan kepada {10} ₫ seunit), dan PiShip daripada {11} ₫ kepada {12} ₫ sepesanan. Yuran tetap mengikut kategori juga meningkat.

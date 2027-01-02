@@ -208,7 +208,7 @@ C_SUM = {
  'walmart-us': 'Referral fees by category with price bands and tiers, 2026 New-Seller Savings (20–40% off), WFS fees by weight.',
  'shopee-ph': 'Marketplace & Mall commission, 2.24% TX, Platform Shipping Fee (₱100 cap), ₱5 OPF, 1–1.5% growth support fee.',
  'shopee-id': 'Non-Star, Star/Star+ & Mall admin fee by product type (2.5–11.7%), 1.8% Mall payment fee, Rp1,250 per order, Gratis Ongkir XTRA incl. the 1 Dec 2026 table.',
- 'shopee-vn': 'Non-Mall (23 May 2026) & Mall (4 Oct 2026) fixed fee for 1,500+ categories, 6% transaction processing fee, 3,000 ₫ infrastructure fee.',
+ 'shopee-vn': 'Non-Mall & Mall fixed fee from 1 Jan 2027 for 1,500+ categories, 6.11% transaction processing fee, 3,056 ₫ infrastructure fee.',
  'shopee-th': 'Non-Mall & Mall commission for 1,400+ categories from 4 Aug 2026, 3.21% TX, ฿1.07 per order.',
 }
 C_SUM_RU = {
@@ -236,7 +236,7 @@ C_SUM_ZH = {
  'walmart-us': '按类目的推荐费（含价格档与分段费率）、2026 新卖家优惠（减 20–40%）、按重量计的 WFS 费用。',
  'shopee-ph': 'Marketplace / Mall 佣金，交易手续费 2.24%，平台运费（每件封顶 ₱100），₱5 订单处理费，1–1.5% 卖家成长支持费。',
  'shopee-id': '按商品类型的 Non-Star、Star/Star+ 与 Mall 管理费（2.5–11.7%），Mall 支付费 1.8%，每单 Rp1,250，Gratis Ongkir XTRA（含 2026年12月1日新费率）。',
- 'shopee-vn': '1,500+ 个类目的非 Mall（2026年5月23日）/ Mall（2026年10月4日）固定费，交易处理费 6%，基础设施费每单 3,000 ₫。',
+ 'shopee-vn': '1,500+ 个类目的非 Mall / Mall 固定费（2027年1月1日起），交易处理费 6.11%，基础设施费每单 3,056 ₫。',
  'shopee-th': '2026年8月4日起 1,400+ 个类目的非 Mall / Mall 佣金，交易手续费 3.21%，每单 ฿1.07。',
 }
 
@@ -315,7 +315,7 @@ def home(lang='en'):
      ('🇺🇸', 'Walmart US', 'Referral fee schedule · WFS fees · New-Seller Savings', 'Updated 9 Mar / 27 May 2026', '/en/walmart/united-states/#sources'),
      ('🇵🇭', 'Shopee PH', 'Seller Fees · Commission tables · Growth Support Fee', 'Updated 22 Oct 2026', '/en/shopee/philippines/#sources'),
      ('🇮🇩', 'Shopee ID', 'Fee summary · Admin fee by product · Gratis Ongkir XTRA (new table 1 Dec 2026)', 'Updated 31 Jul / 14 Oct 2026', '/en/shopee/indonesia/#sources'),
-     ('🇻🇳', 'Shopee VN', 'Fixed fee tables (non-Mall 23 May, Mall 4 Oct 2026) · Transaction processing fee', 'Updated 14 May / 14 Sep 2026', '/en/shopee/vietnam/#sources'),
+     ('🇻🇳', 'Shopee VN', 'Fixed fee tables (non-Mall and Mall from 1 Jan 2027) · Transaction processing fee', 'Updated 23 Dec 2026', '/en/shopee/vietnam/#sources'),
      ('🇹🇭', 'Shopee TH', 'Fee Policy · Sale Transaction Fee from 4 Aug 2026', 'Help Centre article 77254', '/en/shopee/thailand/#sources'),
     ]
     srows = ''.join(f'<tr><td><span class="flag">{f}</span> <b>{esc(m)}</b></td><td><a href="{u}"><span lang="en">{esc(d)}</span> {ic("ext",13)}</a><span class="sub">{esc(note)}</span></td><td>{badge("Checked "+VDATE["en"],"verified","shield")}</td></tr>' for f,m,d,note,u in srcs)
@@ -477,6 +477,7 @@ def rate_changes(lang='en'):
     path = f'{lang}/rate-changes/'; ctx(path)
     ch, cld = crumbs(path, [('SellerFee', f'{lang}/'), (tr(lang, 'nav_rates'), None)], lang)
     rows = [
+     ('1 Jan 2027', 'Shopee VN', 'Seller fees including 10% VAT', 'VAT on Shopee seller fees returns from 8% to 10%. Transaction processing fee 6% → 6.11%; infrastructure fee 3,000 ₫ → 3,056 ₫', 'en/shopee/vietnam/'),
      ('4 Oct 2026', 'Shopee VN', 'Mall fixed fee', 'New Mall fixed fee for Books & Magazines categories', 'en/shopee/vietnam/'),
      ('23 May 2026', 'Shopee VN', 'Non-Mall fixed fee & service fees', 'New non-Mall fixed fee table (e.g. Beauty 14% → 17%); Voucher Xtra 4% → 5.5%; PiShip 1,620 ₫ → 2,700 ₫', 'en/shopee/vietnam/'),
      ('1 Dec 2026', 'Shopee ID', 'Gratis Ongkir XTRA', 'New free-shipping programme rates for non-Mall sellers (Mall from 1 Jan 2027): regular-size cap Rp40,000 → Rp60,000, special-size Rp60,000 → Rp80,000, most regular-size rates up 3–3.5 points', 'en/shopee/indonesia/'),
