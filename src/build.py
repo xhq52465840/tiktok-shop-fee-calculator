@@ -15,6 +15,7 @@ from zh_pages import home_zh
 import embed as EMB
 import content_dates as D
 import content_depth as DEPTH
+import thailand_2027 as TH27
 ALL = ['en', 'zh', 'ru', 'ms']
 def ALT(suffix): return {l: f'{l}/{suffix}' for l in LANGS}          # every page exists in every language
 def LZ(lang, s): return l10n.text(lang, s)
@@ -105,7 +106,10 @@ def calc_page(mid, lang):
     guides_h = ''
     if rel_g:
         guides_h = f'<section class="blk"><div class="wrap"><div class="sh"><h2 class="h2">{esc(tr(lang,"related"))}</h2></div><div class="cards">{"".join(gcard(path,g,lang) for g in rel_g)}</div></div></section>'
-    body = f'''{head}<div class="wrap">{widget(mid, lang)}{EMB.cta_link(mid, lang)}
+    th_notice = ''
+    if mid in TH27.NOTICES:
+        th_notice = f'<p class="callout" id="thailand-sme-relief" style="margin-top:16px">{TH27.NOTICES[mid][lang]}</p>'
+    body = f'''{head}<div class="wrap">{th_notice}{widget(mid, lang)}{EMB.cta_link(mid, lang)}
 <div class="wrap-ad">{AD(mid + "-top", "display")}</div></div>
 <section class="blk"><div class="wrap"><div class="contentgrid">{toc_html(d["toc"], lang)}
 <article class="prose">{body_html}{AD(mid + "-mid", "inarticle")}{fh}{sources_block(m["sources"], lang, path)}</article>

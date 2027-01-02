@@ -249,6 +249,7 @@ def th_page():
 <p>From 6 May 2026: <b>6.96%</b> for the Electronics industry ({st['el']} sub-categories) and <b>8.03%</b> for everything else, on (item price − seller discount), capped at <b>฿199 per item</b>. Marketplace sellers with under ฿10,000 GMV in the last 30 days pay 6.42% / 7.49%. New sellers don't pay it for their first 30 days (capped at ฿1,000 in waived fees for sellers onboarded after 16 July 2026), and it isn't charged to sellers who ship only with their own fleet. Not refunded on returns.</p>
 <h3>4. Platform Infrastructure Fee</h3>
 <p>A flat <b>฿1.07 per delivered order</b> since 1 October 2025, not refunded on returns. Sellers with 1–100 orders in the previous 30 days (window ending on the 20th) have it waived the following month.</p>
+<p>Since 5 December 2026, this infrastructure fee waiver has been capped at ฿300 per seller per review cycle, until further notice.</p>
 
 <h2 id="examples">Worked examples</h2>
 <p>All examples use the official tables and the same formulas as the calculator above.</p>

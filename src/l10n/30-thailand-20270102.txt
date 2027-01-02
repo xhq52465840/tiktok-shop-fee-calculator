@@ -1,0 +1,5 @@
+@@ e9119c81dc
+en: Since {0} December {1}, this infrastructure fee waiver has been capped at ฿{2} per seller per review cycle, until further notice.
+zh: 自 {1} 年 12 月 {0} 日起，每家卖家在每个审核周期内最多可豁免 ฿{2} 的平台基础设施费，该上限在平台另行通知前持续有效。
+ms: Sejak {0} Disember {1}, pengecualian yuran infrastruktur ini dihadkan kepada ฿{2} bagi setiap penjual untuk setiap kitaran semakan, sehingga ada perubahan selanjutnya.
+ru: С {0} декабря {1} года и до дальнейших изменений сумма освобождения от этого сбора за инфраструктуру ограничена ฿{2} на одного продавца за каждый цикл проверки.
